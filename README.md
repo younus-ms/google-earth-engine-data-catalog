@@ -1,5 +1,8 @@
 # كتالوج بيانات الأرض | Earth Engine Data Atlas
 
+![لقطة من البرنامج / Screenshot](shots/01-overview-ar.png)
+
+
 ## العربية
 
 ### التشغيل
