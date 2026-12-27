@@ -2,6 +2,9 @@
 
 ![لقطة من البرنامج / Screenshot](shots/01-overview-ar.png)
 
+**أسئلة يجيبها:** أي المجموعات تغطي مصر؟ وكم منها بترخيص مفتوح؟
+**Questions it answers:** Which collections cover Egypt, and how many carry an open licence?
+
 
 ## العربية
 
@@ -40,3 +43,17 @@ Start at **Explore Egypt and neighbors**. Compare point-screening results and br
 
 ### Package and validation
 `Earth-Engine-Source.zip` contains the full source, raw downloads, download manifest, and rebuild and verification scripts. `CODE-GUIDE.md` explains the source. `LOG.md` records checks and gaps. The `screenshots` folder contains actual Chrome output.
+
+## لينكس / Linux
+
+```bash
+bash run.sh
+```
+
+البيانات غير مضمّنة هنا، فالسكربت يتأكد من بايثون ويترجم سكربتات البناء ويطبع أمر البناء `python3 build.py` بعد تنزيل البيانات من المصدر.
+
+```bash
+bash run.sh
+```
+
+The data is not included, so the script checks python3, compiles the build scripts and prints the build command `python3 build.py` to run after fetching the data from the source.
