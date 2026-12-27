@@ -1,0 +1,30 @@
+{
+  "description": "The [Global Ecosystem Typology](https://global-ecosystems.org/page/typology) datasets.\n",
+  "id": "IUCN",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/IUCN/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/IUCN/IUCN_GlobalEcosystemTypology_current.json",
+      "rel": "child",
+      "title": "IUCN_GlobalEcosystemTypology_current",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "IUCN",
+  "type": "Catalog"
+}

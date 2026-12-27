@@ -1,0 +1,150 @@
+{
+  "description": "[Global Ecosystem Dynamics Investigation (GEDI)](https://gedi.umd.edu/)\ndataset from the [US Forest Service (USFS)](https://www.fs.usda.gov/)\n[Laboratory for Applications of Remote Sensing in\nEcology (LARSE)](https://www.fs.usda.gov/rmrs/groups/larse).\n",
+  "id": "LARSE",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/LARSE_GEDI_GEDI02_A_002.json",
+      "rel": "child",
+      "title": "LARSE_GEDI_GEDI02_A_002",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/LARSE_GEDI_GEDI02_A_002_INDEX.json",
+      "rel": "child",
+      "title": "LARSE_GEDI_GEDI02_A_002_INDEX",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/LARSE_GEDI_GEDI02_A_002_MONTHLY.json",
+      "rel": "child",
+      "title": "LARSE_GEDI_GEDI02_A_002_MONTHLY",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/LARSE_GEDI_GEDI02_A_003.json",
+      "rel": "child",
+      "title": "LARSE_GEDI_GEDI02_A_003",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/LARSE_GEDI_GEDI02_A_003_INDEX.json",
+      "rel": "child",
+      "title": "LARSE_GEDI_GEDI02_A_003_INDEX",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/LARSE_GEDI_GEDI02_B_002.json",
+      "rel": "child",
+      "title": "LARSE_GEDI_GEDI02_B_002",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/LARSE_GEDI_GEDI02_B_002_INDEX.json",
+      "rel": "child",
+      "title": "LARSE_GEDI_GEDI02_B_002_INDEX",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/LARSE_GEDI_GEDI02_B_002_MONTHLY.json",
+      "rel": "child",
+      "title": "LARSE_GEDI_GEDI02_B_002_MONTHLY",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/LARSE_GEDI_GEDI02_B_003.json",
+      "rel": "child",
+      "title": "LARSE_GEDI_GEDI02_B_003",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/LARSE_GEDI_GEDI02_B_003_INDEX.json",
+      "rel": "child",
+      "title": "LARSE_GEDI_GEDI02_B_003_INDEX",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/LARSE_GEDI_GEDI04_B_002.json",
+      "rel": "child",
+      "title": "LARSE_GEDI_GEDI04_B_002",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/LARSE_GEDI_GEDI04_A_002.json",
+      "rel": "child",
+      "title": "LARSE_GEDI_GEDI04_A_002",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/LARSE_GEDI_GEDI04_A_002_INDEX.json",
+      "rel": "child",
+      "title": "LARSE_GEDI_GEDI04_A_002_INDEX",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/LARSE_GEDI_GEDI04_A_002_MONTHLY.json",
+      "rel": "child",
+      "title": "LARSE_GEDI_GEDI04_A_002_MONTHLY",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/LARSE_GEDI_GEDI04_D_002.json",
+      "rel": "child",
+      "title": "LARSE_GEDI_GEDI04_D_002",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/LARSE_GEDI_GRIDDEDVEG_002_COUNTS_V1_12KM.json",
+      "rel": "child",
+      "title": "LARSE_GEDI_GRIDDEDVEG_002_COUNTS_V1_12KM",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/LARSE_GEDI_GRIDDEDVEG_002_COUNTS_V1_1KM.json",
+      "rel": "child",
+      "title": "LARSE_GEDI_GRIDDEDVEG_002_COUNTS_V1_1KM",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/LARSE_GEDI_GRIDDEDVEG_002_COUNTS_V1_6KM.json",
+      "rel": "child",
+      "title": "LARSE_GEDI_GRIDDEDVEG_002_COUNTS_V1_6KM",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/LARSE_GEDI_GRIDDEDVEG_002_V1_12KM.json",
+      "rel": "child",
+      "title": "LARSE_GEDI_GRIDDEDVEG_002_V1_12KM",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/LARSE_GEDI_GRIDDEDVEG_002_V1_1KM.json",
+      "rel": "child",
+      "title": "LARSE_GEDI_GRIDDEDVEG_002_V1_1KM",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/LARSE_GEDI_GRIDDEDVEG_002_V1_6KM.json",
+      "rel": "child",
+      "title": "LARSE_GEDI_GRIDDEDVEG_002_V1_6KM",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "LARSE",
+  "type": "Catalog"
+}

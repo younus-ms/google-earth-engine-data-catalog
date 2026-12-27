@@ -1,0 +1,334 @@
+{
+  "description": "HydroSHEDS is a mapping product that provides hydrographic\ninformation for regional and global-scale applications in a consistent\nformat. It offers a suite of geo-referenced datasets (vector and\nraster) at various scales, including river networks, watershed\nboundaries, drainage directions, and flow accumulations. HydroSHEDS\nis based on elevation data obtained in 2000 by NASA's Shuttle Radar\nTopography Mission (SRTM).\n\nThis dataset provides polylines that represent river networks, derived from and consistent\nwith other HydroSHEDS datasets. These data are based on 15 arc-seconds\n(approx. 500 m at the equator) resolution raster data.\n\n[Mapping the world's free-flowing rivers: data set and technical documentation](\nhttps://figshare.com/articles/Mapping_the_world_s_free-flowing_rivers_data_set_and_technical_documentation/7688801)\n\nNote that the quality of the HydroSHEDS data is significantly lower for regions above\n60 degrees northern latitude as there is no underlying SRTM elevation data available\nand thus a coarser-resolution DEM was (HYDRO1k provided by USGS).\n\nHydroSHEDS was developed by the World Wildlife Fund (WWF)\nConservation Science Program in partnership with the U.S. Geological\nSurvey, the International Centre for Tropical Agriculture, The\nNature Conservancy, and the Center for Environmental Systems Research\nof the University of Kassel, Germany.\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -90,
+          180,
+          90
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2000-02-11T00:00:00Z",
+          "2000-02-22T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "surface-ground-water"
+  ],
+  "gee:terms_of_use": "HydroSHEDS data are free for non-commercial and commercial\nuse. For more information, please refer to the [License Agreement](https://www.hydrosheds.org/page/license).\n",
+  "gee:type": "table",
+  "gee:user_uploaded": true,
+  "id": "WWF/HydroSHEDS/v1/FreeFlowingRivers",
+  "keywords": [
+    "flow-regulation",
+    "geophysical",
+    "hydrography",
+    "hydrology",
+    "hydrosheds",
+    "river-networks",
+    "srtm",
+    "surface-ground-water",
+    "table",
+    "water",
+    "wwf"
+  ],
+  "license": "proprietary",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/WWF_HydroSHEDS_v1_FreeFlowingRivers.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/WWF/WWF_HydroSHEDS_v1_FreeFlowingRivers",
+      "rel": "related",
+      "title": "Run the example for WWF/HydroSHEDS/v1/FreeFlowingRivers in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/WWF/WWF_HydroSHEDS_v1_FreeFlowingRivers_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/WWF_HydroSHEDS_v1_FreeFlowingRivers#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/WWF/WWF_HydroSHEDS_v1_FreeFlowingRivers_FeatureView",
+      "rel": "related",
+      "title": "Run the example for WWF/HydroSHEDS/v1/FreeFlowingRivers in the Earth Engine Code Editor",
+      "type": "text/html"
+    }
+  ],
+  "providers": [
+    {
+      "name": "WWF",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://www.hydrosheds.org/"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/WWF_HydroSHEDS_v1_FreeFlowingRivers"
+    }
+  ],
+  "sci:citation": "Lehner, B., Verdin, K., Jarvis, A. (2008): New global hydrography\nderived from spaceborne elevation data. Eos, Transactions, AGU,\n89(10): 93-94.\n",
+  "sci:publications": [
+    {
+      "citation": "Grill, G., Lehner, B., Thieme, M., Geenen, B., Tickner, D., Antonelli, F., Babu, S., Borrelli,\nP., Cheng, L., Crochetiere, H. and Macedo, H.E., 2019. Mapping the world's free-flowing rivers.\nNature, 569(7755), p.215. Data is available at www.hydrosheds.org\n"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "gee:feature_view_ingestion_params": {
+      "max_features_per_tile": 1500,
+      "thinning_ranking": [
+        "BB_LEN_KM DESC"
+      ],
+      "thinning_strategy": "GLOBALLY_CONSISTENT"
+    },
+    "gee:schema": [
+      {
+        "description": "Basin Identifier. Identifies the hydrological river basin according to the\nHydroSHEDS framework",
+        "name": "BAS_ID",
+        "type": "INT"
+      },
+      {
+        "description": "Basin Name (if available). Based on HydroSHEDS original basins and other sources.",
+        "name": "BAS_NAME",
+        "type": "STRING"
+      },
+      {
+        "description": "Backbone river discharge order. River Order (RIV_ORD) of the most downstream\nreach of the backbone river (BB_ID).\n",
+        "name": "BB_DIS_ORD",
+        "type": "INT"
+      },
+      {
+        "description": "Backbone River Identifier. Represents the contiguous river unit (defined as\nflow path from source/headwater to sink/terminus).\n",
+        "name": "BB_ID",
+        "type": "INT"
+      },
+      {
+        "description": "Backbone river length. Sum of length (LENGTH_KM) of the river reaches of the\nbackbone river (BB_ID).",
+        "name": "BB_LEN_KM",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Ocean connectivity. Determines if river reach is part of a backbone river (BB_ID)\nthat is directly connected to the ocean (value=1) or not (value=0). Used to summarize\nstatistics based on connectivity to ocean.\n",
+        "name": "BB_OCEAN",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Backbone river volume. Sum of volume (VOLUME_TCM) of the river reaches of the\nbackbone river (BB_ID).",
+        "name": "BB_VOL_TCM",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Name of the continent. See CON_ID.",
+        "name": "CONTINENT",
+        "type": "STRING"
+      },
+      {
+        "description": "Identifier for the continent to which the reach belongs. Continent boundaries are\ndelineated based on HydroBASINS.\n * 1 = North America\n * 2 = South America\n * 3 = Europe\n * 4 = Africa\n * 5 = Asia\n * 6 = Australia\n",
+        "name": "CON_ID",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Country name",
+        "name": "COUNTRY",
+        "type": "STRING"
+      },
+      {
+        "description": "Connectivity Status. Index from 0 to 100%; 100% = full connectivity; 0% = no connectivity.",
+        "name": "CSI",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Dominant pressure factor (DOM). Possible field values are: DOF; DOR; SED; USE; RDD; URB.",
+        "name": "CSI_D",
+        "type": "STRING"
+      },
+      {
+        "description": "CSI above or below free-flowing threshold. Indicates if the CSI value of a river\nreach is below (value = 0) or above (value = 1) the threshold of 95%. The attribute\nis used to calculate the free-flowing status of the river (see CSI_FF1 and CSI_FF2).\n",
+        "name": "CSI_FF",
+        "type": "INT"
+      },
+      {
+        "description": "Free-flowing status (two categories). Indicates river reaches that belong to a\nriver with \"freeflowing\" status (value = 1) or \"non-free-flowing\" status (value = 3).\nNote that the value 2 is reserved for river stretches with \"good connectivity\"\nstatus (see CSI_FF2).\n",
+        "name": "CSI_FF1",
+        "type": "INT"
+      },
+      {
+        "description": "Free-flowing status (three categories). Indicates river reaches that belong\nto a river with \"free flowing\" status (value = 1), or a river stretch with\n\"good connectivity\" status (value = 2) or a river or river stretch with\n\"impacted\" status(value = 3).\n",
+        "name": "CSI_FF2",
+        "type": "INT"
+      },
+      {
+        "description": "River stretch identifier. Additional identifier to distinguish contiguous\nriver stretches.",
+        "name": "CSI_FFID",
+        "type": "INT"
+      },
+      {
+        "description": "Average long-term (1971-2000) naturalized discharge in cubic meters per second (CMS).",
+        "name": "DIS_AV_CMS",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Degree of Fragmentation. Index from 0 to 100% (see extended Data figure 5a of manuscript).",
+        "name": "DOF",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Degree of Regulation. Index from 0 to 100% (see extended Data figure 5b of manuscript).",
+        "name": "DOR",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Sum of erosion in tons per year per river reach. Calculated as the sum\nof sediment erosion within the river reach catchment (i.e., sediment erosion\nis not accumulated along the river network).\n",
+        "name": "ERO_YLD_TO",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Inundation (floodplain) extent in river reach catchment (%).",
+        "name": "FLD",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "The feature ID.",
+        "name": "GOID",
+        "type": "INT"
+      },
+      {
+        "description": "Indicates the presence (1) or absence (0) of one or more waterfalls\nalong the river reach.",
+        "name": "HYFALL",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Filter field. In Grill et al. (2019), we considered all river reaches for\nrouting purposes, but only analyzed and produced results for a subset of\nriver reaches (INC = 1).\n",
+        "name": "INC",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Length of the river reach in kilometers.",
+        "name": "LENGTH_KM",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Identifies the NOID of the next downstream river reach. If value=0, the river reach\nrepresents a terminal reach (ocean, inland sink).\n",
+        "name": "NDOID",
+        "type": "INT"
+      },
+      {
+        "description": "Network Object Identifier. Same purpose as GOID'",
+        "name": "NOID",
+        "type": "INT"
+      },
+      {
+        "description": "Identifies the NOIDs of the next upstream river reach. If there is \"NoData\"\ngiven, the reach is a headwater reach. Otherwise, the field holds 2 or more\nNOIDs. In the case of multiple NOIDs, the NOIDs are separated by an underscore.\n",
+        "name": "NUOID",
+        "type": "STRING"
+      },
+      {
+        "description": "Object Identifier",
+        "name": "OBJECTID",
+        "type": "INT"
+      },
+      {
+        "description": "Road construction. Index from 0 to 100% (see extended Data figure 5e of manuscript).",
+        "name": "RDD",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Reach Identifier. The reach identifier can be used to link this dataset to\nthe HydroATLAS database.",
+        "name": "REACH_ID",
+        "type": "INT"
+      },
+      {
+        "description": "River order. River order is here defined and calculated based on the long-term\naverage discharge (DIS_AV_CMS) using logarithmic progression:\n * 1 = > 100000\n * 2 = 10000 - 100000\n * 3 = 1000 - 10000\n * 4 = 100 - 1000\n * 5 = 10 - 100\n * 6 = 1 - 10\n * 7 = 0.1 - 1\n * 8 = 0.01 - 0.1\n * 9 = 0.001 - 0.01\n * 10 = < 0.001\n",
+        "name": "RIV_ORD",
+        "type": "INT"
+      },
+      {
+        "description": "Sediment trapping. Index from 0 to 100% (see extended Data figure 5c of manuscript).",
+        "name": "SED",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Use field LENGTH_KM instead.",
+        "name": "Shape_Leng",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Upstream watershed area of river reach in square kilometers (SKM).",
+        "name": "UPLAND_SKM",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Urbanization. Index from 0 to 100% (see extended Data figure 5f of manuscript).",
+        "name": "URB",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Water consumption. Index from 0 to 100% (see extended Data figure 5d of manuscript).",
+        "name": "USE",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Volume of the reach channel in thousand cubic meters (TCM). Calculated using width,\nlength and depth of river channel.\n",
+        "name": "VOLUME_TCM",
+        "type": "DOUBLE"
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "Free Flowing Rivers",
+        "lookat": {
+          "lat": 40.74101,
+          "lon": -73.99172,
+          "zoom": 12
+        },
+        "table_visualization": {
+          "color": "b2b2b3",
+          "width": 1
+        }
+      },
+      {
+        "display_name": "Free Flowing Rivers",
+        "visualize_as": "FeatureView"
+      }
+    ]
+  },
+  "title": "WWF HydroSHEDS Free Flowing Rivers Network v1",
+  "type": "Collection",
+  "gee:status": "ready"
+}

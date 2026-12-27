@@ -1,0 +1,60 @@
+{
+  "description": "Surface [Urban Heat Islands (UHI)](https://yceo.yale.edu/research/global-surface-uhi-explorer) datasets from\n[Yale Center for Earth Observation (YCEO)](https://yceo.yale.edu/).\n",
+  "id": "YALE",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/YALE/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/YALE/YALE_YCEO_UHI_Summer_UHI_yearly_pixel_v4.json",
+      "rel": "child",
+      "title": "YALE_YCEO_UHI_Summer_UHI_yearly_pixel_v4",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/YALE/YALE_YCEO_UHI_UHI_all_averaged_v4.json",
+      "rel": "child",
+      "title": "YALE_YCEO_UHI_UHI_all_averaged_v4",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/YALE/YALE_YCEO_UHI_UHI_monthly_averaged_v4.json",
+      "rel": "child",
+      "title": "YALE_YCEO_UHI_UHI_monthly_averaged_v4",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/YALE/YALE_YCEO_UHI_UHI_yearly_averaged_v4.json",
+      "rel": "child",
+      "title": "YALE_YCEO_UHI_UHI_yearly_averaged_v4",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/YALE/YALE_YCEO_UHI_UHI_yearly_pixel_v4.json",
+      "rel": "child",
+      "title": "YALE_YCEO_UHI_UHI_yearly_pixel_v4",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/YALE/YALE_YCEO_UHI_Winter_UHI_yearly_pixel_v4.json",
+      "rel": "child",
+      "title": "YALE_YCEO_UHI_Winter_UHI_yearly_pixel_v4",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "YALE",
+  "type": "Catalog"
+}

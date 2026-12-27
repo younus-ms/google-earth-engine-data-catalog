@@ -1,0 +1,30 @@
+{
+  "description": "Orthophotos of Slovakia.\nAn orthophoto is an aerial photograph or satellite imagery geometrically\ncorrected such that the scale is uniform.\n\nThis catalog is dedicated to Spain Orthophotos from a variety of sources.\n",
+  "id": "Slovakia",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Slovakia/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Slovakia/Slovakia_orthos_25cm.json",
+      "rel": "child",
+      "title": "Slovakia_orthos_25cm",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "Slovakia",
+  "type": "Catalog"
+}

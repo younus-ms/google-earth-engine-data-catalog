@@ -1,0 +1,1345 @@
+{
+  "description": "The MOD09CMG Version 6.1 product provides an estimate of the surface\nspectral reflectance of Terra Moderate Resolution Imaging Spectroradiometer\n(MODIS) Bands 1 through 7, resampled to 5600 meter pixel resolution and\ncorrected for atmospheric conditions such as gasses, aerosols, and Rayleigh\nscattering. The MOD09CMG data product provides 25 layers including MODIS\nbands 1 through 7; Brightness Temperature data from thermal bands 20, 21,\n31, and 32; along with Quality Assurance (QA) and observation bands.\nThis product is based on a Climate Modeling Grid (CMG) for use in climate\nsimulation models.\n\nNote that scale factors and offsets described in the MODIS documentation\nfor MOD09CMG bands are already applied to assets ingested into Earth\nEngine.\n\nDocumentation:\n\n* [User's Guide](https://lpdaac.usgs.gov/documents/925/MOD09_User_Guide_V61.pdf)\n\n* [Algorithm Theoretical Basis Document (ATBD)](https://lpdaac.usgs.gov/documents/305/MOD09_ATBD.pdf)\n\n* [General Documentation](https://ladsweb.modaps.eosdis.nasa.gov/filespec/MODIS/61/MOD09CMG)\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -90,
+          180,
+          90
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2000-02-24T00:00:00Z",
+          "2026-12-01T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "satellite-imagery"
+  ],
+  "gee:interval": {
+    "interval": 1,
+    "type": "cadence",
+    "unit": "day"
+  },
+  "gee:provider_ids": [
+    "C2565788876-LPCLOUD"
+  ],
+  "gee:terms_of_use": "MODIS data and products acquired through the LP DAAC\nhave no restrictions on subsequent use, sale, or redistribution.\n",
+  "gee:type": "image_collection",
+  "id": "MODIS/061/MOD09CMG",
+  "keywords": [
+    "brightness-temperature",
+    "ozone",
+    "satellite-imagery",
+    "surface-reflectance",
+    "terra"
+  ],
+  "license": "proprietary",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MOD09CMG.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/MODIS/MODIS_061_MOD09CMG",
+      "rel": "related",
+      "title": "Run the example for MODIS/061/MOD09CMG in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/MODIS/MODIS_061_MOD09CMG_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MOD09CMG#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "href": "https://doi.org/10.5067/MODIS/MOD09CMG.061",
+      "rel": "cite-as"
+    }
+  ],
+  "providers": [
+    {
+      "name": "NASA LP DAAC at the USGS EROS Center",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://doi.org/10.5067/MODIS/MOD09CMG.061"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MOD09CMG"
+    }
+  ],
+  "sci:citation": "Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)\nfor information on citing LP DAAC datasets.\n",
+  "sci:doi": "10.5067/MODIS/MOD09CMG.061",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "Coarse_Resolution_Band_3_Path_Radiance": {
+      "gee:estimated_range": false,
+      "maximum": 1.6,
+      "minimum": -0.01
+    },
+    "Coarse_Resolution_Brightness_Temperature_Band_20": {
+      "gee:estimated_range": false,
+      "maximum": 400,
+      "minimum": 0.01
+    },
+    "Coarse_Resolution_Brightness_Temperature_Band_21": {
+      "gee:estimated_range": false,
+      "maximum": 400,
+      "minimum": 0.01
+    },
+    "Coarse_Resolution_Brightness_Temperature_Band_31": {
+      "gee:estimated_range": false,
+      "maximum": 400,
+      "minimum": 0.01
+    },
+    "Coarse_Resolution_Brightness_Temperature_Band_32": {
+      "gee:estimated_range": false,
+      "maximum": 400,
+      "minimum": 0.01
+    },
+    "Coarse_Resolution_Granule_Time": {
+      "gee:estimated_range": false,
+      "maximum": 2355,
+      "minimum": 1
+    },
+    "Coarse_Resolution_Internal_CM": {
+      "gee:estimated_range": false,
+      "maximum": 8191,
+      "minimum": 1
+    },
+    "Coarse_Resolution_Number_Mapping": {
+      "gee:estimated_range": false,
+      "maximum": 2097151,
+      "minimum": 1
+    },
+    "Coarse_Resolution_Ozone": {
+      "gee:estimated_range": false,
+      "maximum": 0.6375,
+      "minimum": 0.0025
+    },
+    "Coarse_Resolution_QA": {
+      "gee:estimated_range": false,
+      "maximum": 1073741824,
+      "minimum": 1
+    },
+    "Coarse_Resolution_Relative_Azimuth_Angle": {
+      "gee:estimated_range": false,
+      "maximum": 180,
+      "minimum": -180
+    },
+    "Coarse_Resolution_Solar_Zenith_Angle": {
+      "gee:estimated_range": false,
+      "maximum": 180,
+      "minimum": 0
+    },
+    "Coarse_Resolution_State_QA": {
+      "gee:estimated_range": false,
+      "maximum": 65535,
+      "minimum": 1
+    },
+    "Coarse_Resolution_Surface_Reflectance_Band_1": {
+      "gee:estimated_range": false,
+      "maximum": 1.6,
+      "minimum": -0.01
+    },
+    "Coarse_Resolution_Surface_Reflectance_Band_2": {
+      "gee:estimated_range": false,
+      "maximum": 1.6,
+      "minimum": -0.01
+    },
+    "Coarse_Resolution_Surface_Reflectance_Band_3": {
+      "gee:estimated_range": false,
+      "maximum": 1.6,
+      "minimum": -0.01
+    },
+    "Coarse_Resolution_Surface_Reflectance_Band_4": {
+      "gee:estimated_range": false,
+      "maximum": 1.6,
+      "minimum": -0.01
+    },
+    "Coarse_Resolution_Surface_Reflectance_Band_5": {
+      "gee:estimated_range": false,
+      "maximum": 1.6,
+      "minimum": -0.01
+    },
+    "Coarse_Resolution_Surface_Reflectance_Band_6": {
+      "gee:estimated_range": false,
+      "maximum": 1.6,
+      "minimum": -0.01
+    },
+    "Coarse_Resolution_Surface_Reflectance_Band_7": {
+      "gee:estimated_range": false,
+      "maximum": 1.6,
+      "minimum": -0.01
+    },
+    "Coarse_Resolution_View_Zenith_Angle": {
+      "gee:estimated_range": false,
+      "maximum": 180,
+      "minimum": 0
+    },
+    "eo:bands": [
+      {
+        "description": "Surface reflectance for band 1",
+        "gee:units": "Dimensionless",
+        "gee:wavelength": "620-670nm",
+        "name": "Coarse_Resolution_Surface_Reflectance_Band_1",
+        "gsd": [
+          5600
+        ]
+      },
+      {
+        "description": "Surface reflectance for band 2",
+        "gee:units": "Dimensionless",
+        "gee:wavelength": "841-876nm",
+        "name": "Coarse_Resolution_Surface_Reflectance_Band_2",
+        "gsd": [
+          5600
+        ]
+      },
+      {
+        "description": "Surface reflectance for band 3",
+        "gee:units": "Dimensionless",
+        "gee:wavelength": "459-479nm",
+        "name": "Coarse_Resolution_Surface_Reflectance_Band_3",
+        "gsd": [
+          5600
+        ]
+      },
+      {
+        "description": "Surface reflectance for band 4",
+        "gee:units": "Dimensionless",
+        "gee:wavelength": "545-565nm",
+        "name": "Coarse_Resolution_Surface_Reflectance_Band_4",
+        "gsd": [
+          5600
+        ]
+      },
+      {
+        "description": "Surface reflectance for band 5",
+        "gee:units": "Dimensionless",
+        "gee:wavelength": "1230-1250nm",
+        "name": "Coarse_Resolution_Surface_Reflectance_Band_5",
+        "gsd": [
+          5600
+        ]
+      },
+      {
+        "description": "Surface reflectance for band 6",
+        "gee:units": "Dimensionless",
+        "gee:wavelength": "1628-1652nm",
+        "name": "Coarse_Resolution_Surface_Reflectance_Band_6",
+        "gsd": [
+          5600
+        ]
+      },
+      {
+        "description": "Surface reflectance for band 7",
+        "gee:units": "Dimensionless",
+        "gee:wavelength": "2105-2155nm",
+        "name": "Coarse_Resolution_Surface_Reflectance_Band_7",
+        "gsd": [
+          5600
+        ]
+      },
+      {
+        "description": "Solar Zenith Angle",
+        "gee:units": "deg",
+        "name": "Coarse_Resolution_Solar_Zenith_Angle",
+        "gsd": [
+          5600
+        ]
+      },
+      {
+        "description": "View Zenith Angle",
+        "gee:units": "deg",
+        "name": "Coarse_Resolution_View_Zenith_Angle",
+        "gsd": [
+          5600
+        ]
+      },
+      {
+        "description": "Relative Azimuth Angle",
+        "gee:units": "deg",
+        "name": "Coarse_Resolution_Relative_Azimuth_Angle",
+        "gsd": [
+          5600
+        ]
+      },
+      {
+        "description": "Ozone Resolution",
+        "gee:units": "atm cm",
+        "name": "Coarse_Resolution_Ozone",
+        "gsd": [
+          5600
+        ]
+      },
+      {
+        "description": "Band 20 Brightness Temperature",
+        "gee:units": "K",
+        "gee:wavelength": "3.360-3.840\u00b5m",
+        "name": "Coarse_Resolution_Brightness_Temperature_Band_20",
+        "gsd": [
+          5600
+        ]
+      },
+      {
+        "description": "Band 21 Brightness Temperature",
+        "gee:units": "K",
+        "gee:wavelength": "3.929-3.989\u00b5m",
+        "name": "Coarse_Resolution_Brightness_Temperature_Band_21",
+        "gsd": [
+          5600
+        ]
+      },
+      {
+        "description": "Band 31 Brightness Temperature",
+        "gee:units": "K",
+        "gee:wavelength": "10.780-11.280\u00b5m",
+        "name": "Coarse_Resolution_Brightness_Temperature_Band_31",
+        "gsd": [
+          5600
+        ]
+      },
+      {
+        "description": "Band 32 Brightness Temperature",
+        "gee:units": "K",
+        "gee:wavelength": "11.770-12.270\u00b5m",
+        "name": "Coarse_Resolution_Brightness_Temperature_Band_32",
+        "gsd": [
+          5600
+        ]
+      },
+      {
+        "description": "Granule time of day, as HHMM",
+        "name": "Coarse_Resolution_Granule_Time",
+        "gsd": [
+          5600
+        ]
+      },
+      {
+        "description": "Band 3 Radiance",
+        "gee:units": "Dimensionless",
+        "name": "Coarse_Resolution_Band_3_Path_Radiance",
+        "gsd": [
+          5600
+        ]
+      },
+      {
+        "description": "Quality Assurance",
+        "gee:bitmask": {
+          "bitmask_parts": [
+            {
+              "bit_count": 2,
+              "description": "MODLAND QA bits",
+              "first_bit": 0,
+              "values": [
+                {
+                  "description": "Corrected product produced at ideal quality  - all bands",
+                  "value": 0
+                },
+                {
+                  "description": "Corrected product produced at less than ideal quality - some or all bands",
+                  "value": 1
+                },
+                {
+                  "description": "Corrected product not produced due to cloud effects - all bands",
+                  "value": 2
+                },
+                {
+                  "description": "Corrected product not produced for other reasons\n- some or all bands, may be fill value (11) [Note that\na value of (11) overrides a value of (01)]\n",
+                  "value": 3
+                }
+              ]
+            },
+            {
+              "bit_count": 4,
+              "description": "Band 1 data quality, four bit range",
+              "first_bit": 2,
+              "values": [
+                {
+                  "description": "Highest quality",
+                  "value": 0
+                },
+                {
+                  "description": "Noisy detector",
+                  "value": 7
+                },
+                {
+                  "description": "Dead detector, data interpolated in L1B",
+                  "value": 8
+                },
+                {
+                  "description": "Solar zenith >= 86 degrees",
+                  "value": 9
+                },
+                {
+                  "description": "Solar zenith >= 85 and < 86 degrees",
+                  "value": 10
+                },
+                {
+                  "description": "Missing input",
+                  "value": 11
+                },
+                {
+                  "description": "Internal constant used in place of climatological data for at least one atmospheric constant",
+                  "value": 12
+                },
+                {
+                  "description": "Correction out of bounds, pixel constrained to extreme allowable value",
+                  "value": 13
+                },
+                {
+                  "description": "L1B data faulty",
+                  "value": 14
+                },
+                {
+                  "description": "Not processed due to deep ocean or clouds",
+                  "value": 15
+                }
+              ]
+            },
+            {
+              "bit_count": 4,
+              "description": "Band 2 data quality, four bit range",
+              "first_bit": 6,
+              "values": [
+                {
+                  "description": "Highest quality",
+                  "value": 0
+                },
+                {
+                  "description": "Noisy detector",
+                  "value": 7
+                },
+                {
+                  "description": "Dead detector, data interpolated in L1B",
+                  "value": 8
+                },
+                {
+                  "description": "Solar zenith >= 86 degrees",
+                  "value": 9
+                },
+                {
+                  "description": "Solar zenith >= 85 and < 86 degrees",
+                  "value": 10
+                },
+                {
+                  "description": "Missing input",
+                  "value": 11
+                },
+                {
+                  "description": "Internal constant used in place of climatological data for at least one atmospheric constant",
+                  "value": 12
+                },
+                {
+                  "description": "Correction out of bounds, pixel constrained to extreme allowable value",
+                  "value": 13
+                },
+                {
+                  "description": "L1B data faulty",
+                  "value": 14
+                },
+                {
+                  "description": "Not processed due to deep ocean or clouds",
+                  "value": 15
+                }
+              ]
+            },
+            {
+              "bit_count": 4,
+              "description": "Band 3 data quality, four bit range",
+              "first_bit": 10,
+              "values": [
+                {
+                  "description": "Highest quality",
+                  "value": 0
+                },
+                {
+                  "description": "Noisy detector",
+                  "value": 7
+                },
+                {
+                  "description": "Dead detector, data interpolated in L1B",
+                  "value": 8
+                },
+                {
+                  "description": "Solar zenith >= 86 degrees",
+                  "value": 9
+                },
+                {
+                  "description": "Solar zenith >= 85 and < 86 degrees",
+                  "value": 10
+                },
+                {
+                  "description": "Missing input",
+                  "value": 11
+                },
+                {
+                  "description": "Internal constant used in place of climatological data for at least one atmospheric constant",
+                  "value": 12
+                },
+                {
+                  "description": "Correction out of bounds, pixel constrained to extreme allowable value",
+                  "value": 13
+                },
+                {
+                  "description": "L1B data faulty",
+                  "value": 14
+                },
+                {
+                  "description": "Not processed due to deep ocean or clouds",
+                  "value": 15
+                }
+              ]
+            },
+            {
+              "bit_count": 4,
+              "description": "Band 4 data quality, four bit range",
+              "first_bit": 14,
+              "values": [
+                {
+                  "description": "Highest quality",
+                  "value": 0
+                },
+                {
+                  "description": "Noisy detector",
+                  "value": 7
+                },
+                {
+                  "description": "Dead detector, data interpolated in L1B",
+                  "value": 8
+                },
+                {
+                  "description": "Solar zenith >= 86 degrees",
+                  "value": 9
+                },
+                {
+                  "description": "Solar zenith >= 85 and < 86 degrees",
+                  "value": 10
+                },
+                {
+                  "description": "Missing input",
+                  "value": 11
+                },
+                {
+                  "description": "Internal constant used in place of climatological data for at least one atmospheric constant",
+                  "value": 12
+                },
+                {
+                  "description": "Correction out of bounds, pixel constrained to extreme allowable value",
+                  "value": 13
+                },
+                {
+                  "description": "L1B data faulty",
+                  "value": 14
+                },
+                {
+                  "description": "Not processed due to deep ocean or clouds",
+                  "value": 15
+                }
+              ]
+            },
+            {
+              "bit_count": 4,
+              "description": "Band 5 data quality, four bit range",
+              "first_bit": 18,
+              "values": [
+                {
+                  "description": "Highest quality",
+                  "value": 0
+                },
+                {
+                  "description": "Noisy detector",
+                  "value": 7
+                },
+                {
+                  "description": "Dead detector, data interpolated in L1B",
+                  "value": 8
+                },
+                {
+                  "description": "Solar zenith >= 86 degrees",
+                  "value": 9
+                },
+                {
+                  "description": "Solar zenith >= 85 and < 86 degrees",
+                  "value": 10
+                },
+                {
+                  "description": "Missing input",
+                  "value": 11
+                },
+                {
+                  "description": "Internal constant used in place of climatological data for at least one atmospheric constant",
+                  "value": 12
+                },
+                {
+                  "description": "Correction out of bounds, pixel constrained to extreme allowable value",
+                  "value": 13
+                },
+                {
+                  "description": "L1B data faulty",
+                  "value": 14
+                },
+                {
+                  "description": "Not processed due to deep ocean or clouds",
+                  "value": 15
+                }
+              ]
+            },
+            {
+              "bit_count": 4,
+              "description": "Band 6 data quality, four bit range",
+              "first_bit": 22,
+              "values": [
+                {
+                  "description": "Highest quality",
+                  "value": 0
+                },
+                {
+                  "description": "Noisy detector",
+                  "value": 7
+                },
+                {
+                  "description": "Dead detector, data interpolated in L1B",
+                  "value": 8
+                },
+                {
+                  "description": "Solar zenith >= 86 degrees",
+                  "value": 9
+                },
+                {
+                  "description": "Solar zenith >= 85 and < 86 degrees",
+                  "value": 10
+                },
+                {
+                  "description": "Missing input",
+                  "value": 11
+                },
+                {
+                  "description": "Internal constant used in place of climatological data for at least one atmospheric constant",
+                  "value": 12
+                },
+                {
+                  "description": "Correction out of bounds, pixel constrained to extreme allowable value",
+                  "value": 13
+                },
+                {
+                  "description": "L1B data faulty",
+                  "value": 14
+                },
+                {
+                  "description": "Not processed due to deep ocean or clouds",
+                  "value": 15
+                }
+              ]
+            },
+            {
+              "bit_count": 4,
+              "description": "Band 7 data quality, four bit range",
+              "first_bit": 26,
+              "values": [
+                {
+                  "description": "Highest quality",
+                  "value": 0
+                },
+                {
+                  "description": "Noisy detector",
+                  "value": 7
+                },
+                {
+                  "description": "Dead detector, data interpolated in L1B",
+                  "value": 8
+                },
+                {
+                  "description": "Solar zenith >= 86 degrees",
+                  "value": 9
+                },
+                {
+                  "description": "Solar zenith >= 85 and < 86 degrees",
+                  "value": 10
+                },
+                {
+                  "description": "Missing input",
+                  "value": 11
+                },
+                {
+                  "description": "Internal constant used in place of climatological data for at least one atmospheric constant",
+                  "value": 12
+                },
+                {
+                  "description": "Correction out of bounds, pixel constrained to extreme allowable value",
+                  "value": 13
+                },
+                {
+                  "description": "L1B data faulty",
+                  "value": 14
+                },
+                {
+                  "description": "Not processed due to deep ocean or clouds",
+                  "value": 15
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Atmospheric correction performed",
+              "first_bit": 30,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Adjacency correction performed",
+              "first_bit": 31,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "total_bit_count": 32
+        },
+        "name": "Coarse_Resolution_QA",
+        "gsd": [
+          5600
+        ]
+      },
+      {
+        "description": "Internal Cloud Mask",
+        "gee:bitmask": {
+          "bitmask_parts": [
+            {
+              "bit_count": 1,
+              "description": "Cloudy",
+              "first_bit": 0,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Clear",
+              "first_bit": 1,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "High clouds",
+              "first_bit": 2,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Low clouds",
+              "first_bit": 3,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Snow",
+              "first_bit": 4,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Fire",
+              "first_bit": 5,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Sun glint",
+              "first_bit": 6,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Dust",
+              "first_bit": 7,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Cloud shadow",
+              "first_bit": 8,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Pixel is adjacent to cloud",
+              "first_bit": 9,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 2,
+              "description": "Cirrus",
+              "first_bit": 10,
+              "values": [
+                {
+                  "description": "None",
+                  "value": 0
+                },
+                {
+                  "description": "Small",
+                  "value": 1
+                },
+                {
+                  "description": "Average",
+                  "value": 2
+                },
+                {
+                  "description": "High",
+                  "value": 3
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Pan flag",
+              "first_bit": 12,
+              "values": [
+                {
+                  "description": "No salt pan",
+                  "value": 0
+                },
+                {
+                  "description": "Salt pan",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Criteria used for aerosol retrieval",
+              "first_bit": 13,
+              "values": [
+                {
+                  "description": "Criterion 1",
+                  "value": 0
+                },
+                {
+                  "description": "Criterion 2",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "AOT (aerosol optical thickness) has climatological values",
+              "first_bit": 14,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Pixel has interpolated TR, PR or SA data",
+              "first_bit": 15,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "total_bit_count": 16
+        },
+        "name": "Coarse_Resolution_Internal_CM",
+        "gsd": [
+          5600
+        ]
+      },
+      {
+        "description": "State Quality Assurance",
+        "gee:bitmask": {
+          "bitmask_parts": [
+            {
+              "bit_count": 2,
+              "description": "Cloud state",
+              "first_bit": 0,
+              "values": [
+                {
+                  "description": "Clear",
+                  "value": 0
+                },
+                {
+                  "description": "Cloudy",
+                  "value": 1
+                },
+                {
+                  "description": "Mixed",
+                  "value": 2
+                },
+                {
+                  "description": "Not set, assumed clear",
+                  "value": 3
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Cloud shadow",
+              "first_bit": 2,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 3,
+              "description": "Land/water flag",
+              "first_bit": 3,
+              "values": [
+                {
+                  "description": "Shallow ocean",
+                  "value": 0
+                },
+                {
+                  "description": "Land",
+                  "value": 1
+                },
+                {
+                  "description": "Ocean coastlines and lake shorelines",
+                  "value": 2
+                },
+                {
+                  "description": "Shallow inland water",
+                  "value": 3
+                },
+                {
+                  "description": "Ephemeral water",
+                  "value": 4
+                },
+                {
+                  "description": "Deep inland water",
+                  "value": 5
+                },
+                {
+                  "description": "Continental/moderate ocean",
+                  "value": 6
+                },
+                {
+                  "description": "Deep ocean",
+                  "value": 7
+                }
+              ]
+            },
+            {
+              "bit_count": 2,
+              "description": "Aerosol quantity",
+              "first_bit": 6,
+              "values": [
+                {
+                  "description": "Climatology",
+                  "value": 0
+                },
+                {
+                  "description": "Low",
+                  "value": 1
+                },
+                {
+                  "description": "Average",
+                  "value": 2
+                },
+                {
+                  "description": "High",
+                  "value": 3
+                }
+              ]
+            },
+            {
+              "bit_count": 2,
+              "description": "Cirrus detected",
+              "first_bit": 8,
+              "values": [
+                {
+                  "description": "None",
+                  "value": 0
+                },
+                {
+                  "description": "Small",
+                  "value": 1
+                },
+                {
+                  "description": "Average",
+                  "value": 2
+                },
+                {
+                  "description": "High",
+                  "value": 3
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Internal cloud algorithm flag",
+              "first_bit": 10,
+              "values": [
+                {
+                  "description": "No cloud",
+                  "value": 0
+                },
+                {
+                  "description": "Cloud",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Internal fire algorithm flag",
+              "first_bit": 11,
+              "values": [
+                {
+                  "description": "No fire",
+                  "value": 0
+                },
+                {
+                  "description": "Fire",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "MOD35 snow/ice flag",
+              "first_bit": 12,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Pixel is adjacent to cloud",
+              "first_bit": 13,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Salt pan",
+              "first_bit": 14,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Internal snow mask",
+              "first_bit": 15,
+              "values": [
+                {
+                  "description": "No snow",
+                  "value": 0
+                },
+                {
+                  "description": "Snow",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "total_bit_count": 16
+        },
+        "name": "Coarse_Resolution_State_QA",
+        "gsd": [
+          5600
+        ]
+      },
+      {
+        "description": "Number Mapping Cloud/Snow",
+        "gee:bitmask": {
+          "bitmask_parts": [
+            {
+              "bit_count": 8,
+              "description": "Number of pixel mapping flagged as cloudy",
+              "first_bit": 0
+            },
+            {
+              "bit_count": 8,
+              "description": "Number of pixel mapping flagged as cloud shadow",
+              "first_bit": 8
+            },
+            {
+              "bit_count": 8,
+              "description": "Number of pixel mapping flagged as adjacent to cloud",
+              "first_bit": 16
+            },
+            {
+              "bit_count": 8,
+              "description": "Number of pixel mapping flagged for snow",
+              "first_bit": 24
+            }
+          ],
+          "total_bit_count": 32
+        },
+        "name": "Coarse_Resolution_Number_Mapping",
+        "gsd": [
+          5600
+        ]
+      },
+      {
+        "description": "Number of 500m pixels used in average",
+        "name": "number_of_500m_pixels_averaged_b3",
+        "gsd": [
+          5600
+        ]
+      },
+      {
+        "description": "Number of 500m pixels rejected for use",
+        "name": "number_of_500m_rej_detector",
+        "gsd": [
+          5600
+        ]
+      },
+      {
+        "description": "Number of 250m pixels used in b1-2 average",
+        "name": "number_of_250m_pixels_averaged_b1-2",
+        "gsd": [
+          5600
+        ]
+      },
+      {
+        "description": "Number of pixels used in average",
+        "name": "n_pixels_averaged",
+        "gsd": [
+          5600
+        ]
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "True Color",
+        "image_visualization": {
+          "band_vis": {
+            "bands": [
+              "Coarse_Resolution_Surface_Reflectance_Band_1",
+              "Coarse_Resolution_Surface_Reflectance_Band_2",
+              "Coarse_Resolution_Surface_Reflectance_Band_3"
+            ],
+            "max": [
+              1
+            ],
+            "min": [
+              -0.4
+            ]
+          }
+        },
+        "lookat": {
+          "lat": 46.529,
+          "lon": 6.746,
+          "zoom": 6
+        }
+      }
+    ],
+    "gsd": [
+      5600
+    ],
+    "instruments": [
+      "MODIS"
+    ],
+    "n_pixels_averaged": {
+      "gee:estimated_range": false,
+      "maximum": 40,
+      "minimum": 1
+    },
+    "number_of_250m_pixels_averaged_b1-2": {
+      "gee:estimated_range": false,
+      "maximum": 640,
+      "minimum": 1
+    },
+    "number_of_500m_pixels_averaged_b3": {
+      "gee:estimated_range": false,
+      "maximum": 200,
+      "minimum": 1
+    },
+    "number_of_500m_rej_detector": {
+      "gee:estimated_range": false,
+      "maximum": 100,
+      "minimum": 1
+    },
+    "platform": [
+      "Terra"
+    ]
+  },
+  "title": "MOD09CMG.061 Terra Surface Reflectance Daily L3 Global 0.05 Deg CMG",
+  "type": "Collection",
+  "version": "6.1",
+  "gee:status": "ready"
+}

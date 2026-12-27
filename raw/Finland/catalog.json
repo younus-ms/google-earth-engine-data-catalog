@@ -1,0 +1,42 @@
+{
+  "description": "Orthophotos of Finland.\nAn orthophoto is an aerial photograph or satellite imagery geometrically\ncorrected such that the scale is uniform.\n\nThis catalog is dedicated to Finland Orthophotos from a variety of sources.\n",
+  "id": "Finland",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Finland/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Finland/Finland_MAVI_VV_50cm.json",
+      "rel": "child",
+      "title": "Finland_MAVI_VV_50cm",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Finland/Finland_SMK_V_50cm.json",
+      "rel": "child",
+      "title": "Finland_SMK_V_50cm",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Finland/Finland_SMK_VV_50cm.json",
+      "rel": "child",
+      "title": "Finland_SMK_VV_50cm",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "Finland",
+  "type": "Catalog"
+}

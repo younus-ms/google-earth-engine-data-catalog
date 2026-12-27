@@ -1,0 +1,30 @@
+{
+  "description": "An orthophoto is an aerial photograph or satellite imagery geometrically\ncorrected such that the scale is uniform.\n\nThis catalog is dedicated to Orthophotos from a variety of sources.\n",
+  "id": "Switzerland",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Switzerland/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Switzerland/Switzerland_SWISSIMAGE_orthos_10cm.json",
+      "rel": "child",
+      "title": "Switzerland_SWISSIMAGE_orthos_10cm",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "Switzerland",
+  "type": "Catalog"
+}

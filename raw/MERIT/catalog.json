@@ -1,0 +1,42 @@
+{
+  "description": "TODO(b/186640664): Write a summary description of this directory.\n",
+  "id": "MERIT",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MERIT/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MERIT/MERIT_DEM_v1_0_3.json",
+      "rel": "child",
+      "title": "MERIT_DEM_v1_0_3",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MERIT/MERIT_Hydro_reduced_v1_0_1.json",
+      "rel": "child",
+      "title": "MERIT_Hydro_reduced_v1_0_1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MERIT/MERIT_Hydro_v1_0_1.json",
+      "rel": "child",
+      "title": "MERIT_Hydro_v1_0_1",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "MERIT",
+  "type": "Catalog"
+}

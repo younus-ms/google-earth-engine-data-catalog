@@ -1,0 +1,1062 @@
+{
+  "description": "[Moderate Resolution Imaging Spectroradiometer (MODIS)](https://modis.gsfc.nasa.gov/)\ndatasets.\n",
+  "id": "MODIS",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MCD12Q1.json",
+      "rel": "child",
+      "title": "MODIS_006_MCD12Q1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MCD12Q2.json",
+      "rel": "child",
+      "title": "MODIS_006_MCD12Q2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MCD15A3H.json",
+      "rel": "child",
+      "title": "MODIS_006_MCD15A3H",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MCD19A2_GRANULES.json",
+      "rel": "child",
+      "title": "MODIS_006_MCD19A2_GRANULES",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MCD43A1.json",
+      "rel": "child",
+      "title": "MODIS_006_MCD43A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MCD43A2.json",
+      "rel": "child",
+      "title": "MODIS_006_MCD43A2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MCD43A3.json",
+      "rel": "child",
+      "title": "MODIS_006_MCD43A3",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MCD43A4.json",
+      "rel": "child",
+      "title": "MODIS_006_MCD43A4",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MCD43C3.json",
+      "rel": "child",
+      "title": "MODIS_006_MCD43C3",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MCD64A1.json",
+      "rel": "child",
+      "title": "MODIS_006_MCD64A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MOD08_M3.json",
+      "rel": "child",
+      "title": "MODIS_006_MOD08_M3",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MOD09A1.json",
+      "rel": "child",
+      "title": "MODIS_006_MOD09A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MOD09GA.json",
+      "rel": "child",
+      "title": "MODIS_006_MOD09GA",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MOD09GQ.json",
+      "rel": "child",
+      "title": "MODIS_006_MOD09GQ",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MOD09Q1.json",
+      "rel": "child",
+      "title": "MODIS_006_MOD09Q1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MOD10A1.json",
+      "rel": "child",
+      "title": "MODIS_006_MOD10A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MOD11A1.json",
+      "rel": "child",
+      "title": "MODIS_006_MOD11A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MOD11A2.json",
+      "rel": "child",
+      "title": "MODIS_006_MOD11A2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MOD13A1.json",
+      "rel": "child",
+      "title": "MODIS_006_MOD13A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MOD13A2.json",
+      "rel": "child",
+      "title": "MODIS_006_MOD13A2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MOD13Q1.json",
+      "rel": "child",
+      "title": "MODIS_006_MOD13Q1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MOD14A1.json",
+      "rel": "child",
+      "title": "MODIS_006_MOD14A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MOD14A2.json",
+      "rel": "child",
+      "title": "MODIS_006_MOD14A2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MOD15A2H.json",
+      "rel": "child",
+      "title": "MODIS_006_MOD15A2H",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MOD16A2.json",
+      "rel": "child",
+      "title": "MODIS_006_MOD16A2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MOD17A2H.json",
+      "rel": "child",
+      "title": "MODIS_006_MOD17A2H",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MOD17A3H.json",
+      "rel": "child",
+      "title": "MODIS_006_MOD17A3H",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MOD17A3HGF.json",
+      "rel": "child",
+      "title": "MODIS_006_MOD17A3HGF",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MOD44B.json",
+      "rel": "child",
+      "title": "MODIS_006_MOD44B",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MOD44W.json",
+      "rel": "child",
+      "title": "MODIS_006_MOD44W",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MODOCGA.json",
+      "rel": "child",
+      "title": "MODIS_006_MODOCGA",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MYD08_M3.json",
+      "rel": "child",
+      "title": "MODIS_006_MYD08_M3",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MYD09A1.json",
+      "rel": "child",
+      "title": "MODIS_006_MYD09A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MYD09GA.json",
+      "rel": "child",
+      "title": "MODIS_006_MYD09GA",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MYD09GQ.json",
+      "rel": "child",
+      "title": "MODIS_006_MYD09GQ",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MYD09Q1.json",
+      "rel": "child",
+      "title": "MODIS_006_MYD09Q1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MYD10A1.json",
+      "rel": "child",
+      "title": "MODIS_006_MYD10A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MYD11A1.json",
+      "rel": "child",
+      "title": "MODIS_006_MYD11A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MYD11A2.json",
+      "rel": "child",
+      "title": "MODIS_006_MYD11A2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MYD13A1.json",
+      "rel": "child",
+      "title": "MODIS_006_MYD13A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MYD13A2.json",
+      "rel": "child",
+      "title": "MODIS_006_MYD13A2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MYD13Q1.json",
+      "rel": "child",
+      "title": "MODIS_006_MYD13Q1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MYD14A1.json",
+      "rel": "child",
+      "title": "MODIS_006_MYD14A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MYD14A2.json",
+      "rel": "child",
+      "title": "MODIS_006_MYD14A2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MYD15A2H.json",
+      "rel": "child",
+      "title": "MODIS_006_MYD15A2H",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MYD17A2H.json",
+      "rel": "child",
+      "title": "MODIS_006_MYD17A2H",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MYD17A3H.json",
+      "rel": "child",
+      "title": "MODIS_006_MYD17A3H",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MYD17A3HGF.json",
+      "rel": "child",
+      "title": "MODIS_006_MYD17A3HGF",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_006_MYDOCGA.json",
+      "rel": "child",
+      "title": "MODIS_006_MYDOCGA",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_055_MOD17A3.json",
+      "rel": "child",
+      "title": "MODIS_055_MOD17A3",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MCD12C1.json",
+      "rel": "child",
+      "title": "MODIS_061_MCD12C1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MCD12Q1.json",
+      "rel": "child",
+      "title": "MODIS_061_MCD12Q1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MCD12Q2.json",
+      "rel": "child",
+      "title": "MODIS_061_MCD12Q2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MCD15A3H.json",
+      "rel": "child",
+      "title": "MODIS_061_MCD15A3H",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MCD18A1.json",
+      "rel": "child",
+      "title": "MODIS_061_MCD18A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MCD18C2.json",
+      "rel": "child",
+      "title": "MODIS_061_MCD18C2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MCD19A1_GRANULES.json",
+      "rel": "child",
+      "title": "MODIS_061_MCD19A1_GRANULES",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MCD19A2_GRANULES.json",
+      "rel": "child",
+      "title": "MODIS_061_MCD19A2_GRANULES",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MCD43A1.json",
+      "rel": "child",
+      "title": "MODIS_061_MCD43A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MCD43A2.json",
+      "rel": "child",
+      "title": "MODIS_061_MCD43A2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MCD43A3.json",
+      "rel": "child",
+      "title": "MODIS_061_MCD43A3",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MCD43A4.json",
+      "rel": "child",
+      "title": "MODIS_061_MCD43A4",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MCD43C3.json",
+      "rel": "child",
+      "title": "MODIS_061_MCD43C3",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MCD64A1.json",
+      "rel": "child",
+      "title": "MODIS_061_MCD64A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MOD08_M3.json",
+      "rel": "child",
+      "title": "MODIS_061_MOD08_M3",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MOD09A1.json",
+      "rel": "child",
+      "title": "MODIS_061_MOD09A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MOD09CMG.json",
+      "rel": "child",
+      "title": "MODIS_061_MOD09CMG",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MOD09GA.json",
+      "rel": "child",
+      "title": "MODIS_061_MOD09GA",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MOD09GQ.json",
+      "rel": "child",
+      "title": "MODIS_061_MOD09GQ",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MOD09Q1.json",
+      "rel": "child",
+      "title": "MODIS_061_MOD09Q1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MOD10A1.json",
+      "rel": "child",
+      "title": "MODIS_061_MOD10A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MOD10A2.json",
+      "rel": "child",
+      "title": "MODIS_061_MOD10A2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MOD11A1.json",
+      "rel": "child",
+      "title": "MODIS_061_MOD11A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MOD11A2.json",
+      "rel": "child",
+      "title": "MODIS_061_MOD11A2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MOD13A1.json",
+      "rel": "child",
+      "title": "MODIS_061_MOD13A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MOD13A2.json",
+      "rel": "child",
+      "title": "MODIS_061_MOD13A2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MOD13A3.json",
+      "rel": "child",
+      "title": "MODIS_061_MOD13A3",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MOD13C1.json",
+      "rel": "child",
+      "title": "MODIS_061_MOD13C1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MOD13Q1.json",
+      "rel": "child",
+      "title": "MODIS_061_MOD13Q1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MOD14A1.json",
+      "rel": "child",
+      "title": "MODIS_061_MOD14A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MOD14A2.json",
+      "rel": "child",
+      "title": "MODIS_061_MOD14A2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MOD15A2H.json",
+      "rel": "child",
+      "title": "MODIS_061_MOD15A2H",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MOD16A2.json",
+      "rel": "child",
+      "title": "MODIS_061_MOD16A2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MOD16A2GF.json",
+      "rel": "child",
+      "title": "MODIS_061_MOD16A2GF",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MOD17A2H.json",
+      "rel": "child",
+      "title": "MODIS_061_MOD17A2H",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MOD17A2HGF.json",
+      "rel": "child",
+      "title": "MODIS_061_MOD17A2HGF",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MOD17A3HGF.json",
+      "rel": "child",
+      "title": "MODIS_061_MOD17A3HGF",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MOD21A1D.json",
+      "rel": "child",
+      "title": "MODIS_061_MOD21A1D",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MOD21A1N.json",
+      "rel": "child",
+      "title": "MODIS_061_MOD21A1N",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MOD21C1.json",
+      "rel": "child",
+      "title": "MODIS_061_MOD21C1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MOD21C2.json",
+      "rel": "child",
+      "title": "MODIS_061_MOD21C2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MOD21C3.json",
+      "rel": "child",
+      "title": "MODIS_061_MOD21C3",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MOD44B.json",
+      "rel": "child",
+      "title": "MODIS_061_MOD44B",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MYD08_M3.json",
+      "rel": "child",
+      "title": "MODIS_061_MYD08_M3",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MYD09A1.json",
+      "rel": "child",
+      "title": "MODIS_061_MYD09A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MYD09CMG.json",
+      "rel": "child",
+      "title": "MODIS_061_MYD09CMG",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MYD09GA.json",
+      "rel": "child",
+      "title": "MODIS_061_MYD09GA",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MYD09GQ.json",
+      "rel": "child",
+      "title": "MODIS_061_MYD09GQ",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MYD09Q1.json",
+      "rel": "child",
+      "title": "MODIS_061_MYD09Q1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MYD10A1.json",
+      "rel": "child",
+      "title": "MODIS_061_MYD10A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MYD11A1.json",
+      "rel": "child",
+      "title": "MODIS_061_MYD11A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MYD11A2.json",
+      "rel": "child",
+      "title": "MODIS_061_MYD11A2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MYD13A1.json",
+      "rel": "child",
+      "title": "MODIS_061_MYD13A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MYD13C1.json",
+      "rel": "child",
+      "title": "MODIS_061_MYD13C1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MYD13A2.json",
+      "rel": "child",
+      "title": "MODIS_061_MYD13A2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MYD13A3.json",
+      "rel": "child",
+      "title": "MODIS_061_MYD13A3",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MYD13Q1.json",
+      "rel": "child",
+      "title": "MODIS_061_MYD13Q1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MYD14A1.json",
+      "rel": "child",
+      "title": "MODIS_061_MYD14A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MYD14A2.json",
+      "rel": "child",
+      "title": "MODIS_061_MYD14A2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MYD15A2H.json",
+      "rel": "child",
+      "title": "MODIS_061_MYD15A2H",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MYD16A2.json",
+      "rel": "child",
+      "title": "MODIS_061_MYD16A2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MYD17A2H.json",
+      "rel": "child",
+      "title": "MODIS_061_MYD17A2H",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MYD17A3HGF.json",
+      "rel": "child",
+      "title": "MODIS_061_MYD17A3HGF",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MYD21A1D.json",
+      "rel": "child",
+      "title": "MODIS_061_MYD21A1D",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MYD21A1N.json",
+      "rel": "child",
+      "title": "MODIS_061_MYD21A1N",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MYD21C1.json",
+      "rel": "child",
+      "title": "MODIS_061_MYD21C1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MYD21C2.json",
+      "rel": "child",
+      "title": "MODIS_061_MYD21C2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MYD21C3.json",
+      "rel": "child",
+      "title": "MODIS_061_MYD21C3",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_062_MCD18A1.json",
+      "rel": "child",
+      "title": "MODIS_062_MCD18A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_062_MCD18C2.json",
+      "rel": "child",
+      "title": "MODIS_062_MCD18C2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MCD43A1.json",
+      "rel": "child",
+      "title": "MODIS_MCD43A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MCD43A2.json",
+      "rel": "child",
+      "title": "MODIS_MCD43A2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MCD43A4.json",
+      "rel": "child",
+      "title": "MODIS_MCD43A4",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MCD43A4_006_BAI.json",
+      "rel": "child",
+      "title": "MODIS_MCD43A4_006_BAI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MCD43A4_006_EVI.json",
+      "rel": "child",
+      "title": "MODIS_MCD43A4_006_EVI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MCD43A4_006_NDSI.json",
+      "rel": "child",
+      "title": "MODIS_MCD43A4_006_NDSI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MCD43A4_006_NDVI.json",
+      "rel": "child",
+      "title": "MODIS_MCD43A4_006_NDVI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MCD43A4_006_NDWI.json",
+      "rel": "child",
+      "title": "MODIS_MCD43A4_006_NDWI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MCD43A4_BAI.json",
+      "rel": "child",
+      "title": "MODIS_MCD43A4_BAI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MCD43A4_EVI.json",
+      "rel": "child",
+      "title": "MODIS_MCD43A4_EVI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MCD43A4_NDSI.json",
+      "rel": "child",
+      "title": "MODIS_MCD43A4_NDSI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MCD43A4_NDVI.json",
+      "rel": "child",
+      "title": "MODIS_MCD43A4_NDVI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MCD43A4_NDWI.json",
+      "rel": "child",
+      "title": "MODIS_MCD43A4_NDWI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MOD09A1.json",
+      "rel": "child",
+      "title": "MODIS_MOD09A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MOD09GA.json",
+      "rel": "child",
+      "title": "MODIS_MOD09GA",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MOD09GA_006_BAI.json",
+      "rel": "child",
+      "title": "MODIS_MOD09GA_006_BAI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MOD09GA_006_EVI.json",
+      "rel": "child",
+      "title": "MODIS_MOD09GA_006_EVI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MOD09GA_006_NDSI.json",
+      "rel": "child",
+      "title": "MODIS_MOD09GA_006_NDSI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MOD09GA_006_NDVI.json",
+      "rel": "child",
+      "title": "MODIS_MOD09GA_006_NDVI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MOD09GA_006_NDWI.json",
+      "rel": "child",
+      "title": "MODIS_MOD09GA_006_NDWI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MOD09GA_BAI.json",
+      "rel": "child",
+      "title": "MODIS_MOD09GA_BAI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MOD09GA_EVI.json",
+      "rel": "child",
+      "title": "MODIS_MOD09GA_EVI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MOD09GA_NDSI.json",
+      "rel": "child",
+      "title": "MODIS_MOD09GA_NDSI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MOD09GA_NDVI.json",
+      "rel": "child",
+      "title": "MODIS_MOD09GA_NDVI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MOD09GA_NDWI.json",
+      "rel": "child",
+      "title": "MODIS_MOD09GA_NDWI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MOD09GQ.json",
+      "rel": "child",
+      "title": "MODIS_MOD09GQ",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MOD09Q1.json",
+      "rel": "child",
+      "title": "MODIS_MOD09Q1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MOD10A1.json",
+      "rel": "child",
+      "title": "MODIS_MOD10A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MOD11A1.json",
+      "rel": "child",
+      "title": "MODIS_MOD11A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MOD11A2.json",
+      "rel": "child",
+      "title": "MODIS_MOD11A2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MOD13A1.json",
+      "rel": "child",
+      "title": "MODIS_MOD13A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MOD13Q1.json",
+      "rel": "child",
+      "title": "MODIS_MOD13Q1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MOD44W_MOD44W_005_2000_02_24.json",
+      "rel": "child",
+      "title": "MODIS_MOD44W_MOD44W_005_2000_02_24",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MYD09A1.json",
+      "rel": "child",
+      "title": "MODIS_MYD09A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MYD09GA.json",
+      "rel": "child",
+      "title": "MODIS_MYD09GA",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MYD09GA_006_BAI.json",
+      "rel": "child",
+      "title": "MODIS_MYD09GA_006_BAI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MYD09GA_006_EVI.json",
+      "rel": "child",
+      "title": "MODIS_MYD09GA_006_EVI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MYD09GA_006_NDSI.json",
+      "rel": "child",
+      "title": "MODIS_MYD09GA_006_NDSI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MYD09GA_006_NDVI.json",
+      "rel": "child",
+      "title": "MODIS_MYD09GA_006_NDVI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MYD09GA_006_NDWI.json",
+      "rel": "child",
+      "title": "MODIS_MYD09GA_006_NDWI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MYD09GA_BAI.json",
+      "rel": "child",
+      "title": "MODIS_MYD09GA_BAI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MYD09GA_EVI.json",
+      "rel": "child",
+      "title": "MODIS_MYD09GA_EVI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MYD09GA_NDSI.json",
+      "rel": "child",
+      "title": "MODIS_MYD09GA_NDSI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MYD09GA_NDVI.json",
+      "rel": "child",
+      "title": "MODIS_MYD09GA_NDVI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MYD09GA_NDWI.json",
+      "rel": "child",
+      "title": "MODIS_MYD09GA_NDWI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MYD09GQ.json",
+      "rel": "child",
+      "title": "MODIS_MYD09GQ",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MYD09Q1.json",
+      "rel": "child",
+      "title": "MODIS_MYD09Q1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MYD10A1.json",
+      "rel": "child",
+      "title": "MODIS_MYD10A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MYD11A1.json",
+      "rel": "child",
+      "title": "MODIS_MYD11A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MYD11A2.json",
+      "rel": "child",
+      "title": "MODIS_MYD11A2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MYD13A1.json",
+      "rel": "child",
+      "title": "MODIS_MYD13A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_MYD13Q1.json",
+      "rel": "child",
+      "title": "MODIS_MYD13Q1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_NTSG_MOD16A2_105.json",
+      "rel": "child",
+      "title": "MODIS_NTSG_MOD16A2_105",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "MODIS",
+  "type": "Catalog"
+}

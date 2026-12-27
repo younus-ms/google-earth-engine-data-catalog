@@ -1,0 +1,216 @@
+{
+  "description": "WorldClim version 1 has average monthly global climate data for minimum,\nmean, and maximum temperature and for precipitation.\n\nWorldClim version 1 was developed by Robert J. Hijmans, Susan Cameron,\nand Juan Parra, at the Museum of Vertebrate Zoology, University\nof California, Berkeley, in collaboration with Peter Jones and\nAndrew Jarvis (CIAT), and with Karen Richardson (Rainforest CRC).\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -90,
+          180,
+          90
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "1960-01-01T00:00:00Z",
+          "1991-01-01T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "weather-and-climate"
+  ],
+  "gee:interval": {
+    "interval": 1,
+    "type": "climatological_interval",
+    "unit": "month"
+  },
+  "gee:terms_of_use": "[CC-BY-SA-4.0](https://spdx.org/licenses/CC-BY-SA-4.0.html)",
+  "gee:type": "image_collection",
+  "gee:unusual_terms_of_use": true,
+  "id": "WORLDCLIM/V1/MONTHLY",
+  "keywords": [
+    "berkeley",
+    "climate",
+    "monthly",
+    "precipitation",
+    "temperature",
+    "weather",
+    "weather-and-climate",
+    "worldclim"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WORLDCLIM/WORLDCLIM_V1_MONTHLY.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WORLDCLIM/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/WORLDCLIM/WORLDCLIM_V1_MONTHLY",
+      "rel": "related",
+      "title": "Run the example for WORLDCLIM/V1/MONTHLY in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/WORLDCLIM/WORLDCLIM_V1_MONTHLY_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/WORLDCLIM_V1_MONTHLY#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "href": "https://spdx.org/licenses/CC-BY-SA-4.0.html",
+      "rel": "license",
+      "type": "text/html"
+    }
+  ],
+  "providers": [
+    {
+      "name": "University of California, Berkeley",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://www.worldclim.org/"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/WORLDCLIM_V1_MONTHLY"
+    }
+  ],
+  "sci:citation": "Hijmans, R.J., S.E. Cameron, J.L. Parra, P.G. Jones and A. Jarvis,\n2005. Very High Resolution Interpolated Climate Surfaces for Global Land\nAreas. International Journal of Climatology 25: 1965-1978.\n[doi:10.1002/joc.1276](https://doi.org/10.1002/joc.1276).\n",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "eo:bands": [
+      {
+        "description": "Mean temperature",
+        "gee:scale": 0.1,
+        "gee:units": "\u00b0C",
+        "name": "tavg",
+        "gsd": [
+          927.67
+        ]
+      },
+      {
+        "description": "Minimum temperature",
+        "gee:scale": 0.1,
+        "gee:units": "\u00b0C",
+        "name": "tmin",
+        "gsd": [
+          927.67
+        ]
+      },
+      {
+        "description": "Maximum temperature",
+        "gee:scale": 0.1,
+        "gee:units": "\u00b0C",
+        "name": "tmax",
+        "gsd": [
+          927.67
+        ]
+      },
+      {
+        "description": "Precipitation",
+        "gee:units": "mm",
+        "name": "prec",
+        "gsd": [
+          927.67
+        ]
+      }
+    ],
+    "gee:schema": [
+      {
+        "description": "Month",
+        "name": "month",
+        "type": "DOUBLE"
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "Mean Temperature (C)",
+        "image_visualization": {
+          "band_vis": {
+            "bands": [
+              "tavg"
+            ],
+            "gain": [
+              0.1
+            ],
+            "max": [
+              30
+            ],
+            "min": [
+              -40
+            ],
+            "palette": [
+              "blue",
+              "purple",
+              "cyan",
+              "green",
+              "yellow",
+              "red"
+            ]
+          }
+        },
+        "lookat": {
+          "lat": 52.4,
+          "lon": 71.7,
+          "zoom": 3
+        }
+      }
+    ],
+    "gsd": [
+      927.67
+    ],
+    "prec": {
+      "gee:estimated_range": true,
+      "maximum": 2949,
+      "minimum": 0
+    },
+    "tavg": {
+      "gee:estimated_range": true,
+      "maximum": 39.4,
+      "minimum": -53.6
+    },
+    "tmax": {
+      "gee:estimated_range": true,
+      "maximum": 49,
+      "minimum": -50
+    },
+    "tmin": {
+      "gee:estimated_range": true,
+      "maximum": 32.5,
+      "minimum": -57.3
+    }
+  },
+  "title": "WorldClim Climatology V1",
+  "type": "Collection",
+  "version": "1",
+  "gee:status": "ready"
+}

@@ -1,0 +1,409 @@
+{
+  "description": "The Copernicus Atmosphere Monitoring Service provides the capacity to\ncontinuously monitor the composition of the Earth's atmosphere at global and\nregional scales. The main global near-real-time production system is a data\nassimilation and forecasting suite providing two 5-day forecasts per day for\naerosols and chemical compounds that are part of the chemical scheme.\n\nPrior to 2021-07-01 only two parameters were available,\n1. Total Aerosol Optical Depth at 550 nm surface\n2. Particulate matter d < 25 um surface\nNote that system:time_start refers to forecast time.\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -90,
+          180,
+          90
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2016-06-22T12:00:00Z",
+          "2026-12-30T12:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "atmosphere"
+  ],
+  "gee:interval": {
+    "interval": 1,
+    "type": "cadence",
+    "unit": "day"
+  },
+  "gee:terms_of_use": "There is no restriction on use or reproduction and redistribution, with or\nwithout adaptation, for commercial or non-commercial purposes. This data\npolicy applies to the data and information generated within the Copernicus\nprogramme, i.e., Sentinel mission data and Copernicus service information.\n\nSee the\n[full COPERNICUS data license](https://ads.atmosphere.copernicus.eu/disclaimer-privacy).\n\nThe license clauses with attribution requirements are shown below:\n\n5.1.1. Where the Licensee communicates or distributes Copernicus Products to\nthe public, the Licensee shall inform the recipients of the source by using\nthe following or any similar notice:\n\n* 'Generated using Copernicus Climate Change Service information [Year]'\n  and/or\n* 'Generated using Copernicus Atmosphere Monitoring Service information\n  [Year]'.\n\n5.1.2. Where the Licensee makes or contributes to a publication or\ndistribution containing adapted or modified Copernicus Products, the\nLicensee shall provide the following or any similar notice:\n\n* 'Contains modified Copernicus Climate Change Service information [Year]';\n  and/or\n* 'Contains modified Copernicus Atmosphere Monitoring Service information\n  [Year]'\n\n5.1.3. Any such publication or distribution covered by clauses 5.1.1 and\n\n5.1.2 shall state that neither the European Commission nor ECMWF is\nresponsible for any use that may be made of the Copernicus information or\ndata it contains.\n",
+  "gee:type": "image_collection",
+  "id": "ECMWF/CAMS/NRT",
+  "keywords": [
+    "aerosol",
+    "atmosphere",
+    "climate",
+    "copernicus",
+    "ecmwf",
+    "forecast",
+    "particulate-matter"
+  ],
+  "license": "proprietary",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ECMWF/ECMWF_CAMS_NRT.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ECMWF/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/ECMWF/ECMWF_CAMS_NRT",
+      "rel": "related",
+      "title": "Run the example for ECMWF/CAMS/NRT in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/ECMWF/ECMWF_CAMS_NRT_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/ECMWF_CAMS_NRT#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    }
+  ],
+  "providers": [
+    {
+      "name": "European Centre for Medium-Range Weather Forecasts (ECMWF)",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://ads.atmosphere.copernicus.eu/cdsapp#!/dataset/cams-global-atmospheric-composition-forecasts"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/ECMWF_CAMS_NRT"
+    }
+  ],
+  "sci:citation": "Benedetti, A., and Coauthors, 2009: Aerosol analysis and forecast in the\nECMWF Integrated Forecast System. Part II : Data assimilation,\nJ. Geophys. Res., 114, D13205\n[doi:10.1029/2008JD011115](https://doi.org/10.1029/2008JD011115).\n",
+  "sci:doi": "10.1029/2008JD011115",
+  "sci:publications": [
+    {
+      "citation": "Morcrette, and Coauthors, 2009: Aerosol analysis and forecast in the\nECMWF Integrated Forecast System. Part I: Forward modelling,\nJ. Geophys. Res., 114, D06206.\n[doi:10.1029/2008JD011235](https://doi.org/10.1029/2008JD011235)\n",
+      "doi": "10.1029/2008JD011235"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "eo:bands": [
+      {
+        "description": "Total Aerosol Optical Depth at 550 nm",
+        "name": "total_aerosol_optical_depth_at_550nm_surface",
+        "gsd": [
+          44528
+        ]
+      },
+      {
+        "description": "Particulate matter d < 2.5 um",
+        "gee:units": "kg/m^3",
+        "name": "particulate_matter_d_less_than_25_um_surface",
+        "gsd": [
+          44528
+        ]
+      },
+      {
+        "description": "Total column Nitrogen dioxide surface",
+        "gee:units": "kg/m^2",
+        "name": "total_column_nitrogen_dioxide_surface",
+        "gsd": [
+          44528
+        ]
+      },
+      {
+        "description": "Total column Sulfur dioxide surface",
+        "gee:units": "kg/m^2",
+        "name": "total_column_sulphur_dioxide_surface",
+        "gsd": [
+          44528
+        ]
+      },
+      {
+        "description": "Total column Carbon monoxide surface",
+        "gee:units": "kg/m^2",
+        "name": "total_column_carbon_monoxide_surface",
+        "gsd": [
+          44528
+        ]
+      },
+      {
+        "description": "Total column Formaldehyde surface",
+        "gee:units": "kg/m^2",
+        "name": "total_column_formaldehyde_surface",
+        "gsd": [
+          44528
+        ]
+      },
+      {
+        "description": "Gems Total column ozone surface",
+        "name": "gems_total_column_ozone_surface",
+        "gsd": [
+          44528
+        ]
+      },
+      {
+        "description": "Sea Salt Aerosol Optical Depth at 550 nm surface",
+        "name": "sea_salt_aerosol_optical_depth_at_550nm_surface",
+        "gsd": [
+          44528
+        ]
+      },
+      {
+        "description": "Dust Aerosol Optical Depth at 550 nm surface",
+        "name": "dust_aerosol_optical_depth_at_550nm_surface",
+        "gsd": [
+          44528
+        ]
+      },
+      {
+        "description": "Organic Matter Aerosol Optical Depth at 550 nm surface",
+        "name": "organic_matter_aerosol_optical_depth_at_550nm_surface",
+        "gsd": [
+          44528
+        ]
+      },
+      {
+        "description": "Black Carbon Aerosol Optical Depth at 550 nm surface",
+        "name": "black_carbon_aerosol_optical_depth_at_550nm_surface",
+        "gsd": [
+          44528
+        ]
+      },
+      {
+        "description": "Sulfate Aerosol Optical Depth at 550 nm surface",
+        "name": "sulphate_aerosol_optical_depth_at_550nm_surface",
+        "gsd": [
+          44528
+        ]
+      },
+      {
+        "description": "Total Aerosol Optical Depth at 469 nm surface",
+        "name": "total_aerosol_optical_depth_at_469nm_surface",
+        "gsd": [
+          44528
+        ]
+      },
+      {
+        "description": "Total Aerosol Optical Depth at 670 nm surface",
+        "name": "total_aerosol_optical_depth_at_670nm_surface",
+        "gsd": [
+          44528
+        ]
+      },
+      {
+        "description": "Total Aerosol Optical Depth at 865nm surface",
+        "name": "total_aerosol_optical_depth_at_865nm_surface",
+        "gsd": [
+          44528
+        ]
+      },
+      {
+        "description": "Total Aerosol Optical Depth at 1240 nm surface",
+        "name": "total_aerosol_optical_depth_at_1240nm_surface",
+        "gsd": [
+          44528
+        ]
+      },
+      {
+        "description": "Nitrate aerosol optical depth at 550 nm",
+        "name": "var98-0-210-250_surface",
+        "gsd": [
+          44528
+        ]
+      },
+      {
+        "description": "Ammonium aerosol optical depth at 550 nm",
+        "name": "var98-0-210-251_surface",
+        "gsd": [
+          44528
+        ]
+      },
+      {
+        "description": "Particulate matter d < 1 um surface",
+        "gee:units": "kg/m^3",
+        "name": "particulate_matter_d_less_than_1_um_surface",
+        "gsd": [
+          44528
+        ]
+      },
+      {
+        "description": "Particulate matter d < 10 um surface",
+        "gee:units": "kg/m^3",
+        "name": "particulate_matter_d_less_than_10_um_surface",
+        "gsd": [
+          44528
+        ]
+      },
+      {
+        "description": "UV biologically effective dose surface",
+        "gee:units": "W/m^2",
+        "name": "uv_biologically_effective_dose_surface",
+        "gsd": [
+          44528
+        ]
+      },
+      {
+        "description": "Total column peroxyacetyl nitrate surface",
+        "gee:units": "kg/m^2",
+        "name": "total_column__peroxyacetyl_nitrate_surface",
+        "gsd": [
+          44528
+        ]
+      },
+      {
+        "description": "Total column isoprene surface",
+        "gee:units": "kg/m^2",
+        "name": "total_column__isoprene_surface",
+        "gsd": [
+          44528
+        ]
+      },
+      {
+        "description": "Total column nitrogen monoxide surface",
+        "gee:units": "kg/m^2",
+        "name": "total_column_nitrogen_monoxide_surface",
+        "gsd": [
+          44528
+        ]
+      },
+      {
+        "description": "Total column hydrogen peroxide surface",
+        "gee:units": "kg/m^2",
+        "name": "total_column_hydrogen_peroxide_surface",
+        "gsd": [
+          44528
+        ]
+      },
+      {
+        "description": "Total column hydroxyl radical surface",
+        "gee:units": "kg/m^2",
+        "name": "total_column_hydroxyl_radical_surface",
+        "gsd": [
+          44528
+        ]
+      },
+      {
+        "description": "Total column methane surface",
+        "gee:units": "kg/m^2",
+        "name": "total_column_methane_surface",
+        "gsd": [
+          44528
+        ]
+      },
+      {
+        "description": "Total column ethane surface",
+        "name": "total_column__ethane_surface",
+        "gsd": [
+          44528
+        ]
+      },
+      {
+        "description": "Total column propane surface",
+        "gee:units": "kg/m^2",
+        "name": "total_column_propane_surface",
+        "gsd": [
+          44528
+        ]
+      },
+      {
+        "description": "Total column nitric acid surface",
+        "gee:units": "kg/m^2",
+        "name": "total_column_nitric_acid_surface",
+        "gsd": [
+          44528
+        ]
+      }
+    ],
+    "gee:schema": [
+      {
+        "description": "Product creation hour",
+        "name": "model_initialization_hour",
+        "type": "INT"
+      },
+      {
+        "description": "Product creation time and date",
+        "name": "model_initialization_datetime",
+        "type": "STRING"
+      },
+      {
+        "description": "Product forecast hour",
+        "name": "model_forecast_hour",
+        "type": "INT"
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "Total Aerosal Optical Depth at 550 nm surface",
+        "image_visualization": {
+          "band_vis": {
+            "bands": [
+              "total_aerosol_optical_depth_at_550nm_surface"
+            ],
+            "max": [
+              3.582552
+            ],
+            "min": [
+              9.6e-05
+            ],
+            "palette": [
+              "5e4fa2",
+              "3288bd",
+              "66c2a5",
+              "abe0a4",
+              "e6f598",
+              "ffffbf",
+              "fee08b",
+              "fdae61",
+              "f46d43",
+              "d53e4f",
+              "9e0142"
+            ]
+          }
+        },
+        "lookat": {
+          "lat": 16.8,
+          "lon": -94.18,
+          "zoom": 1
+        }
+      }
+    ],
+    "gsd": [
+      44528
+    ],
+    "particulate_matter_d_less_than_25_um_surface": {
+      "gee:estimated_range": true,
+      "maximum": 7.6e-05,
+      "minimum": 0
+    },
+    "total_aerosol_optical_depth_at_550nm_surface": {
+      "gee:estimated_range": true,
+      "maximum": 3.582552,
+      "minimum": 9.6e-05
+    }
+  },
+  "title": "Copernicus Atmosphere Monitoring Service (CAMS) Global Near-Real-Time",
+  "type": "Collection",
+  "version": "1",
+  "gee:status": "ready"
+}

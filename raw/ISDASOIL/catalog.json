@@ -1,0 +1,150 @@
+{
+  "description": "Datasets from [iSDAsoil](https://isda-africa.com/).\n",
+  "id": "ISDASOIL",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ISDASOIL/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ISDASOIL/ISDASOIL_Africa_v1_aluminium_extractable.json",
+      "rel": "child",
+      "title": "ISDASOIL_Africa_v1_aluminium_extractable",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ISDASOIL/ISDASOIL_Africa_v1_bedrock_depth.json",
+      "rel": "child",
+      "title": "ISDASOIL_Africa_v1_bedrock_depth",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ISDASOIL/ISDASOIL_Africa_v1_bulk_density.json",
+      "rel": "child",
+      "title": "ISDASOIL_Africa_v1_bulk_density",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ISDASOIL/ISDASOIL_Africa_v1_calcium_extractable.json",
+      "rel": "child",
+      "title": "ISDASOIL_Africa_v1_calcium_extractable",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ISDASOIL/ISDASOIL_Africa_v1_carbon_organic.json",
+      "rel": "child",
+      "title": "ISDASOIL_Africa_v1_carbon_organic",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ISDASOIL/ISDASOIL_Africa_v1_carbon_total.json",
+      "rel": "child",
+      "title": "ISDASOIL_Africa_v1_carbon_total",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ISDASOIL/ISDASOIL_Africa_v1_cation_exchange_capacity.json",
+      "rel": "child",
+      "title": "ISDASOIL_Africa_v1_cation_exchange_capacity",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ISDASOIL/ISDASOIL_Africa_v1_clay_content.json",
+      "rel": "child",
+      "title": "ISDASOIL_Africa_v1_clay_content",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ISDASOIL/ISDASOIL_Africa_v1_fcc.json",
+      "rel": "child",
+      "title": "ISDASOIL_Africa_v1_fcc",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ISDASOIL/ISDASOIL_Africa_v1_iron_extractable.json",
+      "rel": "child",
+      "title": "ISDASOIL_Africa_v1_iron_extractable",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ISDASOIL/ISDASOIL_Africa_v1_magnesium_extractable.json",
+      "rel": "child",
+      "title": "ISDASOIL_Africa_v1_magnesium_extractable",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ISDASOIL/ISDASOIL_Africa_v1_nitrogen_total.json",
+      "rel": "child",
+      "title": "ISDASOIL_Africa_v1_nitrogen_total",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ISDASOIL/ISDASOIL_Africa_v1_ph.json",
+      "rel": "child",
+      "title": "ISDASOIL_Africa_v1_ph",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ISDASOIL/ISDASOIL_Africa_v1_phosphorus_extractable.json",
+      "rel": "child",
+      "title": "ISDASOIL_Africa_v1_phosphorus_extractable",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ISDASOIL/ISDASOIL_Africa_v1_potassium_extractable.json",
+      "rel": "child",
+      "title": "ISDASOIL_Africa_v1_potassium_extractable",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ISDASOIL/ISDASOIL_Africa_v1_sand_content.json",
+      "rel": "child",
+      "title": "ISDASOIL_Africa_v1_sand_content",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ISDASOIL/ISDASOIL_Africa_v1_silt_content.json",
+      "rel": "child",
+      "title": "ISDASOIL_Africa_v1_silt_content",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ISDASOIL/ISDASOIL_Africa_v1_stone_content.json",
+      "rel": "child",
+      "title": "ISDASOIL_Africa_v1_stone_content",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ISDASOIL/ISDASOIL_Africa_v1_sulphur_extractable.json",
+      "rel": "child",
+      "title": "ISDASOIL_Africa_v1_sulphur_extractable",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ISDASOIL/ISDASOIL_Africa_v1_texture_class.json",
+      "rel": "child",
+      "title": "ISDASOIL_Africa_v1_texture_class",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ISDASOIL/ISDASOIL_Africa_v1_zinc_extractable.json",
+      "rel": "child",
+      "title": "ISDASOIL_Africa_v1_zinc_extractable",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "ISDASOIL",
+  "type": "Catalog"
+}

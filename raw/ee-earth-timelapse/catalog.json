@@ -1,0 +1,36 @@
+{
+  "description": "Earth Timelapse is a global, zoomable video that lets you see how our\nplanet has changed since 1984.\n",
+  "gee:publisher": {
+    "contactDisplay": "earth-timelapse@google.com",
+    "contactLink": "mailto:earth-timelapse@google.com",
+    "link": "https://developers.google.com/earth-engine/timelapse/about",
+    "type": "PUBLISHER"
+  },
+  "id": "ee-earth-timelapse",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ee-earth-timelapse/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ee-earth-timelapse/projects_ee-earth-timelapse_assets_annual.json",
+      "rel": "child",
+      "title": "projects_ee-earth-timelapse_assets_annual",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "Earth Timelapse",
+  "type": "Catalog"
+}

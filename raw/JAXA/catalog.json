@@ -1,0 +1,198 @@
+{
+  "description": "Datasets from the [Japan Aerospace Exploration Agency](https://global.jaxa.jp/).\n",
+  "id": "JAXA",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JAXA/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JAXA/JAXA_ALOS_AVNIR-2_ORI.json",
+      "rel": "child",
+      "title": "JAXA_ALOS_AVNIR-2_ORI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JAXA/JAXA_ALOS_AW3D30_V1_1.json",
+      "rel": "child",
+      "title": "JAXA_ALOS_AW3D30_V1_1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JAXA/JAXA_ALOS_AW3D30_V2_1.json",
+      "rel": "child",
+      "title": "JAXA_ALOS_AW3D30_V2_1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JAXA/JAXA_ALOS_AW3D30_V2_2.json",
+      "rel": "child",
+      "title": "JAXA_ALOS_AW3D30_V2_2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JAXA/JAXA_ALOS_AW3D30_V3_2.json",
+      "rel": "child",
+      "title": "JAXA_ALOS_AW3D30_V3_2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JAXA/JAXA_ALOS_AW3D30_V4_1.json",
+      "rel": "child",
+      "title": "JAXA_ALOS_AW3D30_V4_1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JAXA/JAXA_ALOS_PALSAR_YEARLY_FNF.json",
+      "rel": "child",
+      "title": "JAXA_ALOS_PALSAR_YEARLY_FNF",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JAXA/JAXA_ALOS_PALSAR_YEARLY_FNF4.json",
+      "rel": "child",
+      "title": "JAXA_ALOS_PALSAR_YEARLY_FNF4",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JAXA/JAXA_ALOS_PALSAR_YEARLY_SAR.json",
+      "rel": "child",
+      "title": "JAXA_ALOS_PALSAR_YEARLY_SAR",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JAXA/JAXA_ALOS_PALSAR_YEARLY_SAR_EPOCH.json",
+      "rel": "child",
+      "title": "JAXA_ALOS_PALSAR_YEARLY_SAR_EPOCH",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JAXA/JAXA_ALOS_PALSAR-2_Level2_1_StripMap_202401.json",
+      "rel": "child",
+      "title": "JAXA_ALOS_PALSAR-2_Level2_1_StripMap_202401",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JAXA/JAXA_ALOS_PALSAR-2_Level2_2_ScanSAR.json",
+      "rel": "child",
+      "title": "JAXA_ALOS_PALSAR-2_Level2_2_ScanSAR",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JAXA/JAXA_GCOM-C_L3_LAND_LAI_V1.json",
+      "rel": "child",
+      "title": "JAXA_GCOM-C_L3_LAND_LAI_V1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JAXA/JAXA_GCOM-C_L3_LAND_LAI_V2.json",
+      "rel": "child",
+      "title": "JAXA_GCOM-C_L3_LAND_LAI_V2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JAXA/JAXA_GCOM-C_L3_LAND_LAI_V3.json",
+      "rel": "child",
+      "title": "JAXA_GCOM-C_L3_LAND_LAI_V3",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JAXA/JAXA_GCOM-C_L3_LAND_LST_V1.json",
+      "rel": "child",
+      "title": "JAXA_GCOM-C_L3_LAND_LST_V1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JAXA/JAXA_GCOM-C_L3_LAND_LST_V2.json",
+      "rel": "child",
+      "title": "JAXA_GCOM-C_L3_LAND_LST_V2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JAXA/JAXA_GCOM-C_L3_LAND_LST_V3.json",
+      "rel": "child",
+      "title": "JAXA_GCOM-C_L3_LAND_LST_V3",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JAXA/JAXA_GCOM-C_L3_OCEAN_CHLA_V1.json",
+      "rel": "child",
+      "title": "JAXA_GCOM-C_L3_OCEAN_CHLA_V1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JAXA/JAXA_GCOM-C_L3_OCEAN_CHLA_V2.json",
+      "rel": "child",
+      "title": "JAXA_GCOM-C_L3_OCEAN_CHLA_V2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JAXA/JAXA_GCOM-C_L3_OCEAN_CHLA_V3.json",
+      "rel": "child",
+      "title": "JAXA_GCOM-C_L3_OCEAN_CHLA_V3",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JAXA/JAXA_GCOM-C_L3_OCEAN_SST_V1.json",
+      "rel": "child",
+      "title": "JAXA_GCOM-C_L3_OCEAN_SST_V1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JAXA/JAXA_GCOM-C_L3_OCEAN_SST_V2.json",
+      "rel": "child",
+      "title": "JAXA_GCOM-C_L3_OCEAN_SST_V2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JAXA/JAXA_GCOM-C_L3_OCEAN_SST_V3.json",
+      "rel": "child",
+      "title": "JAXA_GCOM-C_L3_OCEAN_SST_V3",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JAXA/JAXA_GPM_L3_GSMaP_v6_operational.json",
+      "rel": "child",
+      "title": "JAXA_GPM_L3_GSMaP_v6_operational",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JAXA/JAXA_GPM_L3_GSMaP_v6_reanalysis.json",
+      "rel": "child",
+      "title": "JAXA_GPM_L3_GSMaP_v6_reanalysis",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JAXA/JAXA_GPM_L3_GSMaP_v7_operational.json",
+      "rel": "child",
+      "title": "JAXA_GPM_L3_GSMaP_v7_operational",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JAXA/JAXA_GPM_L3_GSMaP_v8_operational.json",
+      "rel": "child",
+      "title": "JAXA_GPM_L3_GSMaP_v8_operational",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JAXA/JAXA_GPM_L3_GSMaP_v9_operational.json",
+      "rel": "child",
+      "title": "JAXA_GPM_L3_GSMaP_v9_operational",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "JAXA",
+  "type": "Catalog"
+}

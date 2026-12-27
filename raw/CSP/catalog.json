@@ -1,0 +1,120 @@
+{
+  "description": "Datasets from [Conservation Science Partners(CSP)](https://www.csp-inc.org/).\n",
+  "id": "CSP",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CSP/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CSP/CSP_ERGo_1_0_Global_ALOS_CHILI.json",
+      "rel": "child",
+      "title": "CSP_ERGo_1_0_Global_ALOS_CHILI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CSP/CSP_ERGo_1_0_Global_ALOS_landforms.json",
+      "rel": "child",
+      "title": "CSP_ERGo_1_0_Global_ALOS_landforms",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CSP/CSP_ERGo_1_0_Global_ALOS_mTPI.json",
+      "rel": "child",
+      "title": "CSP_ERGo_1_0_Global_ALOS_mTPI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CSP/CSP_ERGo_1_0_Global_ALOS_topoDiversity.json",
+      "rel": "child",
+      "title": "CSP_ERGo_1_0_Global_ALOS_topoDiversity",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CSP/CSP_ERGo_1_0_Global_SRTM_CHILI.json",
+      "rel": "child",
+      "title": "CSP_ERGo_1_0_Global_SRTM_CHILI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CSP/CSP_ERGo_1_0_Global_SRTM_landforms.json",
+      "rel": "child",
+      "title": "CSP_ERGo_1_0_Global_SRTM_landforms",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CSP/CSP_ERGo_1_0_Global_SRTM_mTPI.json",
+      "rel": "child",
+      "title": "CSP_ERGo_1_0_Global_SRTM_mTPI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CSP/CSP_ERGo_1_0_Global_SRTM_topoDiversity.json",
+      "rel": "child",
+      "title": "CSP_ERGo_1_0_Global_SRTM_topoDiversity",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CSP/CSP_ERGo_1_0_US_CHILI.json",
+      "rel": "child",
+      "title": "CSP_ERGo_1_0_US_CHILI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CSP/CSP_ERGo_1_0_US_landforms.json",
+      "rel": "child",
+      "title": "CSP_ERGo_1_0_US_landforms",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CSP/CSP_ERGo_1_0_US_lithology.json",
+      "rel": "child",
+      "title": "CSP_ERGo_1_0_US_lithology",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CSP/CSP_ERGo_1_0_US_mTPI.json",
+      "rel": "child",
+      "title": "CSP_ERGo_1_0_US_mTPI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CSP/CSP_ERGo_1_0_US_physioDiversity.json",
+      "rel": "child",
+      "title": "CSP_ERGo_1_0_US_physioDiversity",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CSP/CSP_ERGo_1_0_US_physiography.json",
+      "rel": "child",
+      "title": "CSP_ERGo_1_0_US_physiography",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CSP/CSP_ERGo_1_0_US_topoDiversity.json",
+      "rel": "child",
+      "title": "CSP_ERGo_1_0_US_topoDiversity",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CSP/CSP_HM_GlobalHumanModification.json",
+      "rel": "child",
+      "title": "CSP_HM_GlobalHumanModification",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "CSP",
+  "type": "Catalog"
+}

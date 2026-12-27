@@ -1,0 +1,36 @@
+{
+  "description": "Actual EvapoTranspiration (AET) dataset of Australia from\n[TERN](https://www.tern.org.au/).\n",
+  "id": "TERN",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TERN/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TERN/TERN_AET_CMRSET_LANDSAT_V2_1.json",
+      "rel": "child",
+      "title": "TERN_AET_CMRSET_LANDSAT_V2_1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TERN/TERN_AET_CMRSET_LANDSAT_V2_2.json",
+      "rel": "child",
+      "title": "TERN_AET_CMRSET_LANDSAT_V2_2",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "TERN",
+  "type": "Catalog"
+}

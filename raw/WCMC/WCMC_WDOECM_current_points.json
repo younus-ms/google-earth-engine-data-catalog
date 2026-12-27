@@ -1,0 +1,294 @@
+{
+  "description": "A geographically defined area other than a Protected Area, which is governed\nand managed in ways that achieve positive and sustained long-term outcomes\nfor the in situ conservation of biodiversity, with associated ecosystem\nfunctions and services and where applicable, cultural, spiritual,\nsocio-economic, and other locally relevant values.\n\nThe WDOECM has two feature classes with associated spatial\nand tabular data.\nThe World Database on Other Effective Area-based Conservation Measures\n(WDOECM) is a global repository of information on Other Effective\nArea-based Conservation Measures (OECMs). It is managed by the United\nNations Environment Programme's World Conservation Monitoring Centre\n(UNEP-WCMC) with support from the Convention on Biological Diversity\n(CBD).\n\n**WDOECM User Manual.** For details including methodologies,standards, data\nproviders, metadata field definitions and descriptions, refer\nto the [WDOECM User Manual](https://wdpa.s3-eu-west-1.amazonaws.com/WDPA_Manual/English/WDPA_WDOECM_Manual_1_6.pdf).\n\n**Asset Naming Conventions.** WCMC updates the WDOECM on a\nmonthly basis. The most recent version is always available as\nWCMC/WDOECM/current/polygons and WCMC/WDOECM/current/points. Historical\nversions, starting with May 2024, are available in the format\nWCMC/WDOECM/YYYYMM/polygons and WCMC/WDOECM/YYYYMM/points.\n\nPlease see the [WDOECM User Manual](https://wdpa.s3-eu-west-1.amazonaws.com/WDPA_Manual/English/WDPA_WDOECM_Manual_1_6.pdf)\nfor additional details on the field list.\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -90,
+          180,
+          90
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2024-05-01T00:00:00Z",
+          "2030-01-01T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "ecosystems",
+    "oceans"
+  ],
+  "gee:terms_of_use": "Please visit the [full terms and conditions page](https://www.protectedplanet.net/c/terms-and-conditions)\nof Protected Planet. Select highlights below:\n\n**No Commercial Use.** Neither (a) the WDOECM Materials nor (b) any work\nderived from or based upon the WDOECM Materials (\\\"Derivative Works\\\")\nmay be put to Commercial Use without the prior written permission\nof UNEP-WCMC. \\\"Commercial Use\\\" means a) any use by, on behalf\nof, or to inform or assist the activities of, a commercial entity\n(an entity that operates 'for profit') or b) use by any individual\nor non-profit entity for the purposes of revenue generation.\n\n**Disclaimer.** The designations of geographical entities\nin any Data Set do not imply the expression of any view or opinion\nwhatsoever on the part of UNEP or WCMC concerning the legal status\nof any country, territory, or area, or of its authorities, or\nconcerning the delimitation of its frontiers or boundaries.\n\n**Attribution.** You must ensure that the citation is always\nclearly reproduced in any publication or analysis involving the\nWDOECM Materials in any derived form or format.\n",
+  "gee:type": "table",
+  "gee:unusual_terms_of_use": true,
+  "id": "WCMC/WDOECM/current/points",
+  "keywords": [
+    "boundaries",
+    "ecosystems",
+    "iucn",
+    "mpa",
+    "oceans",
+    "protected",
+    "table",
+    "wcmc",
+    "wdpa"
+  ],
+  "license": "proprietary",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WCMC/WCMC_WDOECM_current_points.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WCMC/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/WCMC/WCMC_WDOECM_current_points",
+      "rel": "related",
+      "title": "Run the example for WCMC/WDOECM/current/points in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/WCMC/WCMC_WDOECM_current_points_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/WCMC_WDOECM_current_points#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/WCMC/WCMC_WDOECM_current_points_FeatureView",
+      "rel": "related",
+      "title": "Run the example for WCMC/WDOECM/current/points in the Earth Engine Code Editor",
+      "type": "text/html"
+    }
+  ],
+  "providers": [
+    {
+      "name": "UN Environment World Conservation Monitoring Centre (UNEP-WCMC) / Protected Planet",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://www.protectedplanet.net/"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/WCMC_WDOECM_current_points"
+    }
+  ],
+  "sci:citation": "UNEP-WCMC and IUCN (year), Protected Planet: The World Database\non OECM Database [On-line], [insert month/year of the\nversion used], Cambridge, UK: UNEP-WCMC and IUCN Available at:\nwww.protectedplanet.net.\n",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "gee:feature_view_ingestion_params": {
+      "max_features_per_tile": 12000,
+      "prerender_tiles": true,
+      "thinning_ranking": [
+        "REP_AREA DESC"
+      ],
+      "thinning_strategy": "HIGHER_DENSITY",
+      "z_order_ranking": [
+        "REP_AREA DESC"
+      ]
+    },
+    "gee:schema": [
+      {
+        "description": "Designation type, categorized as National, Regional,\nInternational, or Not Applicable.\n",
+        "name": "CONS_OBJ",
+        "type": "STRING"
+      },
+      {
+        "description": "Designation of the protected area or OECM in the native language,\nprovided by the data provider.\n",
+        "name": "DESIG",
+        "type": "STRING"
+      },
+      {
+        "description": "Designation of the protected area or OECM in English. If the original\nlanguage is English, this field will contain the same value as DESIG.\nNo fixed values for national-level designations.\n",
+        "name": "DESIG_ENG",
+        "type": "STRING"
+      },
+      {
+        "description": "Designation type, categorized as National, Regional, International,\nor Not Applicable.\n",
+        "name": "DESIG_TYPE",
+        "type": "STRING"
+      },
+      {
+        "description": "Governance type under which the protected area or OECM operates, such\nas Federal or National Ministry or Agency, Sub-national Ministry or\nAgency, Collaborative governance, etc.\n",
+        "name": "GOV_TYPE",
+        "type": "STRING"
+      },
+      {
+        "description": "International criteria used for World Heritage Sites and Ramsar sites,\nassigned by UNEP-WCMC.\n",
+        "name": "INT_CRIT",
+        "type": "STRING"
+      },
+      {
+        "description": "ISO3 Code.\n[ISO 3166-3 character code](https://en.wikipedia.org/wiki/ISO_3166-3)\nof the country or territory where the protected area or OECM is\nlocated.\n",
+        "name": "ISO3",
+        "type": "STRING"
+      },
+      {
+        "description": "IUCN management category classifies protected areas according to their\nmanagement objectives. Categories include Ia (Strict Nature Reserve),\nII (National Park), VI (Protected Area with sustainable use of natural\nresources), etc.\n",
+        "name": "IUCN_CAT",
+        "type": "STRING"
+      },
+      {
+        "description": "Management authority responsible for managing the protected area or\nOECM.\n",
+        "name": "MANG_AUTH",
+        "type": "STRING"
+      },
+      {
+        "description": "Indicates whether a management plan exists for the protected area or\nOECM.\n",
+        "name": "MANG_PLAN",
+        "type": "STRING"
+      },
+      {
+        "description": "Indicates whether the area is terrestrial or marine. Values: 0 for\nterrestrial, 1 for coastal, and 2 for marine. Essential for\nunderstanding the nature of the protected area.\n",
+        "name": "MARINE",
+        "type": "STRING"
+      },
+      {
+        "description": "Unique identifier for the metadata record associated with the\nprotected area or OECM.\n",
+        "name": "METADATAID",
+        "type": "INT"
+      },
+      {
+        "description": "Legal name or other name assigned to the protected area or OECM in\nLatin characters.\n",
+        "name": "NAME",
+        "type": "STRING"
+      },
+      {
+        "description": "No-take areas within the protected area or OECM where extractive\nactivities are prohibited. Values include All, Part, None, Not\nReported, and Not Applicable.\n",
+        "name": "NO_TAKE",
+        "type": "STRING"
+      },
+      {
+        "description": "Area of the no-take zone within the protected area or OECM, measured\nin square kilometers.\n",
+        "name": "NO_TK_AREA",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Original name of the protected area or OECM in its original language\nor characters.\n",
+        "name": "ORIG_NAME",
+        "type": "STRING"
+      },
+      {
+        "description": "Ownership type of the land and/or waters within the protected area or\nOECM. Accepted values include State, Communal, Individual landowners,\nFor-profit organizations, etc.\n",
+        "name": "OWN_TYPE",
+        "type": "STRING"
+      },
+      {
+        "description": "Parent ISO3 code.\n[ISO 3166-3 character code](https://en.wikipedia.org/wiki/ISO_3166-3)\nof the parent country if the protected area or OECM spans multiple\ncountries.\n",
+        "name": "PARENT_ISO",
+        "type": "STRING"
+      },
+      {
+        "description": "Indicates whether the area meets the IUCN definition of a protected\narea. Values: 1 for yes, 0 for no (stored outside WDPA).\n",
+        "name": "PA_DEF",
+        "type": "STRING"
+      },
+      {
+        "description": "The total reported area of the protected area or OECM in square\nkilometers, including both marine (if applicable) and terrestrial\nareas, as specified in the legal text.\n",
+        "name": "REP_AREA",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Reported marine area in square kilometers within the protected area\nor OECM.\n",
+        "name": "REP_M_AREA",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Current status of the protected area or OECM, such as Proposed,\nDesignated, or Established.\n",
+        "name": "STATUS",
+        "type": "STRING"
+      },
+      {
+        "description": "Year when the current status of the protected area or OECM was\nenacted.\n",
+        "name": "STATUS_YR",
+        "type": "INT"
+      },
+      {
+        "description": "Sub-national location or administrative region where the protected\narea or OECM is situated. If the PA is in more than one region,\nmultiple ISO-3166-2 codes can be listed.\n",
+        "name": "SUB_LOC",
+        "type": "STRING"
+      },
+      {
+        "description": "Supplementary information supporting the categorization of the site\nas an OECM.\n",
+        "name": "SUPP_INFO",
+        "type": "STRING"
+      },
+      {
+        "description": "Verification status of the data, indicating whether it has been\nverified by state authorities or other recognized entities. Values:\nState Verified, Expert Verified, or Not Reported.\n",
+        "name": "VERIF",
+        "type": "STRING"
+      },
+      {
+        "description": "Unique identifier for a protected area (PA), assigned by UNEP-WCMC.\n",
+        "name": "WDPAID",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Unique identifier for parcels or zones within a PA, assigned by\nUNEP-WCMC.\n",
+        "name": "WDPA_PID",
+        "type": "STRING"
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "WDOECMs Points",
+        "lookat": {
+          "lat": 11.63,
+          "lon": 124.49,
+          "zoom": 6
+        },
+        "table_visualization": {
+          "color": "0000ff",
+          "point_size": 6
+        }
+      },
+      {
+        "display_name": "WDOECMs Points",
+        "feature_view_visualization": {
+          "color": "0000FF",
+          "point_shape": "hexagon",
+          "point_size": 10
+        },
+        "lookat": {
+          "lat": 11.63,
+          "lon": 124.49,
+          "zoom": 6
+        },
+        "visualize_as": "FeatureView"
+      }
+    ]
+  },
+  "title": "WDOECM: Other Effective Area-based Conservation Measures (points)",
+  "type": "Collection",
+  "version": "July 2024",
+  "gee:status": "ready"
+}

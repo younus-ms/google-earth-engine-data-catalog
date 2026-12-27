@@ -1,0 +1,36 @@
+{
+  "description": "Orthophotos of Latvia.\nAn orthophoto is an aerial photograph or satellite imagery geometrically\ncorrected such that the scale is uniform.\n\nThis catalog is dedicated to Latvia Orthophotos from a variety of sources.\n",
+  "id": "Latvia",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Latvia/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Latvia/Latvia_Maamet_orthos_rgb.json",
+      "rel": "child",
+      "title": "Latvia_Maamet_orthos_rgb",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Latvia/Latvia_Maamet_orthos_cir.json",
+      "rel": "child",
+      "title": "Latvia_Maamet_orthos_cir",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "Latvia",
+  "type": "Catalog"
+}

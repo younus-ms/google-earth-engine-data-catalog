@@ -1,0 +1,36 @@
+{
+  "description": "[Tropical Rainfall Measuring Mission (TRMM)](https://gpm.nasa.gov/missions/trmm)\ndatasets.\n",
+  "id": "TRMM",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TRMM/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TRMM/TRMM_3B42.json",
+      "rel": "child",
+      "title": "TRMM_3B42",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TRMM/TRMM_3B43V7.json",
+      "rel": "child",
+      "title": "TRMM_3B43V7",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "TRMM",
+  "type": "Catalog"
+}

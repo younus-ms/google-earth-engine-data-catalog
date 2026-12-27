@@ -1,0 +1,60 @@
+{
+  "description": "Datasets from the [University of Montana (UMT)](https://umt.edu).\n",
+  "id": "UMT",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UMT/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UMT/UMT_Climate_IrrMapper_RF_v1_1.json",
+      "rel": "child",
+      "title": "UMT_Climate_IrrMapper_RF_v1_1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UMT/UMT_Climate_IrrMapper_RF_v1_2.json",
+      "rel": "child",
+      "title": "UMT_Climate_IrrMapper_RF_v1_2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UMT/UMT_NTSG_v2_LANDSAT_GPP.json",
+      "rel": "child",
+      "title": "UMT_NTSG_v2_LANDSAT_GPP",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UMT/UMT_NTSG_v2_LANDSAT_NPP.json",
+      "rel": "child",
+      "title": "UMT_NTSG_v2_LANDSAT_NPP",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UMT/UMT_NTSG_v2_MODIS_GPP.json",
+      "rel": "child",
+      "title": "UMT_NTSG_v2_MODIS_GPP",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UMT/UMT_NTSG_v2_MODIS_NPP.json",
+      "rel": "child",
+      "title": "UMT_NTSG_v2_MODIS_NPP",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "UMT",
+  "type": "Catalog"
+}

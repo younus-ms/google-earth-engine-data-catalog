@@ -1,0 +1,156 @@
+{
+  "description": "The [Malaria Atlas Project (MAP)](https://data.malariaatlas.org) aims to disseminate free, accurate and up-to-date geographical information on malaria and associated topics.",
+  "gee:publisher": {
+    "contactDisplay": "The Malaria Atlas Project",
+    "contactLink": "data.malariaatlas.org@thekids.org.au",
+    "link": "https://data.malariaatlas.org",
+    "type": "PUBLISHER"
+  },
+  "id": "malariaatlasproject",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/malariaatlasproject/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/malariaatlasproject/projects_malariaatlasproject_assets_LST_Day_v061_1km_8-Daily.json",
+      "rel": "child",
+      "title": "projects_malariaatlasproject_assets_LST_Day_v061_1km_8-Daily",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/malariaatlasproject/projects_malariaatlasproject_assets_LST_Day_v061_1km_Annual.json",
+      "rel": "child",
+      "title": "projects_malariaatlasproject_assets_LST_Day_v061_1km_Annual",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/malariaatlasproject/projects_malariaatlasproject_assets_LST_Day_v061_1km_Monthly.json",
+      "rel": "child",
+      "title": "projects_malariaatlasproject_assets_LST_Day_v061_1km_Monthly",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/malariaatlasproject/projects_malariaatlasproject_assets_LST_Night_v061_1km_8-Daily.json",
+      "rel": "child",
+      "title": "projects_malariaatlasproject_assets_LST_Night_v061_1km_8-Daily",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/malariaatlasproject/projects_malariaatlasproject_assets_LST_Night_v061_1km_Annual.json",
+      "rel": "child",
+      "title": "projects_malariaatlasproject_assets_LST_Night_v061_1km_Annual",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/malariaatlasproject/projects_malariaatlasproject_assets_LST_Night_v061_1km_Monthly.json",
+      "rel": "child",
+      "title": "projects_malariaatlasproject_assets_LST_Night_v061_1km_Monthly",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/malariaatlasproject/projects_malariaatlasproject_assets_EVI_v061_1km_8-Daily.json",
+      "rel": "child",
+      "title": "projects_malariaatlasproject_assets_EVI_v061_1km_8-Daily",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/malariaatlasproject/projects_malariaatlasproject_assets_EVI_v061_1km_Annual.json",
+      "rel": "child",
+      "title": "projects_malariaatlasproject_assets_EVI_v061_1km_Annual",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/malariaatlasproject/projects_malariaatlasproject_assets_EVI_v061_1km_Monthly.json",
+      "rel": "child",
+      "title": "projects_malariaatlasproject_assets_EVI_v061_1km_Monthly",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/malariaatlasproject/projects_malariaatlasproject_assets_TCB_v061_1km_8-Daily.json",
+      "rel": "child",
+      "title": "projects_malariaatlasproject_assets_TCB_v061_1km_8-Daily",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/malariaatlasproject/projects_malariaatlasproject_assets_TCB_v061_1km_Annual.json",
+      "rel": "child",
+      "title": "projects_malariaatlasproject_assets_TCB_v061_1km_Annual",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/malariaatlasproject/projects_malariaatlasproject_assets_TCB_v061_1km_Monthly.json",
+      "rel": "child",
+      "title": "projects_malariaatlasproject_assets_TCB_v061_1km_Monthly",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/malariaatlasproject/projects_malariaatlasproject_assets_TCW_v061_1km_8-Daily.json",
+      "rel": "child",
+      "title": "projects_malariaatlasproject_assets_TCW_v061_1km_8-Daily",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/malariaatlasproject/projects_malariaatlasproject_assets_TCW_v061_1km_Annual.json",
+      "rel": "child",
+      "title": "projects_malariaatlasproject_assets_TCW_v061_1km_Annual",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/malariaatlasproject/projects_malariaatlasproject_assets_TCW_v061_1km_Monthly.json",
+      "rel": "child",
+      "title": "projects_malariaatlasproject_assets_TCW_v061_1km_Monthly",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/malariaatlasproject/projects_malariaatlasproject_assets_accessibility_friction_surface_2015_v1_0.json",
+      "rel": "child",
+      "title": "projects_malariaatlasproject_assets_accessibility_friction_surface_2015_v1_0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/malariaatlasproject/projects_malariaatlasproject_assets_accessibility_friction_surface_2019_v5_1_walking_only.json",
+      "rel": "child",
+      "title": "projects_malariaatlasproject_assets_accessibility_friction_surface_2019_v5_1_walking_only",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/malariaatlasproject/projects_malariaatlasproject_assets_accessibility_friction_surface_2019_v5_1.json",
+      "rel": "child",
+      "title": "projects_malariaatlasproject_assets_accessibility_friction_surface_2019_v5_1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/malariaatlasproject/projects_malariaatlasproject_assets_accessibility_accessibility_to_cities_2015_v1_0.json",
+      "rel": "child",
+      "title": "projects_malariaatlasproject_assets_accessibility_accessibility_to_cities_2015_v1_0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/malariaatlasproject/projects_malariaatlasproject_assets_accessibility_accessibility_to_healthcare_2019_walking_only.json",
+      "rel": "child",
+      "title": "projects_malariaatlasproject_assets_accessibility_accessibility_to_healthcare_2019_walking_only",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/malariaatlasproject/projects_malariaatlasproject_assets_accessibility_accessibility_to_healthcare_2019.json",
+      "rel": "child",
+      "title": "projects_malariaatlasproject_assets_accessibility_accessibility_to_healthcare_2019",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "The Malaria Atlas Project",
+  "type": "Catalog"
+}

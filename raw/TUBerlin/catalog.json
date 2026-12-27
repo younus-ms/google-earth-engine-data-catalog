@@ -1,0 +1,30 @@
+{
+  "description": "[BigEarthNet](http://bigearth.net/) dataset from\n[Technische Universit\u00e4t Berlin](https://www.tu.berlin/en/).\n",
+  "id": "TUBerlin",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TUBerlin/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TUBerlin/TUBerlin_BigEarthNet_v1.json",
+      "rel": "child",
+      "title": "TUBerlin_BigEarthNet_v1",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "TUBerlin",
+  "type": "Catalog"
+}

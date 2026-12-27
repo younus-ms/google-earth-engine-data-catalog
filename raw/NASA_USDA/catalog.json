@@ -1,0 +1,42 @@
+{
+  "description": "[NASA-USDA Global soil moisture](https://earth.gsfc.nasa.gov/hydro/data/nasa-usda-global-soil-moisture-data)\nand\n[Soil Moisture Active Passive (SMAP)](https://smap.jpl.nasa.gov/)\nGlobal soil moisture datasets.\n",
+  "id": "NASA_USDA",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NASA_USDA/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NASA_USDA/NASA_USDA_HSL_SMAP10KM_soil_moisture.json",
+      "rel": "child",
+      "title": "NASA_USDA_HSL_SMAP10KM_soil_moisture",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NASA_USDA/NASA_USDA_HSL_SMAP_soil_moisture.json",
+      "rel": "child",
+      "title": "NASA_USDA_HSL_SMAP_soil_moisture",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NASA_USDA/NASA_USDA_HSL_soil_moisture.json",
+      "rel": "child",
+      "title": "NASA_USDA_HSL_soil_moisture",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "NASA_USDA",
+  "type": "Catalog"
+}

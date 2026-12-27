@@ -1,0 +1,285 @@
+{
+  "description": "The dataset is produced by the Large Scale Hydrology Lab, which specializes in advancing global and \nregional water cycle research by synthesizing multi-source Earth observations with process-based modeling. \n\nThe PML-V2.2a (MODIS Edition) product provides global terrestrial evapotranspiration (ET) and gross \nprimary production (GPP) at a 500-m, 8-day resolution from 2000 to 2024. Forced by MSWEP and MSWX data, \nthis version features an expanded bottom-up calibration using 208 flux sites and refined parameterizations \nthat explicitly distinguish irrigated from rainfed croplands.\n\nValidation confirms high accuracy across plant functional types (NSE > 0.60, absolute bias < 5%) \nand reliable basin-scale water-balance performance (NSE: 0.89\u20130.91). Optimized for high-resolution \neco-hydrological monitoring, this MODIS-based record provides a robust historical baseline. Due to \nsatellite orbital drift, this asset will no longer be updated post-2024. For near-present monitoring \nand data extending to 2025, please refer to the companion VIIRS Edition asset, which ensures seamless data continuity.\n\nThis dataset is part of the broader PML-V2.2 suite, where the description paper is available at [Earth System Science Data](https://doi.org/10.5194/essd-18-5663-2026). \nFor the long-term and consolidated record (1982-near present, PML-V2.2a/b/c at 0.1\u00b0 resolution with different remote sensing forcings), \nplease visit the [TPDC data repository](https://doi.org/10.11888/Terre.tpdc.303314).\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -60,
+          180,
+          90
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2000-03-05T00:00:00Z",
+          "2024-12-26T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "plant-productivity",
+    "water-vapor"
+  ],
+  "gee:interval": {
+    "interval": 8,
+    "type": "cadence",
+    "unit": "day"
+  },
+  "gee:terms_of_use": "Acknowledgements\nWhenever PML datasets are used in a scientific publication, the given references should be cited.\n\nLicense\nThe dataset is licensed under the [CC-BY 4.0 license](https://creativecommons.org/licenses/by/4.0/).\n",
+  "gee:type": "image_collection",
+  "gee:user_uploaded": true,
+  "id": "projects/pml_evapotranspiration/PML/OUTPUT/PML_V22a",
+  "keywords": [
+    "evapotranspiration",
+    "gpp",
+    "plant-productivity",
+    "water-vapor"
+  ],
+  "license": "CC-BY-4.0",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/pml_evapotranspiration/projects_pml_evapotranspiration_PML_OUTPUT_PML_V22a.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/pml_evapotranspiration/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/pml_evapotranspiration/projects_pml_evapotranspiration_PML_OUTPUT_PML_V22a",
+      "rel": "related",
+      "title": "Run the example for projects/pml_evapotranspiration/PML/OUTPUT/PML_V22a in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/pml_evapotranspiration/projects_pml_evapotranspiration_PML_OUTPUT_PML_V22a_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/projects_pml_evapotranspiration_PML_OUTPUT_PML_V22a#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "href": "https://spdx.org/licenses/CC-BY-4.0.html",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/pml_evapotranspiration/projects_pml_evapotranspiration_PML_OUTPUT_PML_V22a.json",
+      "rel": "latest-version",
+      "title": "projects/pml_evapotranspiration/PML/OUTPUT/PML_V22a",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CAS/CAS_IGSNRR_PML_V2_v018.json",
+      "rel": "predecessor-version",
+      "title": "CAS/IGSNRR/PML/V2_v018",
+      "type": "application/json"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Large Scale Hydrology Lab",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://zhang-hydrolab.github.io/"
+    },
+    {
+      "name": "PML_V2",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://github.com/gee-hydro/gee_PML"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/projects_pml_evapotranspiration_PML_OUTPUT_PML_V22a"
+    }
+  ],
+  "sci:citation": "Xu, Z., Zhang, Y., Kong, D., Ma, N., and Zhang, X., 2026. Extended global\nterrestrial evapotranspiration and gross primary production dataset from\n1982 to near present. Earth Syst. Sci. Data, 18, 5663-5695,\n[doi:10.5194/essd-18-5663-2026](https://doi.org/10.5194/essd-18-5663-2026)\n",
+  "sci:publications": [
+    {
+      "citation": "Zhang, Y., Kong, D., Gan, R., Chiew, F.H.S., McVicar, T.R., Zhang, Q.,\nand Yang, Y., 2019. Coupled estimation of 500m and 8-day resolution global\nevapotranspiration and gross primary production in 2002-2017.\nRemote Sens. Environ. 222, 165-182,\n[doi:10.1016/j.rse.2018.12.031](https://doi.org/10.1016/j.rse.2018.12.031)\n",
+      "doi": "10.1016/j.rse.2018.12.031"
+    },
+    {
+      "citation": "Gan, R., Zhang, Y.Q., Shi, H., Yang, Y.T., Eamus, D., Cheng, L.,\nChiew, F.H.S., Yu, Q., 2018. Use of satellite leaf area index estimating\nevapotranspiration and gross assimilation for Australian ecosystems.\nEcohydrology, [doi:10.1002/eco.1974](https://doi.org/10.1002/eco.1974)\n",
+      "doi": "10.1002/eco.1974"
+    },
+    {
+      "citation": "Zhang, Y., Pe\u00f1a-Arancibia, J.L., McVicar, T.R., Chiew, F.H.S., Vaze, J.,\nLiu, C., Lu, X., Zheng, H., Wang, Y., Liu, Y.Y., Miralles, D.G., Pan,\nM., 2016. Multi-decadal trends in global terrestrial evapotranspiration\nand its components. Sci. Rep. 6, 19124.\n[doi:10.1038/srep19124](https://doi.org/10.1038/srep19124)\n",
+      "doi": "10.1038/srep19124"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "ET": {
+      "gee:estimated_range": true,
+      "maximum": 2011,
+      "minimum": 0
+    },
+    "Ec": {
+      "gee:estimated_range": true,
+      "maximum": 1533,
+      "minimum": 0
+    },
+    "Ei": {
+      "gee:estimated_range": true,
+      "maximum": 1256,
+      "minimum": 0
+    },
+    "Es": {
+      "gee:estimated_range": true,
+      "maximum": 820,
+      "minimum": 0
+    },
+    "Ew": {
+      "gee:estimated_range": true,
+      "maximum": 2011,
+      "minimum": 0
+    },
+    "GPP": {
+      "gee:estimated_range": true,
+      "maximum": 3901,
+      "minimum": 0
+    },
+    "PET": {
+      "gee:estimated_range": true,
+      "maximum": 2011,
+      "minimum": 0
+    },
+    "eo:bands": [
+      {
+        "description": "Gross primary production",
+        "gee:scale": 0.01,
+        "gee:units": "gC m-2 d-1",
+        "name": "GPP",
+        "gsd": [
+          500
+        ]
+      },
+      {
+        "description": "Evapotranspiration",
+        "gee:scale": 0.01,
+        "gee:units": "mm/d",
+        "name": "ET",
+        "gsd": [
+          500
+        ]
+      },
+      {
+        "description": "Transpiration",
+        "gee:scale": 0.01,
+        "gee:units": "mm/d",
+        "name": "Ec",
+        "gsd": [
+          500
+        ]
+      },
+      {
+        "description": "Soil evaporation",
+        "gee:scale": 0.01,
+        "gee:units": "mm/d",
+        "name": "Es",
+        "gsd": [
+          500
+        ]
+      },
+      {
+        "description": "Interception evaporation",
+        "gee:scale": 0.01,
+        "gee:units": "mm/d",
+        "name": "Ei",
+        "gsd": [
+          500
+        ]
+      },
+      {
+        "description": "Potential evapotranspiration (PET) estimated using the Shuttleworth-simplified \nPenman equation.\n",
+        "gee:scale": 0.01,
+        "gee:units": "mm/d",
+        "name": "PET",
+        "gsd": [
+          500
+        ]
+      },
+      {
+        "description": "Evaporation from water bodies, snow, and ice, estimated using the\nPenman equation with unlimited water supply.\n",
+        "gee:scale": 0.01,
+        "gee:units": "mm/d",
+        "name": "Ew",
+        "gsd": [
+          500
+        ]
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "PML_V2.2a GPP",
+        "image_visualization": {
+          "band_vis": {
+            "bands": [
+              "GPP"
+            ],
+            "max": [
+              900
+            ],
+            "min": [
+              0
+            ],
+            "palette": [
+              "a50026",
+              "d73027",
+              "f46d43",
+              "fdae61",
+              "fee08b",
+              "ffffbf",
+              "d9ef8b",
+              "a6d96a",
+              "66bd63",
+              "1a9850",
+              "006837"
+            ]
+          }
+        },
+        "lookat": {
+          "lat": 40,
+          "lon": 116.3,
+          "zoom": 5
+        }
+      }
+    ],
+    "gsd": [
+      500
+    ]
+  },
+  "title": "PML_V2.2a: Coupled Evapotranspiration and Gross Primary Product (MODIS Edition)",
+  "type": "Collection",
+  "version": "2.2a",
+  "gee:status": "ready"
+}

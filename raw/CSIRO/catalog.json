@@ -1,0 +1,36 @@
+{
+  "description": "The Soil and Landscape Grid of Australia (SLGA) dataset from\n[Commonwealth Scientific and Industrial Research Organisation (CSIRO)](https://www.csiro.au/)\n",
+  "id": "CSIRO",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CSIRO/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CSIRO/CSIRO_BHI_v4.json",
+      "rel": "child",
+      "title": "CSIRO_BHI_v4",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CSIRO/CSIRO_SLGA.json",
+      "rel": "child",
+      "title": "CSIRO_SLGA",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "CSIRO",
+  "type": "Catalog"
+}

@@ -1,0 +1,42 @@
+{
+  "description": "Digital Elevation Model (DEM) datasets from\n[Geoscience Australia](https://www.ga.gov.au/).\n",
+  "id": "AU",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/AU/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/AU/AU_GA_AUSTRALIA_5M_DEM.json",
+      "rel": "child",
+      "title": "AU_GA_AUSTRALIA_5M_DEM",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/AU/AU_GA_DEM_1SEC_v10_DEM-H.json",
+      "rel": "child",
+      "title": "AU_GA_DEM_1SEC_v10_DEM-H",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/AU/AU_GA_DEM_1SEC_v10_DEM-S.json",
+      "rel": "child",
+      "title": "AU_GA_DEM_1SEC_v10_DEM-S",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "AU",
+  "type": "Catalog"
+}

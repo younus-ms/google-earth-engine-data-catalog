@@ -1,0 +1,54 @@
+{
+  "description": "Geospatial datasets from the Climate and Sustainability team at Google\nResearch.\n",
+  "gee:publisher": {
+    "contactDisplay": "climate-and-sustainability-ee-catalog@google.com",
+    "contactLink": "mailto:climate-and-sustainability-ee-catalog@google.com",
+    "link": "https://research.google/teams/climate-and-sustainability/",
+    "type": "PUBLISHER"
+  },
+  "id": "climate-and-sustainability",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/climate-and-sustainability/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/climate-and-sustainability/projects_climate-and-sustainability_assets_gem-15_v1.json",
+      "rel": "child",
+      "title": "projects_climate-and-sustainability_assets_gem-15_v1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/climate-and-sustainability/projects_climate-and-sustainability_assets_gem-15_v1_1.json",
+      "rel": "child",
+      "title": "projects_climate-and-sustainability_assets_gem-15_v1_1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/climate-and-sustainability/projects_climate-and-sustainability_assets_ghg_emit_mapl_emit_plumes_v1_0.json",
+      "rel": "child",
+      "title": "projects_climate-and-sustainability_assets_ghg_emit_mapl_emit_plumes_v1_0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/climate-and-sustainability/projects_climate-and-sustainability_assets_ghg_emit_mapl_emit_enhancements_v1_0.json",
+      "rel": "child",
+      "title": "projects_climate-and-sustainability_assets_ghg_emit_mapl_emit_enhancements_v1_0",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "Climate and Sustainability",
+  "type": "Catalog"
+}

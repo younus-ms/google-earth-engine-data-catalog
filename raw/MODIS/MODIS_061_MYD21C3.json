@@ -1,0 +1,745 @@
+{
+  "description": "The MYD21C3 dataset is a monthly composite LST product that uses an\nalgorithm based on a simple averaging method. The algorithm calculates the\naverage from all the cloud free MYD21A1D and MYD21A1N daily acquisitions\nfrom the 8-day period. Unlike the MYD21A1 data sets where the daytime and\nnighttime acquisitions are separate products, the MYD21A2 contains both\ndaytime and nighttime acquisitions. The LST, Quality Control (QC), view\nzenith angle, and viewing time have separate day and night bands, while the\nvalues for the MODIS emissivity bands 29, 31, and 32 are the average of both\nthe nighttime and daytime acquisitions.\n\nDocumentation:\n\n* [User's Guide](https://lpdaac.usgs.gov/documents/1398/MOD21_User_Guide_V61.pdf)\n\n* [Algorithm Theoretical Basis Document (ATBD)](https://lpdaac.usgs.gov/documents/1399/MOD21_ATBD.pdf)\n\n* [General Documentation](https://ladsweb.modaps.eosdis.nasa.gov/filespec/MODIS/61/MYD21C3)\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -90,
+          180,
+          90
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2000-02-24T00:00:00Z",
+          "2026-11-01T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "weather-and-climate"
+  ],
+  "gee:interval": {
+    "interval": 1,
+    "type": "cadence",
+    "unit": "month"
+  },
+  "gee:provider_ids": [
+    "C1646692370-LPDAAC_ECS"
+  ],
+  "gee:terms_of_use": "MODIS data and products acquired through the LP DAAC\nhave no restrictions on subsequent use, sale, or redistribution.\n",
+  "gee:type": "image_collection",
+  "id": "MODIS/061/MYD21C3",
+  "keywords": [
+    "aqua",
+    "emissivity",
+    "global",
+    "lst",
+    "monthly",
+    "nasa",
+    "surface-temperature",
+    "usgs",
+    "weather-and-climate"
+  ],
+  "license": "proprietary",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/MODIS_061_MYD21C3.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/MODIS/MODIS_061_MYD21C3",
+      "rel": "related",
+      "title": "Run the example for MODIS/061/MYD21C3 in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/MODIS/MODIS_061_MYD21C3_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MYD21C3#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "href": "https://doi.org/10.5067/MODIS/MYD21C3.061",
+      "rel": "cite-as"
+    }
+  ],
+  "providers": [
+    {
+      "name": "NASA LP DAAC at the USGS EROS Center",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://doi.org/10.5067/MODIS/MYD21C3.061"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MYD21C3"
+    }
+  ],
+  "sci:citation": "Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)\nfor information on citing LP DAAC datasets.\n",
+  "sci:doi": "10.5067/MODIS/MYD21C3.061",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "Clear_sky_days": {
+      "gee:estimated_range": false,
+      "maximum": 2147483647,
+      "minimum": 0
+    },
+    "Clear_sky_nights": {
+      "gee:estimated_range": false,
+      "maximum": 2147483647,
+      "minimum": 0
+    },
+    "Count_Day": {
+      "gee:estimated_range": false,
+      "maximum": 65535,
+      "minimum": 1
+    },
+    "Count_Night": {
+      "gee:estimated_range": false,
+      "maximum": 65535,
+      "minimum": 1
+    },
+    "Day_view_angle": {
+      "gee:estimated_range": false,
+      "maximum": 130,
+      "minimum": 0
+    },
+    "Day_view_time": {
+      "gee:estimated_range": false,
+      "maximum": 120,
+      "minimum": 0
+    },
+    "Emis_29_Day": {
+      "gee:estimated_range": false,
+      "maximum": 255,
+      "minimum": 1
+    },
+    "Emis_29_Day_err": {
+      "gee:estimated_range": false,
+      "maximum": 65535,
+      "minimum": 1
+    },
+    "Emis_29_Night": {
+      "gee:estimated_range": false,
+      "maximum": 255,
+      "minimum": 1
+    },
+    "Emis_29_Night_err": {
+      "gee:estimated_range": false,
+      "maximum": 65535,
+      "minimum": 1
+    },
+    "Emis_31_Day": {
+      "gee:estimated_range": false,
+      "maximum": 255,
+      "minimum": 1
+    },
+    "Emis_31_Day_err": {
+      "gee:estimated_range": false,
+      "maximum": 65535,
+      "minimum": 1
+    },
+    "Emis_31_Night": {
+      "gee:estimated_range": false,
+      "maximum": 255,
+      "minimum": 1
+    },
+    "Emis_31_Night_err": {
+      "gee:estimated_range": false,
+      "maximum": 65535,
+      "minimum": 1
+    },
+    "Emis_32_Day": {
+      "gee:estimated_range": false,
+      "maximum": 255,
+      "minimum": 1
+    },
+    "Emis_32_Day_err": {
+      "gee:estimated_range": false,
+      "maximum": 65535,
+      "minimum": 1
+    },
+    "Emis_32_Night": {
+      "gee:estimated_range": false,
+      "maximum": 255,
+      "minimum": 1
+    },
+    "Emis_32_Night_err": {
+      "gee:estimated_range": false,
+      "maximum": 65535,
+      "minimum": 1
+    },
+    "LST_Day": {
+      "gee:estimated_range": false,
+      "maximum": 65535,
+      "minimum": 7500
+    },
+    "LST_Day_err": {
+      "gee:estimated_range": false,
+      "maximum": 255,
+      "minimum": 1
+    },
+    "LST_Night": {
+      "gee:estimated_range": false,
+      "maximum": 65535,
+      "minimum": 7500
+    },
+    "LST_Night_err": {
+      "gee:estimated_range": false,
+      "maximum": 255,
+      "minimum": 1
+    },
+    "Night_view_angle": {
+      "gee:estimated_range": false,
+      "maximum": 130,
+      "minimum": 0
+    },
+    "Night_view_time": {
+      "gee:estimated_range": false,
+      "maximum": 120,
+      "minimum": 0
+    },
+    "Percent_land_in_grid": {
+      "gee:estimated_range": false,
+      "maximum": 100,
+      "minimum": 1
+    },
+    "QC_Day": {
+      "gee:estimated_range": false,
+      "maximum": 255,
+      "minimum": 0
+    },
+    "QC_Night": {
+      "gee:estimated_range": false,
+      "maximum": 255,
+      "minimum": 0
+    },
+    "eo:bands": [
+      {
+        "description": "Count of Daytime Input Values",
+        "name": "Count_Day",
+        "gsd": [
+          5566
+        ]
+      },
+      {
+        "description": "Count of Nighttime Input Values",
+        "name": "Count_Night",
+        "gsd": [
+          5566
+        ]
+      },
+      {
+        "description": "Quality Control for Daytime LST and Emissivity",
+        "gee:bitmask": {
+          "bitmask_parts": [
+            {
+              "bit_count": 2,
+              "description": "Mandatory QA flags",
+              "first_bit": 0,
+              "values": [
+                {
+                  "description": "Pixel produced, good quality, no further QA info necessary",
+                  "value": 0
+                },
+                {
+                  "description": "Pixel produced, nominal quality. Recommend more detailed analysis of other QC information",
+                  "value": 1
+                },
+                {
+                  "description": "Pixel not produced due to cloud",
+                  "value": 2
+                },
+                {
+                  "description": "Pixel not produced due to reasons other than cloud",
+                  "value": 3
+                }
+              ]
+            },
+            {
+              "bit_count": 2,
+              "description": "Data quality flag",
+              "first_bit": 2,
+              "values": [
+                {
+                  "description": "Good data quality of L1B bands 29, 31, 32",
+                  "value": 0
+                },
+                {
+                  "description": "Missing pixel",
+                  "value": 1
+                },
+                {
+                  "description": "Fairly calibrated",
+                  "value": 2
+                },
+                {
+                  "description": "Poorly calibrated, TES processing skipped",
+                  "value": 3
+                }
+              ]
+            },
+            {
+              "bit_count": 2,
+              "description": "Emissivity accuracy",
+              "first_bit": 4,
+              "values": [
+                {
+                  "description": ">0.02 (Poor performance)",
+                  "value": 0
+                },
+                {
+                  "description": "0.015 - 0.02 (Marginal performance)",
+                  "value": 1
+                },
+                {
+                  "description": "0.01 - 0.015 (Good performance)",
+                  "value": 2
+                },
+                {
+                  "description": "<0.01 (Excellent performance)",
+                  "value": 3
+                }
+              ]
+            },
+            {
+              "bit_count": 2,
+              "description": "LST accuracy",
+              "first_bit": 6,
+              "values": [
+                {
+                  "description": ">2K (Poor performance)",
+                  "value": 0
+                },
+                {
+                  "description": "1.5 - 2K (Marginal performance)",
+                  "value": 1
+                },
+                {
+                  "description": "1 - 1.5K (Good performance)",
+                  "value": 2
+                },
+                {
+                  "description": "<1K (Excellent performance)",
+                  "value": 3
+                }
+              ]
+            }
+          ],
+          "total_bit_count": 8
+        },
+        "name": "QC_Day",
+        "gsd": [
+          5566
+        ]
+      },
+      {
+        "description": "Quality Control for Nighttime LST and Emissivity",
+        "gee:bitmask": {
+          "bitmask_parts": [
+            {
+              "bit_count": 2,
+              "description": "Mandatory QA flags",
+              "first_bit": 0,
+              "values": [
+                {
+                  "description": "Pixel produced, good quality, no further QA info necessary",
+                  "value": 0
+                },
+                {
+                  "description": "Pixel produced, nominal quality. Recommend more detailed analysis of other QC information",
+                  "value": 1
+                },
+                {
+                  "description": "Pixel not produced due to cloud",
+                  "value": 2
+                },
+                {
+                  "description": "Pixel not produced due to reasons other than cloud",
+                  "value": 3
+                }
+              ]
+            },
+            {
+              "bit_count": 2,
+              "description": "Data quality flag",
+              "first_bit": 2,
+              "values": [
+                {
+                  "description": "Good data quality of L1B bands 29, 31, 32",
+                  "value": 0
+                },
+                {
+                  "description": "Missing pixel",
+                  "value": 1
+                },
+                {
+                  "description": "Fairly calibrated",
+                  "value": 2
+                },
+                {
+                  "description": "Poorly calibrated, TES processing skipped",
+                  "value": 3
+                }
+              ]
+            },
+            {
+              "bit_count": 2,
+              "description": "Emissivity accuracy",
+              "first_bit": 4,
+              "values": [
+                {
+                  "description": ">0.02 (Poor performance)",
+                  "value": 0
+                },
+                {
+                  "description": "0.015 - 0.02 (Marginal performance)",
+                  "value": 1
+                },
+                {
+                  "description": "0.01 - 0.015 (Good performance)",
+                  "value": 2
+                },
+                {
+                  "description": "<0.01 (Excellent performance)",
+                  "value": 3
+                }
+              ]
+            },
+            {
+              "bit_count": 2,
+              "description": "LST accuracy",
+              "first_bit": 6,
+              "values": [
+                {
+                  "description": ">2K (Poor performance)",
+                  "value": 0
+                },
+                {
+                  "description": "1.5 - 2K (Marginal performance)",
+                  "value": 1
+                },
+                {
+                  "description": "1 - 1.5K (Good performance)",
+                  "value": 2
+                },
+                {
+                  "description": "<1K (Excellent performance)",
+                  "value": 3
+                }
+              ]
+            }
+          ],
+          "total_bit_count": 8
+        },
+        "name": "QC_Night",
+        "gsd": [
+          5566
+        ]
+      },
+      {
+        "description": "Average Daytime Land Surface Temperature",
+        "gee:scale": 0.02,
+        "gee:units": "K",
+        "name": "LST_Day",
+        "gsd": [
+          5566
+        ]
+      },
+      {
+        "description": "Average Nighttime Land Surface Temperature",
+        "gee:scale": 0.02,
+        "gee:units": "K",
+        "name": "LST_Night",
+        "gsd": [
+          5566
+        ]
+      },
+      {
+        "description": "Root-mean-square-error Daytime Land Surface Temperature",
+        "gee:scale": 0.04,
+        "gee:units": "K",
+        "name": "LST_Day_err",
+        "gsd": [
+          5566
+        ]
+      },
+      {
+        "description": "Average Nighttime Land Surface Temperature",
+        "gee:scale": 0.04,
+        "gee:units": "K",
+        "name": "LST_Night_err",
+        "gsd": [
+          5566
+        ]
+      },
+      {
+        "description": "Average Daytime View Zenith Angle",
+        "gee:offset": -65,
+        "gee:units": "deg",
+        "name": "Day_view_angle",
+        "gsd": [
+          5566
+        ]
+      },
+      {
+        "description": "Average Nighttime View Zenith Angle",
+        "gee:offset": -65,
+        "gee:units": "deg",
+        "name": "Night_view_angle",
+        "gsd": [
+          5566
+        ]
+      },
+      {
+        "description": "Average Daytime View Time (UTC)",
+        "gee:scale": 0.2,
+        "gee:units": "h",
+        "name": "Day_view_time",
+        "gsd": [
+          5566
+        ]
+      },
+      {
+        "description": "Average Nighttime View Time (UTC)",
+        "gee:scale": 0.2,
+        "gee:units": "h",
+        "name": "Night_view_time",
+        "gsd": [
+          5566
+        ]
+      },
+      {
+        "description": "Average Daytime Band 29 Emissivity",
+        "gee:offset": 0.49,
+        "gee:scale": 0.002,
+        "name": "Emis_29_Day",
+        "gsd": [
+          5566
+        ]
+      },
+      {
+        "description": "Average Nighttime Band 29 Emissivity",
+        "gee:offset": 0.49,
+        "gee:scale": 0.002,
+        "name": "Emis_29_Night",
+        "gsd": [
+          5566
+        ]
+      },
+      {
+        "description": "Root-mean-square-error Daytime Band 29 Emissivity",
+        "gee:scale": 0.0001,
+        "name": "Emis_29_Day_err",
+        "gsd": [
+          5566
+        ]
+      },
+      {
+        "description": "Root-mean-square-error Nighttime Band 29 Emissivity",
+        "gee:scale": 0.0001,
+        "name": "Emis_29_Night_err",
+        "gsd": [
+          5566
+        ]
+      },
+      {
+        "description": "Average Daytime Band 31 Emissivity",
+        "gee:offset": 0.49,
+        "gee:scale": 0.002,
+        "name": "Emis_31_Day",
+        "gsd": [
+          5566
+        ]
+      },
+      {
+        "description": "Average Nighttime Band 31 Emissivity",
+        "gee:offset": 0.49,
+        "gee:scale": 0.002,
+        "name": "Emis_31_Night",
+        "gsd": [
+          5566
+        ]
+      },
+      {
+        "description": "Root-mean-square-error Daytime Band 31 Emissivity",
+        "gee:scale": 0.0001,
+        "name": "Emis_31_Day_err",
+        "gsd": [
+          5566
+        ]
+      },
+      {
+        "description": "Root-mean-square-error Nighttime Band 31 Emissivity",
+        "gee:scale": 0.0001,
+        "name": "Emis_31_Night_err",
+        "gsd": [
+          5566
+        ]
+      },
+      {
+        "description": "Average Daytime Band 32 Emissivity",
+        "gee:offset": 0.49,
+        "gee:scale": 0.002,
+        "name": "Emis_32_Day",
+        "gsd": [
+          5566
+        ]
+      },
+      {
+        "description": "Average Nighttime Band 32 Emissivity",
+        "gee:offset": 0.49,
+        "gee:scale": 0.002,
+        "name": "Emis_32_Night",
+        "gsd": [
+          5566
+        ]
+      },
+      {
+        "description": "Root-mean-square-error Daytime Band 32 Emissivity",
+        "gee:scale": 0.0001,
+        "name": "Emis_32_Day_err",
+        "gsd": [
+          5566
+        ]
+      },
+      {
+        "description": "Root-mean-square-error Nighttime Band 32 Emissivity",
+        "gee:scale": 0.0001,
+        "name": "Emis_32_Night_err",
+        "gsd": [
+          5566
+        ]
+      },
+      {
+        "description": "MODIS view zenith angle",
+        "gee:offset": -65,
+        "gee:units": "deg",
+        "name": "View_Angle",
+        "gsd": [
+          5566
+        ]
+      },
+      {
+        "description": "Percent of Land Detections in Grid Cell",
+        "gee:units": "%",
+        "name": "Percent_land_in_grid",
+        "gsd": [
+          5566
+        ]
+      },
+      {
+        "description": "Bitmap of Clear Sky Days (1 = clear, LSB = 1st day)",
+        "name": "Clear_sky_days",
+        "gsd": [
+          5566
+        ]
+      },
+      {
+        "description": "Bitmap of Clear Sky Nights (1 = clear, LSB = 1st day)",
+        "name": "Clear_sky_nights",
+        "gsd": [
+          5566
+        ]
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "Average Daytime Land Surface Temperature",
+        "image_visualization": {
+          "band_vis": {
+            "bands": [
+              "LST_Day"
+            ],
+            "max": [
+              348
+            ],
+            "min": [
+              216
+            ],
+            "palette": [
+              "040274",
+              "040281",
+              "0502a3",
+              "0502b8",
+              "0502ce",
+              "0502e6",
+              "0602ff",
+              "235cb1",
+              "307ef3",
+              "269db1",
+              "30c8e2",
+              "32d3ef",
+              "3be285",
+              "3ff38f",
+              "86e26f",
+              "3ae237",
+              "b5e22e",
+              "d6e21f",
+              "fff705",
+              "ffd611",
+              "ffb613",
+              "ff8b13",
+              "ff6e08",
+              "ff500d",
+              "ff0000",
+              "de0101",
+              "c21301",
+              "a71001",
+              "911003"
+            ]
+          }
+        },
+        "lookat": {
+          "lat": 46.529,
+          "lon": 6.746,
+          "zoom": 2
+        }
+      }
+    ],
+    "gsd": [
+      5566
+    ],
+    "instruments": [
+      "MODIS"
+    ],
+    "platform": [
+      "Aqua"
+    ]
+  },
+  "title": "MYD21C3.061 Aqua Land Surface Temperature and 3-Band Emissivity Monthly L3 Global 0.05 Deg CMG",
+  "type": "Collection",
+  "version": "6.1",
+  "gee:status": "ready"
+}

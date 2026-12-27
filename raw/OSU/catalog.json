@@ -1,0 +1,48 @@
+{
+  "description": "[Greenland Mapping Project (GIMP)](https://nsidc.org/data/measures/gimp)\ndatasets from the\n[NASA NSIDC DAAC at CIRES](https://doi.org/10.5067/VM5DZ20MYF5C).\n",
+  "id": "OSU",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OSU/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OSU/OSU_GIMP_2000_ICE_OCEAN_MASK.json",
+      "rel": "child",
+      "title": "OSU_GIMP_2000_ICE_OCEAN_MASK",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OSU/OSU_GIMP_2000_IMAGERY_MOSAIC.json",
+      "rel": "child",
+      "title": "OSU_GIMP_2000_IMAGERY_MOSAIC",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OSU/OSU_GIMP_DEM.json",
+      "rel": "child",
+      "title": "OSU_GIMP_DEM",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OSU/OSU_GIMP_ICE_VELOCITY_OPT.json",
+      "rel": "child",
+      "title": "OSU_GIMP_ICE_VELOCITY_OPT",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "OSU",
+  "type": "Catalog"
+}

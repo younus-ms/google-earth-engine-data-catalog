@@ -1,0 +1,876 @@
+{
+  "description": "Aqueduct 4.0 is the latest iteration of WRI's water risk framework designed\nto translate complex hydrological data into intuitive indicators of water\nrelated risk. This dataset has curated 13 water risk indicators for\nquantity, quality and reputational concerns into a comprehensive framework.\nFor 5 of the 13 indicators, a global hydrological model called PCR-GLOBWB 2\nhas been used to generate novel datasets on sub-basic water supply.\nThe PCR-GLOBWB 2 model is also used to project future sub-basin water\nconditions using CMIP6 climate forcings. The projections center around\nthree periods (2030, 2050, and 2080) under three future scenarios\n(business-as-usual SSP 3 RCP 7.0, optimistic SSP 1 RCP 2.6, and\npessimistic SSP 5 RCP 8.5).\n\nThe water risk indicators have been aggregated by category (quantity,\nquality, reputational, and overall) into composite risk scores using\nsector-specific weighting schemes. In addition, select sub-basin scores have\nbeen aggregated into country and provincial administrative boundaries using\na weighted average approach, where sub-basins with more demand have a higher\ninfluence over the final administrative score.\n\nThe WRI Aqueduct baseline monthly dataset provides monthly data on key water\nrisk indicators which includes indicators such as baseline water stress,\nbaseline water depletion and interannual variability.This monthly data\nallows for a more detailed analysis of water risk dynamics throughout the\nyear, which is crucial for understanding seasonal water scarcity, planning\nfor water management interventions, and adapting to changing water\navailability patterns.\n\nThis [technical note](https://www.wri.org/research/aqueduct-40-updated-decision-relevant-global-water-risk-indicators)\nexplains in detail the framework, methodology, and data used\nin developing Aqueduct Floods.\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -90,
+          180,
+          90
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2010-01-01T00:00:00Z",
+          "2080-12-31T23:59:59Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "surface-ground-water"
+  ],
+  "gee:terms_of_use": "The WRI datasets are available without restriction\non use or distribution. WRI does request that the\nuser give proper attribution and identify WRI, where applicable,\nas the source of the data. For more information check\n[WRI's open data commitment](https://www.wri.org/data/open-data-commitment),\n",
+  "gee:type": "table",
+  "id": "WRI/Aqueduct_Water_Risk/V4/baseline_monthly",
+  "keywords": [
+    "aqueduct",
+    "flood",
+    "monitoring",
+    "surface-ground-water",
+    "table",
+    "wri"
+  ],
+  "license": "proprietary",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WRI/WRI_Aqueduct_Water_Risk_V4_baseline_monthly.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WRI/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/WRI/WRI_Aqueduct_Water_Risk_V4_baseline_monthly",
+      "rel": "related",
+      "title": "Run the example for WRI/Aqueduct_Water_Risk/V4/baseline_monthly in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/WRI/WRI_Aqueduct_Water_Risk_V4_baseline_monthly_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/WRI_Aqueduct_Water_Risk_V4_baseline_monthly#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/WRI/WRI_Aqueduct_Water_Risk_V4_baseline_monthly_FeatureView",
+      "rel": "related",
+      "title": "Run the example for WRI/Aqueduct_Water_Risk/V4/baseline_monthly in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://www.wri.org/data/aqueduct-global-maps-40-data",
+      "rel": "source"
+    }
+  ],
+  "providers": [
+    {
+      "name": "World Resources Institute",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://www.wri.org/data/aqueduct-global-maps-40-data"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/WRI_Aqueduct_Water_Risk_V4_baseline_monthly"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "gee:feature_view_ingestion_params": {
+      "max_features_per_tile": 6000,
+      "prerender_tiles": true,
+      "thinning_ranking": [
+        "pfaf_id DESC"
+      ],
+      "thinning_strategy": "GLOBALLY_CONSISTENT",
+      "z_order_ranking": [
+        "pfaf_id ASC"
+      ]
+    },
+    "gee:schema": [
+      {
+        "description": "Feature Id",
+        "name": "fid_1",
+        "type": "INT"
+      },
+      {
+        "description": "Six digit Pfafstetter code for the [hydrological basin](https://hydrosheds.org/page/hydrobasins)",
+        "name": "pfaf_id",
+        "type": "INT"
+      },
+      {
+        "description": "Baseline water depletion category for January",
+        "name": "bwd_01_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Baseline water depletion label for January",
+        "name": "bwd_01_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Baseline water depletion raw value for January",
+        "name": "bwd_01_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water depletion score for January",
+        "name": "bwd_01_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water depletion category for February",
+        "name": "bwd_02_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Baseline water depletion label for February",
+        "name": "bwd_02_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Baseline water depletion raw value for February",
+        "name": "bwd_02_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water depletion score for February",
+        "name": "bwd_02_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water depletion category for March",
+        "name": "bwd_03_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Baseline water depletion label for March",
+        "name": "bwd_03_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Baseline water depletion raw value for March",
+        "name": "bwd_03_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water depletion score for March",
+        "name": "bwd_03_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water depletion category for April",
+        "name": "bwd_04_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Baseline water depletion label for April",
+        "name": "bwd_04_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Baseline water depletion raw value for April",
+        "name": "bwd_04_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water depletion score for April",
+        "name": "bwd_04_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water depletion category for May",
+        "name": "bwd_05_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Baseline water depletion label for May",
+        "name": "bwd_05_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Baseline water depletion raw value for May",
+        "name": "bwd_05_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water depletion score for May",
+        "name": "bwd_05_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water depletion category for June",
+        "name": "bwd_06_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Baseline water depletion label for June",
+        "name": "bwd_06_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Baseline water depletion raw value for June",
+        "name": "bwd_06_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water depletion score for June",
+        "name": "bwd_06_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water depletion category for July",
+        "name": "bwd_07_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Baseline water depletion label for July",
+        "name": "bwd_07_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Baseline water depletion raw value for July",
+        "name": "bwd_07_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water depletion score for July",
+        "name": "bwd_07_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water depletion category for August",
+        "name": "bwd_08_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Baseline water depletion label for August",
+        "name": "bwd_08_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Baseline water depletion raw value for August",
+        "name": "bwd_08_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water depletion score for August",
+        "name": "bwd_08_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water depletion category for September",
+        "name": "bwd_09_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Baseline water depletion label for September",
+        "name": "bwd_09_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Baseline water depletion raw value for September",
+        "name": "bwd_09_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water depletion score for September",
+        "name": "bwd_09_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water depletion category for October",
+        "name": "bwd_10_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Baseline water depletion label for October",
+        "name": "bwd_10_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Baseline water depletion raw value for October",
+        "name": "bwd_10_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water depletion score for October",
+        "name": "bwd_10_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water depletion category for November",
+        "name": "bwd_11_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Baseline water depletion label for November",
+        "name": "bwd_11_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Baseline water depletion raw value for November",
+        "name": "bwd_11_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water depletion score for November",
+        "name": "bwd_11_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water depletion category for December",
+        "name": "bwd_12_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Baseline water depletion label for December",
+        "name": "bwd_12_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Baseline water depletion raw value for December",
+        "name": "bwd_12_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water depletion score for December",
+        "name": "bwd_12_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water stress category for January",
+        "name": "bws_01_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Baseline water stress label for January",
+        "name": "bws_01_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Baseline water stress raw value for January",
+        "name": "bws_01_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water stress score for January",
+        "name": "bws_01_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water stress category for February",
+        "name": "bws_02_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Baseline water stress label for February",
+        "name": "bws_02_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Baseline water stress raw value for February",
+        "name": "bws_02_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water stress score for February",
+        "name": "bws_02_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water stress category for March",
+        "name": "bws_03_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Baseline water stress label for March",
+        "name": "bws_03_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Baseline water stress raw value for March",
+        "name": "bws_03_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water stress score for March",
+        "name": "bws_03_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water stress category for April",
+        "name": "bws_04_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Baseline water stress label for April",
+        "name": "bws_04_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Baseline water stress raw value for April",
+        "name": "bws_04_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water stress score for April",
+        "name": "bws_04_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water stress category for May",
+        "name": "bws_05_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Baseline water stress label for May",
+        "name": "bws_05_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Baseline water stress raw value for May",
+        "name": "bws_05_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water stress score for May",
+        "name": "bws_05_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water stress category for June",
+        "name": "bws_06_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Baseline water stress label for June",
+        "name": "bws_06_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Baseline water stress raw value for June",
+        "name": "bws_06_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water stress score for June",
+        "name": "bws_06_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water stress category for July",
+        "name": "bws_07_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Baseline water stress label for July",
+        "name": "bws_07_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Baseline water stress raw value for July",
+        "name": "bws_07_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water stress score for July",
+        "name": "bws_07_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water stress category for August",
+        "name": "bws_08_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Baseline water stress label for August",
+        "name": "bws_08_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Baseline water stress raw value for August",
+        "name": "bws_08_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water stress score for August",
+        "name": "bws_08_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water stress category for September",
+        "name": "bws_09_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Baseline water stress label for September",
+        "name": "bws_09_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Baseline water stress raw value for September",
+        "name": "bws_09_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water stress score for September",
+        "name": "bws_09_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water stress category for October",
+        "name": "bws_10_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Baseline water stress label for October",
+        "name": "bws_10_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Baseline water stress raw value for October",
+        "name": "bws_10_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water stress score for October",
+        "name": "bws_10_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water stress category for November",
+        "name": "bws_11_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Baseline water stress label for November",
+        "name": "bws_11_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Baseline water stress raw value for November",
+        "name": "bws_11_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water stress score for November",
+        "name": "bws_11_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water stress category for December",
+        "name": "bws_12_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Baseline water stress label for December",
+        "name": "bws_12_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Baseline water stress raw value for December",
+        "name": "bws_12_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water stress score for December",
+        "name": "bws_12_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Interannual variability category for January",
+        "name": "iav_01_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Interannual variability label for January",
+        "name": "iav_01_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Interannual variability raw value for January",
+        "name": "iav_01_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Interannual variability score for January",
+        "name": "iav_01_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Interannual variability category for February",
+        "name": "iav_02_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Interannual variability label for February",
+        "name": "iav_02_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Interannual variability raw value for February",
+        "name": "iav_02_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Interannual variability score for February",
+        "name": "iav_02_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Interannual variability category for March",
+        "name": "iav_03_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Interannual variability label for March",
+        "name": "iav_03_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Interannual variability raw value for March",
+        "name": "iav_03_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Interannual variability score for March",
+        "name": "iav_03_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Interannual variability category for April",
+        "name": "iav_04_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Interannual variability label for April",
+        "name": "iav_04_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Interannual variability raw value for April",
+        "name": "iav_04_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Interannual variability score for April",
+        "name": "iav_04_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Interannual variability category for May",
+        "name": "iav_05_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Interannual variability label for May",
+        "name": "iav_05_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Interannual variability raw value for May",
+        "name": "iav_05_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Interannual variability score for May",
+        "name": "iav_05_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Interannual variability category for June",
+        "name": "iav_06_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Interannual variability label for June",
+        "name": "iav_06_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Interannual variability raw value for June",
+        "name": "iav_06_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Interannual variability score for June",
+        "name": "iav_06_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Interannual variability category for July",
+        "name": "iav_07_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Interannual variability label for July",
+        "name": "iav_07_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Interannual variability raw value for July",
+        "name": "iav_07_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Interannual variability score for July",
+        "name": "iav_07_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Interannual variability category for August",
+        "name": "iav_08_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Interannual variability label for August",
+        "name": "iav_08_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Interannual variability raw value for August",
+        "name": "iav_08_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Interannual variability score for August",
+        "name": "iav_08_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Interannual variability category for September",
+        "name": "iav_09_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Interannual variability label for September",
+        "name": "iav_09_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Interannual variability raw value for September",
+        "name": "iav_09_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Interannual variability score for September",
+        "name": "iav_09_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Interannual variability category for October",
+        "name": "iav_10_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Interannual variability label for October",
+        "name": "iav_10_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Interannual variability raw value for October",
+        "name": "iav_10_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Interannual variability score for October",
+        "name": "iav_10_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Interannual variability category for November",
+        "name": "iav_11_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Interannual variability label for November",
+        "name": "iav_11_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Interannual variability raw value for November",
+        "name": "iav_11_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Interannual variability score for November",
+        "name": "iav_11_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Interannual variability category for December",
+        "name": "iav_12_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Interannual variability label for December",
+        "name": "iav_12_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Interannual variability raw value for December",
+        "name": "iav_12_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Interannual variability score for December",
+        "name": "iav_12_score",
+        "type": "DOUBLE"
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "Low Water Stress",
+        "lookat": {
+          "lat": -6.73,
+          "lon": -68.36,
+          "zoom": 3
+        },
+        "table_visualization": {
+          "color": "black",
+          "point_size": 1
+        }
+      },
+      {
+        "display_name": "Low Water Stress",
+        "lookat": {
+          "lat": -6.73,
+          "lon": -68.36,
+          "zoom": 3
+        },
+        "visualize_as": "FeatureView"
+      }
+    ]
+  },
+  "title": "WRI Aqueduct Baseline Monthly Version 4.0",
+  "type": "Collection",
+  "version": "4.0",
+  "gee:status": "ready"
+}

@@ -1,0 +1,16 @@
+{
+  "browser": "Chrome/159.0.8154.58",
+  "analyses_per_language": 152,
+  "navigation_languages": [
+    "ar",
+    "en"
+  ],
+  "control_state_exercises": {
+    "ar": 86,
+    "en": 86
+  },
+  "mobile_view_checks": 24,
+  "javascript_errors": 0,
+  "remote_network_requests": 0,
+  "screenshots": 15
+}

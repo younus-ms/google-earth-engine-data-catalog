@@ -1,0 +1,30 @@
+{
+  "description": "The\n[Canadian Digital Elevation Model (CDEM)](https://open.canada.ca/data/en/dataset/7f245e4d-76c2-4caa-951a-45d1d2051333) dataset from\n[Natural Resources Canada (NRCan)](https://www.nrcan.gc.ca/home).\n",
+  "id": "NRCan",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NRCan/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NRCan/NRCan_CDEM.json",
+      "rel": "child",
+      "title": "NRCan_CDEM",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "NRCan",
+  "type": "Catalog"
+}

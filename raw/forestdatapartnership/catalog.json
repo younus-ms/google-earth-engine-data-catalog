@@ -1,0 +1,132 @@
+{
+  "description": "The [Forest Data Partnership](https://www.forestdatapartnership.org/)\nstrengthens collaboration and application around global monitoring of\ncommodity-driven deforestation, forest degradation and restoration\nefforts across the globe.\n",
+  "gee:publisher": {
+    "contactDisplay": "forestdatapartnership@googlegroups.com",
+    "contactLink": "mailto:forestdatapartnership@googlegroups.com",
+    "link": "https://forestdatapartnership.org",
+    "type": "PUBLISHER"
+  },
+  "id": "forestdatapartnership",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/forestdatapartnership/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/forestdatapartnership/projects_forestdatapartnership_assets_community_palm_20240312.json",
+      "rel": "child",
+      "title": "projects_forestdatapartnership_assets_community_palm_20240312",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/forestdatapartnership/projects_forestdatapartnership_assets_palm_model_2024a.json",
+      "rel": "child",
+      "title": "projects_forestdatapartnership_assets_palm_model_2024a",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/forestdatapartnership/projects_forestdatapartnership_assets_rubber_model_2024a.json",
+      "rel": "child",
+      "title": "projects_forestdatapartnership_assets_rubber_model_2024a",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/forestdatapartnership/projects_forestdatapartnership_assets_cocoa_model_2024a.json",
+      "rel": "child",
+      "title": "projects_forestdatapartnership_assets_cocoa_model_2024a",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/forestdatapartnership/projects_forestdatapartnership_assets_palm_model_2025a.json",
+      "rel": "child",
+      "title": "projects_forestdatapartnership_assets_palm_model_2025a",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/forestdatapartnership/projects_forestdatapartnership_assets_rubber_model_2025a.json",
+      "rel": "child",
+      "title": "projects_forestdatapartnership_assets_rubber_model_2025a",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/forestdatapartnership/projects_forestdatapartnership_assets_cocoa_model_2025a.json",
+      "rel": "child",
+      "title": "projects_forestdatapartnership_assets_cocoa_model_2025a",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/forestdatapartnership/projects_forestdatapartnership_assets_coffee_model_2025a.json",
+      "rel": "child",
+      "title": "projects_forestdatapartnership_assets_coffee_model_2025a",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/forestdatapartnership/projects_forestdatapartnership_assets_palm_model_2025b.json",
+      "rel": "child",
+      "title": "projects_forestdatapartnership_assets_palm_model_2025b",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/forestdatapartnership/projects_forestdatapartnership_assets_rubber_model_2025b.json",
+      "rel": "child",
+      "title": "projects_forestdatapartnership_assets_rubber_model_2025b",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/forestdatapartnership/projects_forestdatapartnership_assets_cocoa_model_2025b.json",
+      "rel": "child",
+      "title": "projects_forestdatapartnership_assets_cocoa_model_2025b",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/forestdatapartnership/projects_forestdatapartnership_assets_coffee_model_2025b.json",
+      "rel": "child",
+      "title": "projects_forestdatapartnership_assets_coffee_model_2025b",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/forestdatapartnership/projects_forestdatapartnership_assets_palm_model_2026a.json",
+      "rel": "child",
+      "title": "projects_forestdatapartnership_assets_palm_model_2026a",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/forestdatapartnership/projects_forestdatapartnership_assets_rubber_model_2026a.json",
+      "rel": "child",
+      "title": "projects_forestdatapartnership_assets_rubber_model_2026a",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/forestdatapartnership/projects_forestdatapartnership_assets_cocoa_model_2026a.json",
+      "rel": "child",
+      "title": "projects_forestdatapartnership_assets_cocoa_model_2026a",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/forestdatapartnership/projects_forestdatapartnership_assets_coffee_model_2026a.json",
+      "rel": "child",
+      "title": "projects_forestdatapartnership_assets_coffee_model_2026a",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/forestdatapartnership/projects_forestdatapartnership_assets_community_forests_ForestPersistence_2020.json",
+      "rel": "child",
+      "title": "projects_forestdatapartnership_assets_community_forests_ForestPersistence_2020",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "Forest Data Partnership",
+  "type": "Catalog"
+}

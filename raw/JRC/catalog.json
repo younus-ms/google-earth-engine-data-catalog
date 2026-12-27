@@ -1,0 +1,330 @@
+{
+  "description": "Datasets from the EU\n[Joint Research Centre (JRC)](https://joint-research-centre.ec.europa.eu/index_en).\n",
+  "id": "JRC",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_CEMS_GLOFAS_FloodHazard_v1.json",
+      "rel": "child",
+      "title": "JRC_CEMS_GLOFAS_FloodHazard_v1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_CEMS_GLOFAS_FloodHazard_v2_1.json",
+      "rel": "child",
+      "title": "JRC_CEMS_GLOFAS_FloodHazard_v2_1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_D5_EUCROPMAP_V1.json",
+      "rel": "child",
+      "title": "JRC_D5_EUCROPMAP_V1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GFC2020_V1.json",
+      "rel": "child",
+      "title": "JRC_GFC2020_V1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GFC2020_V2.json",
+      "rel": "child",
+      "title": "JRC_GFC2020_V2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GFC2020_V3.json",
+      "rel": "child",
+      "title": "JRC_GFC2020_V3",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GFC2020_V4.json",
+      "rel": "child",
+      "title": "JRC_GFC2020_V4",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GFC2020_subtypes_V0.json",
+      "rel": "child",
+      "title": "JRC_GFC2020_subtypes_V0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GFC2020_subtypes_V1.json",
+      "rel": "child",
+      "title": "JRC_GFC2020_subtypes_V1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GFC2020_subtypes_V2.json",
+      "rel": "child",
+      "title": "JRC_GFC2020_subtypes_V2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GHSL_P2016_BUILT_LDSMT_GLOBE_V1.json",
+      "rel": "child",
+      "title": "JRC_GHSL_P2016_BUILT_LDSMT_GLOBE_V1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GHSL_P2016_POP_GPW_GLOBE_V1.json",
+      "rel": "child",
+      "title": "JRC_GHSL_P2016_POP_GPW_GLOBE_V1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GHSL_P2016_SMOD_POP_GLOBE_V1.json",
+      "rel": "child",
+      "title": "JRC_GHSL_P2016_SMOD_POP_GLOBE_V1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GHSL_P2023A_GHS_POP.json",
+      "rel": "child",
+      "title": "JRC_GHSL_P2023A_GHS_POP",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GHSL_P2023A_GHS_SMOD.json",
+      "rel": "child",
+      "title": "JRC_GHSL_P2023A_GHS_SMOD",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GHSL_P2023A_GHS_SMOD_V2-0.json",
+      "rel": "child",
+      "title": "JRC_GHSL_P2023A_GHS_SMOD_V2-0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GHSL_P2023A_GHS_BUILT_C.json",
+      "rel": "child",
+      "title": "JRC_GHSL_P2023A_GHS_BUILT_C",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GHSL_P2023A_GHS_BUILT_H.json",
+      "rel": "child",
+      "title": "JRC_GHSL_P2023A_GHS_BUILT_H",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GHSL_P2023A_GHS_BUILT_S.json",
+      "rel": "child",
+      "title": "JRC_GHSL_P2023A_GHS_BUILT_S",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GHSL_P2023A_GHS_BUILT_S_10m.json",
+      "rel": "child",
+      "title": "JRC_GHSL_P2023A_GHS_BUILT_S_10m",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GHSL_P2023A_GHS_BUILT_V.json",
+      "rel": "child",
+      "title": "JRC_GHSL_P2023A_GHS_BUILT_V",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GSW1_0_GlobalSurfaceWater.json",
+      "rel": "child",
+      "title": "JRC_GSW1_0_GlobalSurfaceWater",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GSW1_0_Metadata.json",
+      "rel": "child",
+      "title": "JRC_GSW1_0_Metadata",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GSW1_0_MonthlyHistory.json",
+      "rel": "child",
+      "title": "JRC_GSW1_0_MonthlyHistory",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GSW1_0_MonthlyRecurrence.json",
+      "rel": "child",
+      "title": "JRC_GSW1_0_MonthlyRecurrence",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GSW1_0_YearlyHistory.json",
+      "rel": "child",
+      "title": "JRC_GSW1_0_YearlyHistory",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GSW1_1_GlobalSurfaceWater.json",
+      "rel": "child",
+      "title": "JRC_GSW1_1_GlobalSurfaceWater",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GSW1_1_Metadata.json",
+      "rel": "child",
+      "title": "JRC_GSW1_1_Metadata",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GSW1_1_MonthlyHistory.json",
+      "rel": "child",
+      "title": "JRC_GSW1_1_MonthlyHistory",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GSW1_1_MonthlyRecurrence.json",
+      "rel": "child",
+      "title": "JRC_GSW1_1_MonthlyRecurrence",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GSW1_1_YearlyHistory.json",
+      "rel": "child",
+      "title": "JRC_GSW1_1_YearlyHistory",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GSW1_2_GlobalSurfaceWater.json",
+      "rel": "child",
+      "title": "JRC_GSW1_2_GlobalSurfaceWater",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GSW1_2_Metadata.json",
+      "rel": "child",
+      "title": "JRC_GSW1_2_Metadata",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GSW1_2_MonthlyHistory.json",
+      "rel": "child",
+      "title": "JRC_GSW1_2_MonthlyHistory",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GSW1_2_MonthlyRecurrence.json",
+      "rel": "child",
+      "title": "JRC_GSW1_2_MonthlyRecurrence",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GSW1_2_YearlyHistory.json",
+      "rel": "child",
+      "title": "JRC_GSW1_2_YearlyHistory",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GSW1_3_GlobalSurfaceWater.json",
+      "rel": "child",
+      "title": "JRC_GSW1_3_GlobalSurfaceWater",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GSW1_3_Metadata.json",
+      "rel": "child",
+      "title": "JRC_GSW1_3_Metadata",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GSW1_3_MonthlyHistory.json",
+      "rel": "child",
+      "title": "JRC_GSW1_3_MonthlyHistory",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GSW1_3_MonthlyRecurrence.json",
+      "rel": "child",
+      "title": "JRC_GSW1_3_MonthlyRecurrence",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GSW1_3_YearlyHistory.json",
+      "rel": "child",
+      "title": "JRC_GSW1_3_YearlyHistory",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GSW1_4_GlobalSurfaceWater.json",
+      "rel": "child",
+      "title": "JRC_GSW1_4_GlobalSurfaceWater",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GSW1_4_Metadata.json",
+      "rel": "child",
+      "title": "JRC_GSW1_4_Metadata",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GSW1_4_MonthlyHistory.json",
+      "rel": "child",
+      "title": "JRC_GSW1_4_MonthlyHistory",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GSW1_4_MonthlyRecurrence.json",
+      "rel": "child",
+      "title": "JRC_GSW1_4_MonthlyRecurrence",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GSW1_4_YearlyHistory.json",
+      "rel": "child",
+      "title": "JRC_GSW1_4_YearlyHistory",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GWIS_GlobFire_v2_DailyPerimeters.json",
+      "rel": "child",
+      "title": "JRC_GWIS_GlobFire_v2_DailyPerimeters",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_GWIS_GlobFire_v2_FinalPerimeters.json",
+      "rel": "child",
+      "title": "JRC_GWIS_GlobFire_v2_FinalPerimeters",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_LUCAS_HARMO_COPERNICUS_POLYGONS_V1_2018.json",
+      "rel": "child",
+      "title": "JRC_LUCAS_HARMO_COPERNICUS_POLYGONS_V1_2018",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_LUCAS_HARMO_THLOC_V1.json",
+      "rel": "child",
+      "title": "JRC_LUCAS_HARMO_THLOC_V1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_LUCAS_THLOC_V1_2022.json",
+      "rel": "child",
+      "title": "JRC_LUCAS_THLOC_V1_2022",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "JRC",
+  "type": "Catalog"
+}

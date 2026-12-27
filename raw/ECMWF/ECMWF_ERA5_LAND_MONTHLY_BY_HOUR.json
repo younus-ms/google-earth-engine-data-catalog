@@ -1,0 +1,814 @@
+{
+  "description": "ERA5-Land is a reanalysis dataset providing a consistent view of the evolution of land variables\nover several decades at an enhanced resolution compared to ERA5. ERA5-Land has been produced by\nreplaying the land component of the ECMWF ERA5 climate reanalysis. Reanalysis combines model\ndata with observations from across the world into a globally complete and consistent dataset\nusing the laws of physics. Reanalysis produces data that goes several decades back in time,\nproviding an accurate description of the climate of the past. This dataset includes all 50\nvariables as available on CDS.\n\nThe data presented here is a subset of the full ERA5-Land dataset post-processed by ECMWF.\nMonthly-mean averages have been pre-calculated to facilitate many applications requiring easy and\nfast access to the data, when sub-monthly fields are not required.\n\nPlease note that the convention for accumulations used in ERA5-Land differs with that for ERA5.\nThe accumulations are treated the same as those in ERA-Interim or ERA-Interim/Land, i.e., they\nare accumulated from the beginning of the forecast to the end of the forecast step. This happens\nwithin every day and gets reset on midnight. The Earth Engine Data team added 19 additional bands,\none for each of the accumulation bands, with the hourly values computed as the difference\nbetween two consecutive forecast steps.\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -90,
+          180,
+          90
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "1950-01-01T01:00:00Z",
+          "2026-11-01T23:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "weather-and-climate"
+  ],
+  "gee:interval": {
+    "interval": 1,
+    "type": "cadence",
+    "unit": "month"
+  },
+  "gee:terms_of_use": "Please acknowledge the use of ERA5-Land as stated in the\n[Copernicus C3S/CAMS License agreement](https://apps.ecmwf.int/datasets/licences/copernicus/):\n\n- 5.1.1 Where the Licensee communicates or distributes Copernicus Products to the public, the\nLicensee shall inform the recipients of the source by using the following or any similar notice:\n'Generated using Copernicus Climate Change Service Information [Year]'.\n\n- 5.1.2 Where the Licensee makes or contributes to a publication or distribution containing\nadapted or modified Copernicus Products, the Licensee shall provide the following or any similar\nnotice: 'Contains modified Copernicus Climate Change Service Information [Year]';\n\nAny such publication or distribution covered by clauses 5.1.1 and 5.1.2 shall state that neither\nthe European Commission nor ECMWF is responsible for any use that may be made of the Copernicus\nInformation or Data it contains.\n",
+  "gee:type": "image_collection",
+  "id": "ECMWF/ERA5_LAND/MONTHLY_BY_HOUR",
+  "keywords": [
+    "cds",
+    "climate",
+    "copernicus",
+    "ecmwf",
+    "era5-land",
+    "evaporation",
+    "heat",
+    "lakes",
+    "precipitation",
+    "pressure",
+    "radiation",
+    "reanalysis",
+    "runoff",
+    "snow",
+    "soil-water",
+    "temperature",
+    "vegetation",
+    "weather-and-climate",
+    "wind"
+  ],
+  "license": "proprietary",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ECMWF/ECMWF_ERA5_LAND_MONTHLY_BY_HOUR.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ECMWF/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/ECMWF/ECMWF_ERA5_LAND_MONTHLY_BY_HOUR",
+      "rel": "related",
+      "title": "Run the example for ECMWF/ERA5_LAND/MONTHLY_BY_HOUR in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/ECMWF/ECMWF_ERA5_LAND_MONTHLY_BY_HOUR_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/ECMWF_ERA5_LAND_MONTHLY_BY_HOUR#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Climate Data Store",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://cds.climate.copernicus.eu/cdsapp"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/ECMWF_ERA5_LAND_MONTHLY_BY_HOUR"
+    }
+  ],
+  "sci:citation": "Mu\u00f1oz Sabater, J., (2019): ERA5-Land monthly averaged data from 1981 to present. Copernicus\nClimate Change Service (C3S) Climate Data Store (CDS). (&lt;date of access&gt;),\n[doi:10.24381/cds.68d2bb30](https://doi.org/10.24381/cds.68d2bb30)\n",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "eo:bands": [
+      {
+        "description": "Temperature to which the air, at 2 meters above the surface of the Earth, would have to be\ncooled for saturation to occur. It is a measure of the humidity of the air. Combined with\ntemperature and pressure, it can be used to calculate the relative humidity. 2m dew point\ntemperature is calculated by interpolating between the lowest model level and the Earth's\nsurface, taking account of the atmospheric conditions.\n",
+        "gee:units": "K",
+        "name": "dewpoint_temperature_2m",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Temperature of air at 2m above the surface of land, sea or in-land waters. 2m temperature is\ncalculated by interpolating between the lowest model level and the Earth's surface, taking\naccount of the atmospheric conditions.\n",
+        "gee:units": "K",
+        "name": "temperature_2m",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Temperature of the surface of the Earth. The skin temperature is the theoretical temperature\nthat is required to satisfy the surface energy balance. It represents the temperature of the\nuppermost surface layer, which has no heat capacity and so can respond instantaneously to\nchanges in surface fluxes. Skin temperature is calculated differently over land and sea.\n",
+        "gee:units": "K",
+        "name": "skin_temperature",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Temperature of the soil in layer 1 (0 - 7 cm) of the ECMWF Integrated Forecasting System. The\nsurface is at 0 cm. Soil temperature is set at the middle of each layer, and heat transfer is\ncalculated at the interfaces between them. It is assumed that there is no heat transfer out of\nthe bottom of the lowest layer.\n",
+        "gee:units": "K",
+        "name": "soil_temperature_level_1",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Temperature of the soil in layer 2 (7-28 cm) of the ECMWF Integrated Forecasting System.",
+        "gee:units": "K",
+        "name": "soil_temperature_level_2",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Temperature of the soil in layer 3 (28-100 cm) of the ECMWF Integrated Forecasting System.",
+        "gee:units": "K",
+        "name": "soil_temperature_level_3",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Temperature of the soil in layer 4 (100-289 cm) of the ECMWF Integrated Forecasting System.",
+        "gee:units": "K",
+        "name": "soil_temperature_level_4",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Temperature of water at the bottom of inland water bodies (lakes, reservoirs, rivers) and\ncoastal waters. ECMWF implemented a lake model in May 2015 to represent the water temperature\nand lake ice of all the world's major inland water bodies in the Integrated Forecasting System.\nThe model keeps lake depth and surface area (or fractional cover) constant in time.\n",
+        "gee:units": "K",
+        "name": "lake_bottom_temperature",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "The thickness of ice on inland water bodies (lakes, reservoirs and rivers) and coastal waters.\nThe ECMWF Integrated Forecasting System (IFS) represents the formation and melting of ice on\ninland water bodies (lakes, reservoirs and rivers) and coastal water. A single ice layer is\nrepresented. This parameter is the thickness of that ice layer.\n",
+        "gee:units": "m",
+        "name": "lake_ice_depth",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "The temperature of the uppermost surface of ice on inland water bodies (lakes, reservoirs,\nrivers) and coastal waters. The ECMWF Integrated Forecasting System represents the formation\nand melting of ice on lakes. A single ice layer is represented.\n",
+        "gee:units": "K",
+        "name": "lake_ice_temperature",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "The thickness of the upper most layer of an inland water body (lake, reservoirs, and rivers) or\ncoastal waters that is well mixed and has a near constant temperature with depth (uniform\ndistribution of temperature). The ECMWF Integrated Forecasting System represents inland water\nbodies with two layers in the vertical, the mixed layer above and the thermocline below.\nThermoclines upper boundary is located at the mixed layer bottom, and the lower boundary at the\nlake bottom. Mixing within the mixed layer can occur when the density of the surface (and\nnear-surface) water is greater than that of the water below. Mixing can also occur through the\naction of wind on the surface of the lake.\n",
+        "gee:units": "m",
+        "name": "lake_mix_layer_depth",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "The temperature of the upper most layer of inland water bodies (lakes, reservoirs and rivers)\nor coastal waters) that is well mixed. The ECMWF Integrated Forecasting System represents\ninland water bodies with two layers in the vertical, the mixed layer above and the thermocline\nbelow. Thermoclines upper boundary is located at the mixed layer bottom, and the lower boundary\nat the lake bottom. Mixing within the mixed layer can occur when the density of the surface\n(and near-surface) water is greater than that of the water below. Mixing can also occur through\nthe action of wind on the surface of the lake.\n",
+        "gee:units": "K",
+        "name": "lake_mix_layer_temperature",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "This parameter describes the way that temperature changes with depth in the thermocline layer\nof inland water bodies (lakes, reservoirs and rivers) and coastal waters. It is used to\ncalculate the lake bottom temperature and other lake-related parameters. The ECMWF Integrated\nForecasting System represents inland and coastal water bodies with two layers in the vertical,\nthe mixed layer above and the thermocline below where temperature changes with depth.\n",
+        "name": "lake_shape_factor",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "The mean temperature of total water column in inland water bodies (lakes, reservoirs and\nrivers) and coastal waters. The ECMWF Integrated Forecasting System represents inland water\nbodies with two layers in the vertical, the mixed layer above and the thermocline below where\ntemperature changes with depth. This parameter is the mean over the two layers.\n",
+        "gee:units": "K",
+        "name": "lake_total_layer_temperature",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "It is defined as the fraction of solar (shortwave) radiation reflected by the snow, across the\nsolar spectrum, for both direct and diffuse radiation. It is a measure of the reflectivity of\nthe snow covered grid cells. Values vary between 0 and 1. Typically, snow and ice have high\nreflectivity with albedo values of 0.8 and above.\n",
+        "name": "snow_albedo",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "It represents the fraction (0-1) of the cell / grid-box occupied by snow (similar to the cloud\ncover fields of ERA5).\n",
+        "gee:units": "%",
+        "name": "snow_cover",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Mass of snow per cubic meter in the snow layer. The ECMWF Integrated Forecast System (IFS)\nmodel represents snow as a single additional layer over the uppermost soil level. The snow may\ncover all or part of the grid box.\n",
+        "gee:units": "kg/m^3",
+        "name": "snow_density",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Instantaneous grid-box average of the snow thickness on the ground (excluding snow on canopy).",
+        "gee:units": "m",
+        "name": "snow_depth",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Depth of snow from the snow-covered area of a grid box. Its units are meters of water\nequivalent, so it is the depth the water would have if the snow melted and was spread evenly\nover the whole grid box. The ECMWF Integrated Forecast System represents snow as a single\nadditional layer over the uppermost soil level. The snow may cover all or part of the grid box.\n",
+        "gee:units": "m of water equivalent",
+        "name": "snow_depth_water_equivalent",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Accumulated total snow that has fallen to the Earth's surface. It consists of snow due to the\nlarge-scale atmospheric flow (horizontal scales greater than around a few hundred meters) and\nconvection where smaller scale areas (around 5km to a few hundred kilometers) of warm air rise.\nIf snow has melted during the period over which this variable was accumulated, then it will be\nhigher than the snow depth. This variable is the total amount of water accumulated from the\nbeginning of the forecast time to the end of the forecast step. The units given measure the\ndepth the water would have if the snow melted and was spread evenly over the grid box. Care\nshould be taken when comparing model variables with observations, because observations are\noften local to a particular point in space and time, rather than representing averages over a\nmodel grid box and model time step.\n",
+        "gee:units": "m of water equivalent",
+        "name": "snowfall",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Melting of snow averaged over the grid box (to find melt over snow, divide by snow fraction).\nThis variable is accumulated from the beginning of the forecast time to the end of the forecast\nstep.\n",
+        "gee:units": "m of water equivalent",
+        "name": "snowmelt",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "This variable gives the temperature of the snow layer from the ground to the snow-air\ninterface. The ECMWF Integrated Forecast System (IFS) model represents snow as a single\nadditional layer over the uppermost soil level. The snow may cover all or part of the grid box.\n",
+        "gee:units": "K",
+        "name": "temperature_of_snow_layer",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Amount of water in the vegetation canopy and/or in a thin layer on the soil. It represents the\namount of rain intercepted by foliage, and water from dew. The maximum amount of 'skin\nreservoir content' a grid box can hold depends on the type of vegetation, and may be zero.\nWater leaves the 'skin reservoir' by evaporation.\n",
+        "gee:units": "m of water equivalent",
+        "name": "skin_reservoir_content",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Volume of water in soil layer 1 (0 - 7 cm) of the ECMWF Integrated Forecasting System. The\nsurface is at 0 cm. The volumetric soil water is associated with the soil texture (or\nclassification), soil depth, and the underlying groundwater level.\n",
+        "gee:units": "Volume fraction",
+        "name": "volumetric_soil_water_layer_1",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Volume of water in soil layer 2 (7 -28 cm) of the ECMWF Integrated Forecasting System.",
+        "gee:units": "Volume fraction",
+        "name": "volumetric_soil_water_layer_2",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Volume of water in soil layer 3 (28-100 cm) of the ECMWF Integrated Forecasting System.",
+        "gee:units": "Volume fraction",
+        "name": "volumetric_soil_water_layer_3",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Volume of water in soil layer 4 (100-289 cm) of the ECMWF Integrated Forecasting System.",
+        "gee:units": "Volume fraction",
+        "name": "volumetric_soil_water_layer_4",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Is a measure of the reflectivity of the Earth's surface. It is the fraction of solar\n(shortwave) radiation reflected by Earth's surface, across the solar spectrum, for both direct\nand diffuse radiation. Values are between 0 and 1. Typically, snow and ice have high\nreflectivity with albedo values of 0.8 and above, land has intermediate values between about\n0.1 and 0.4 and the ocean has low values of 0.1 or less. Radiation from the Sun (solar, or\nshortwave, radiation) is partly reflected back to space by clouds and particles in the\natmosphere (aerosols) and some of it is absorbed. The rest is incident on the Earth's surface,\nwhere some of it is reflected. The portion that is reflected by the Earth's surface depends on\nthe albedo. In the ECMWF Integrated Forecasting System (IFS), a climatological background\nalbedo (observed values averaged over a period of several years) is used, modified by the model\nover water, ice and snow. Albedo is often shown as a percentage (%).\n",
+        "name": "forecast_albedo",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Exchange of latent heat with the surface through turbulent diffusion. This variables is\naccumulated from the beginning of the forecast time to the end of the forecast step. By model\nconvention, downward fluxes are positive.\n",
+        "gee:units": "J/m^2",
+        "name": "surface_latent_heat_flux",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Amount of solar radiation (also known as shortwave radiation) reaching the surface of the\nEarth (both direct and diffuse) minus the amount reflected by the Earth's surface (which is\ngoverned by the albedo).Radiation from the Sun (solar, or shortwave, radiation) is partly\nreflected back to space by clouds and particles in the atmosphere (aerosols) and some of it is\nabsorbed. The rest is incident on the Earth's surface, where some of it is reflected. The\ndifference between downward and reflected solar radiation is the surface net solar radiation.\nThis variable is accumulated from the beginning of the forecast time to the end of the forecast\nstep. The units are joules per square meter (J m-2). To convert to watts per square meter\n(W m-2), the accumulated values should be divided by the accumulation period expressed in\nseconds. The ECMWF convention for vertical fluxes is positive downwards.\n",
+        "gee:units": "J/m^2",
+        "name": "surface_net_solar_radiation",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Net thermal radiation at the surface. Accumulated field from the beginning of the forecast\ntime to the end of the forecast step. By model convention downward fluxes are positive.\n",
+        "gee:units": "J/m^2",
+        "name": "surface_net_thermal_radiation",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Transfer of heat between the Earth's surface and the atmosphere through the effects of\nturbulent air motion (but excluding any heat transfer resulting from condensation or\nevaporation). The magnitude of the sensible heat flux is governed by the difference in\ntemperature between the surface and the overlying atmosphere, wind speed and the surface\nroughness. For example, cold air overlying a warm surface would produce a sensible heat flux\nfrom the land (or ocean) into the atmosphere. This is a single level variable and it is\naccumulated from the beginning of the forecast time to the end of the forecast step. The units\nare joules per square meter (J m-2). To convert to watts per square meter (W m-2), the\naccumulated values should be divided by the accumulation period expressed in seconds. The ECMWF\nconvention for vertical fluxes is positive downwards.\n",
+        "gee:units": "J/m^2",
+        "name": "surface_sensible_heat_flux",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Amount of solar radiation (also known as shortwave radiation) reaching the surface of the\nEarth. This variable comprises both direct and diffuse solar radiation. Radiation from the Sun\n(solar, or shortwave, radiation) is partly reflected back to space by clouds and particles in\nthe atmosphere (aerosols) and some of it is absorbed. The rest is incident on the Earth's\nsurface (represented by this variable). To a reasonably good approximation, this variable is\nthe model equivalent of what would be measured by a pyranometer (an instrument used for\nmeasuring solar radiation) at the surface. However, care should be taken when comparing model\nvariables with observations, because observations are often local to a particular point in\nspace and time, rather than representing averages over a model grid box and model time step.\nThis variable is accumulated from the beginning of the forecast time to the end of the forecast\nstep. The units are joules per square meter (J m-2). To convert to watts per square meter\n(W m-2), the accumulated values should be divided by the accumulation period expressed in\nseconds. The ECMWF convention for vertical fluxes is positive downwards.\n",
+        "gee:units": "J/m^2",
+        "name": "surface_solar_radiation_downwards",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Amount of thermal (also known as longwave or terrestrial) radiation emitted by the atmosphere\nand clouds that reaches the Earth's surface. The surface of the Earth emits thermal radiation,\nsome of which is absorbed by the atmosphere and clouds. The atmosphere and clouds likewise emit\nthermal radiation in all directions, some of which reaches the surface (represented by this\nvariable). This variable is accumulated from the beginning of the forecast time to the end of\nthe forecast step. The units are joules per square meter (J m-2). To convert to watts per\nsquare meter (W m-2), the accumulated values should be divided by the accumulation period\nexpressed in seconds. The ECMWF convention for vertical fluxes is positive downwards.\n",
+        "gee:units": "J/m^2",
+        "name": "surface_thermal_radiation_downwards",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "The amount of evaporation from bare soil at the top of the land surface. This variable is\naccumulated from the beginning of the forecast time to the end of the forecast step.\n",
+        "gee:units": "m of water equivalent",
+        "name": "evaporation_from_bare_soil",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Amount of evaporation from surface water storage like lakes and inundated areas but excluding\noceans. This variable is accumulated from the beginning of the forecast time to the end of the\nforecast step.\n",
+        "gee:units": "m of water equivalent",
+        "name": "evaporation_from_open_water_surfaces_excluding_oceans",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "The amount of evaporation from the canopy interception reservoir at the top of the canopy.\nThis variable is accumulated from the beginning of the forecast time to the end of the forecast\nstep.\n",
+        "gee:units": "m of water equivalent",
+        "name": "evaporation_from_the_top_of_canopy",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Amount of evaporation from vegetation transpiration. This has the same meaning as root\nextraction i.e. the amount of water extracted from the different soil layers. This variable is\naccumulated from the beginning of the forecast time to the end of the forecast step.\n",
+        "gee:units": "m of water equivalent",
+        "name": "evaporation_from_vegetation_transpiration",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Potential evaporation (pev) in the current ECMWF model is computed, by making a second call to\nthe surface energy balance routine with the vegetation variables set to \"crops/mixed farming\"\nand assuming no stress from soil moisture. In other words, evaporation is computed for\nagricultural land as if it is well watered and assuming that the atmosphere is not affected by\nthis artificial surface condition. The latter may not always be realistic. Although pev is\nmeant to provide an estimate of irrigation requirements, the method can give unrealistic\nresults in arid conditions due to too strong evaporation forced by dry air. This variable is\naccumulated from the beginning of the forecast time to the end of the forecast step.\n",
+        "gee:units": "m",
+        "name": "potential_evaporation",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Some water from rainfall, melting snow, or deep in the soil, stays stored in the soil.\nOtherwise, the water drains away, either over the surface (surface runoff), or under the ground\n(sub-surface runoff) and the sum of these two is simply called 'runoff'. This variable is the\ntotal amount of water accumulated from the beginning of the forecast time to the end of the\nforecast step. The units of runoff are depth in meters. This is the depth the water would have\nif it were spread evenly over the grid box. Care should be taken when comparing model variables\nwith observations, because observations are often local to a particular point rather than\naveraged over a grid square area. Observations are also often taken in different units, such as\nmm/day, rather than the accumulated meters produced here. Runoff is a measure of the\navailability of water in the soil, and can, for example, be used as an indicator of drought or\nflood. More information about how runoff is calculated is given in the IFS Physical Processes\ndocumentation.\n",
+        "gee:units": "m",
+        "name": "runoff",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Evaporation from snow averaged over the grid box (to find flux over snow, divide by snow\nfraction). This variable is accumulated from the beginning of the forecast time to the end of\nthe forecast step.\n",
+        "gee:units": "m of water equivalent",
+        "name": "snow_evaporation",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Some water from rainfall, melting snow, or deep in the soil, stays stored in the soil.\nOtherwise, the water drains away, either over the surface (surface runoff), or under the ground\n(sub-surface runoff) and the sum of these two is simply called 'runoff'. This variable is\naccumulated from the beginning of the forecast time to the end of the forecast step. The units\nof runoff are depth in meters. This is the depth the water would have if it were spread evenly\nover the grid box. Care should be taken when comparing model variables with observations,\nbecause observations are often local to a particular point rather than averaged over a grid\nsquare area. Observations are also often taken in different units, such as mm/day, rather than\nthe accumulated meters produced here. Runoff is a measure of the availability of water in the\nsoil, and can, for example, be used as an indicator of drought or flood. More information about\nhow runoff is calculated is given in the IFS Physical Processes documentation.\n",
+        "gee:units": "m",
+        "name": "sub_surface_runoff",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Some water from rainfall, melting snow, or deep in the soil, stays stored in the soil.\nOtherwise, the water drains away, either over the surface (surface runoff), or under the ground\n(sub-surface runoff) and the sum of these two is simply called 'runoff'. This variable is the\ntotal amount of water accumulated from the beginning of the forecast time to the end of the\nforecast step. The units of runoff are depth in meters. This is the depth the water would have\nif it were spread evenly over the grid box. Care should be taken when comparing model variables\nwith observations, because observations are often local to a particular point rather than\naveraged over a grid square area. Observations are also often taken in different units, such as\nmm/day, rather than the accumulated meters produced here. Runoff is a measure of the\navailability of water in the soil, and can, for example, be used as an indicator of drought or\nflood. More information about how runoff is calculated is given in the IFS Physical Processes\ndocumentation.\n",
+        "gee:units": "m",
+        "name": "surface_runoff",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Accumulated amount of water that has evaporated from the Earth's surface, including a\nsimplified representation of transpiration (from vegetation), into meter in the air above.\nThis variable is accumulated from the beginning of the forecast to the end of the forecast\nstep. The ECMWF Integrated Forecasting System convention is that downward fluxes are positive.\nTherefore, negative values indicate evaporation and positive values indicate condensation.\n",
+        "gee:units": "m of water equivalent",
+        "name": "total_evaporation",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Eastward component of the 10m wind. It is the horizontal speed of air moving towards the east,\nat a height of ten meters above the surface of the Earth, in meters per second. Care should be\ntaken when comparing this variable with observations, because wind observations vary on small\nspace and time scales and are affected by the local terrain, vegetation and buildings that are\nrepresented only on average in the ECMWF Integrated Forecasting System. This variable can be\ncombined with the V component of 10m wind to give the speed and direction of the horizontal 10m\nwind.\n",
+        "gee:units": "m/s",
+        "name": "u_component_of_wind_10m",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Northward component of the 10m wind. It is the horizontal speed of air moving towards the\nnorth, at a height of ten meters above the surface of the Earth, in meters per second. Care\nshould be taken when comparing this variable with observations, because wind observations vary\non small space and time scales and are affected by the local terrain, vegetation and buildings\nthat are represented only on average in the ECMWF Integrated Forecasting System. This variable\ncan be combined with the U component of 10m wind to give the speed and direction of the\nhorizontal 10m wind.\n",
+        "gee:units": "m/s",
+        "name": "v_component_of_wind_10m",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Pressure (force per unit area) of the atmosphere on the surface of land, sea and in-land\nwater. It is a measure of the weight of all the air in a column vertically above the area of\nthe Earth's surface represented at a fixed point. Surface pressure is often used in combination\nwith temperature to calculate air density. The strong variation of pressure with altitude makes\nit difficult to see the low and high pressure systems over mountainous areas, so mean sea level\npressure, rather than surface pressure, is normally used for this purpose. The units of this\nvariable are Pascals (Pa). Surface pressure is often measured in hPa and sometimes is presented\nin the old units of millibars, mb (1 hPa = 1 mb = 100 Pa).\n",
+        "gee:units": "Pa",
+        "name": "surface_pressure",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Accumulated liquid and frozen water, including rain and snow, that falls to the Earth's\nsurface. It is the sum of large-scale precipitation (that precipitation which is generated by\nlarge-scale weather patterns, such as troughs and cold fronts) and convective precipitation\n(generated by convection which occurs when air at lower levels in the atmosphere is warmer and\nless dense than the air above, so it rises). Precipitation variables do not include fog, dew or\nthe precipitation that evaporates in the atmosphere before it lands at the surface of the\nEarth. This variable is accumulated from the beginning of the forecast time to the end of the\nforecast step. The units of precipitation are depth in meters. It is the depth the water would\nhave if it were spread evenly over the grid box. Care should be taken when comparing model\nvariables with observations, because observations are often local to a particular point in\nspace and time, rather than representing averages over a model grid box and model time step.\n",
+        "gee:units": "m",
+        "name": "total_precipitation",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "One-half of the total green leaf area per unit horizontal ground surface area for high\nvegetation type.\n",
+        "gee:units": "Area fraction",
+        "name": "leaf_area_index_high_vegetation",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "One-half of the total green leaf area per unit horizontal ground surface area for low\nvegetation type.",
+        "gee:units": "Area fraction",
+        "name": "leaf_area_index_low_vegetation",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Same as 'snowfall' except not accumulated and only for the given forecast step.",
+        "gee:units": "m of water equivalent",
+        "name": "snowfall_hourly",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Same as 'snowmelt' except not accumulated and only for the given forecast step.",
+        "gee:units": "m of water equivalent",
+        "name": "snowmelt_hourly",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Same as 'surface_latent_heat_flux' except not accumulated and only for the given forecast step.",
+        "gee:units": "J/m^2",
+        "name": "surface_latent_heat_flux_hourly",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Same as 'surface_net_solar_radiation' except not accumulated and only for the given forecast step.",
+        "gee:units": "J/m^2",
+        "name": "surface_net_solar_radiation_hourly",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Same as 'surface_net_thermal_radiation' except not accumulated and only for the given forecast step.",
+        "gee:units": "J/m^2",
+        "name": "surface_net_thermal_radiation_hourly",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Same as 'surface_sensible_heat_flux' except not accumulated and only for the given forecast step.",
+        "gee:units": "J/m^2",
+        "name": "surface_sensible_heat_flux_hourly",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Same as 'surface_solar_radiation_downwards' except not accumulated and\nonly for the given forecast step.\n",
+        "gee:units": "J/m^2",
+        "name": "surface_solar_radiation_downwards_hourly",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Same as 'surface_thermal_radiation_downwards' except not accumulated and\nonly for the given forecast step.\n",
+        "gee:units": "J/m^2",
+        "name": "surface_thermal_radiation_downwards_hourly",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Same as 'evaporation_from_bare_soil' except not accumulated and\nonly for the given forecast step.",
+        "gee:units": "m of water equivalent",
+        "name": "evaporation_from_bare_soil_hourly",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Same as 'evaporation_from_open_water_surfaces_excluding_oceans' except not accumulated and\nonly for the given forecast step.\n",
+        "gee:units": "m of water equivalent",
+        "name": "evaporation_from_open_water_surfaces_excluding_oceans_hourly",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Same as 'evaporation_from_the_top_of_canopy' except not accumulated and\nonly for the given forecast step.\n",
+        "gee:units": "m of water equivalent",
+        "name": "evaporation_from_the_top_of_canopy_hourly",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Same as 'evaporation_from_vegetation_transpiration' except not accumulated and\nonly for the given forecast step.\n",
+        "gee:units": "m of water equivalent",
+        "name": "evaporation_from_vegetation_transpiration_hourly",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Same as 'potential_evaporation' except not accumulated and only for the given forecast step.",
+        "gee:units": "m",
+        "name": "potential_evaporation_hourly",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Same as 'runoff' except not accumulated and only for the given forecast step.",
+        "gee:units": "m",
+        "name": "runoff_hourly",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Same as 'snow_evaporation' except not accumulated and only for the given forecast step.",
+        "gee:units": "m of water equivalent",
+        "name": "snow_evaporation_hourly",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Same as 'sub_surface_runoff' except not accumulated and only for the given forecast step.",
+        "gee:units": "m",
+        "name": "sub_surface_runoff_hourly",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Same as 'surface_runoff' except not accumulated and only for the given forecast step.",
+        "gee:units": "m",
+        "name": "surface_runoff_hourly",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Same as 'total_evaporation' except not accumulated and only for the given forecast step.",
+        "gee:units": "m of water equivalent",
+        "name": "total_evaporation_hourly",
+        "gsd": [
+          11132
+        ]
+      },
+      {
+        "description": "Same as 'total_precipitation' except not accumulated and only for the given forecast step.",
+        "gee:units": "m",
+        "name": "total_precipitation_hourly",
+        "gsd": [
+          11132
+        ]
+      }
+    ],
+    "gee:schema": [
+      {
+        "description": "Hour of the day",
+        "name": "hour",
+        "type": "INT"
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "Air temperature [K] at 2m height",
+        "image_visualization": {
+          "band_vis": {
+            "bands": [
+              "temperature_2m"
+            ],
+            "max": [
+              320
+            ],
+            "min": [
+              250
+            ],
+            "palette": [
+              "000080",
+              "0000d9",
+              "4000ff",
+              "8000ff",
+              "0080ff",
+              "00ffff",
+              "00ff80",
+              "80ff00",
+              "daff00",
+              "ffff00",
+              "fff500",
+              "ffda00",
+              "ffb000",
+              "ffa400",
+              "ff4f00",
+              "ff2500",
+              "ff0a00",
+              "ff00ff"
+            ]
+          }
+        },
+        "lookat": {
+          "lat": 21.2,
+          "lon": 22.2,
+          "zoom": 1
+        }
+      },
+      {
+        "display_name": "Total precipitation in m",
+        "image_visualization": {
+          "band_vis": {
+            "bands": [
+              "total_precipitation"
+            ],
+            "max": [
+              0.1
+            ],
+            "min": [
+              0
+            ],
+            "palette": [
+              "ffffff",
+              "00ffff",
+              "0080ff",
+              "da00ff",
+              "ffa400",
+              "ff0000"
+            ]
+          }
+        },
+        "lookat": {
+          "lat": 21.2,
+          "lon": 22.2,
+          "zoom": 1
+        }
+      },
+      {
+        "display_name": "Surface pressure",
+        "image_visualization": {
+          "band_vis": {
+            "bands": [
+              "surface_pressure"
+            ],
+            "max": [
+              1150
+            ],
+            "min": [
+              500
+            ],
+            "palette": [
+              "01ffff",
+              "058bff",
+              "0600ff",
+              "df00ff",
+              "ff00ff",
+              "ff8c00",
+              "ff8c00"
+            ]
+          }
+        },
+        "lookat": {
+          "lat": 21.2,
+          "lon": 22.2,
+          "zoom": 1
+        }
+      },
+      {
+        "display_name": "u-component of wind at 10m",
+        "image_visualization": {
+          "band_vis": {
+            "bands": [
+              "u_component_of_wind_10m"
+            ],
+            "max": [
+              30
+            ],
+            "min": [
+              0
+            ],
+            "palette": [
+              "ffffff",
+              "ffff71",
+              "deff00",
+              "9eff00",
+              "77b038",
+              "007e55",
+              "005f51",
+              "004b51",
+              "013a7b",
+              "023aad"
+            ]
+          }
+        },
+        "lookat": {
+          "lat": 21.2,
+          "lon": 22.2,
+          "zoom": 1
+        }
+      }
+    ],
+    "gsd": [
+      11132
+    ]
+  },
+  "title": "ERA5-Land Monthly Averaged by Hour of Day - ECMWF Climate Reanalysis",
+  "type": "Collection",
+  "gee:status": "ready"
+}

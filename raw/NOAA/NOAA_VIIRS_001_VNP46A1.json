@@ -1,0 +1,861 @@
+{
+  "description": "The Suomi National Polar-orbiting Partnership (SNPP) Visible Infrared\nImaging Radiometer Suite (VIIRS) supports a Day-Night Band (DNB) sensor\nthat provides global daily measurements of nocturnal visible and\nnear-infrared (NIR) light that are suitable for Earth system science and\napplications. The VIIRS DNB's ultra-sensitivity in lowlight conditions\nenables us to generate a new set of science-quality nighttime products that\nmanifest substantial improvements in sensor resolution and calibration when\ncompared to the previous era of Defense Meteorological Satellite\nProgram/Operational Linescan System's (DMSP/OLS) nighttime lights image\nproducts.\n\nVNP46A1 is a daily, top-of-atmosphere, at-sensor nighttime radiance product\ncalled VIIRS/NPP Daily Gridded Day Night Band 15 arc-second Linear Lat Lon\nGrid Night. The product contains 26 Science Data Sets (SDS) that include\nsensor radiance, zenith and azimuth angles (at-sensor, solar, and lunar),\ncloud-mask flags, time, shortwave IR radiance, brightness temperatures,\nVIIRS quality flags, moon phase angle, and moon illumination fraction. It\nalso provides Quality Flag (QF) information specific to the cloud-mask,\nVIIRS moderate-resolution bands M10, M11, M12, M13, M15, M16, and DNB.\n\nDocumentation:\n\n* [User's Guide](https://ladsweb.modaps.eosdis.nasa.gov/api/v2/content/archives/Document%20Archive/Science%20Data%20Product%20Documentation/VIIRS_Black_Marble_UG_v1.3_Sep_2022.pdf)\n\n* [Algorithm Theoretical Basis Document (ATBD)](https://ladsweb.modaps.eosdis.nasa.gov/api/v2/content/archives/Document%20Archive/Science%20Data%20Product%20Documentation/Product%20Generation%20Algorithms/VIIRS_Black_Marble_ATBD_v1.1_July_2020.pdf)\n\n* [General Documentation](https://ladsweb.modaps.eosdis.nasa.gov/missions-and-measurements/products/VNP46A1/)\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -90,
+          180,
+          90
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2012-01-19T00:00:00Z",
+          "2025-01-02T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "population"
+  ],
+  "gee:interval": {
+    "interval": 1,
+    "type": "cadence",
+    "unit": "day"
+  },
+  "gee:provider_ids": [
+    "C1373412048-LPDAAC_ECS"
+  ],
+  "gee:terms_of_use": "LP DAAC NASA data are freely accessible; however, when an author\npublishes these data or works based on the data, it is requested that the\nauthor cite the datasets within the text of the publication and include a\nreference to them in the reference list.\n",
+  "gee:type": "image_collection",
+  "id": "NOAA/VIIRS/001/VNP46A1",
+  "keywords": [
+    "daily",
+    "dnb",
+    "nasa",
+    "noaa",
+    "population",
+    "viirs"
+  ],
+  "license": "proprietary",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_VIIRS_001_VNP46A1.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/NOAA/NOAA_VIIRS_001_VNP46A1",
+      "rel": "related",
+      "title": "Run the example for NOAA/VIIRS/001/VNP46A1 in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/NOAA/NOAA_VIIRS_001_VNP46A1_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_VIIRS_001_VNP46A1#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "href": "https://doi.org/10.5067/VIIRS/VNP46A1.001",
+      "rel": "cite-as"
+    }
+  ],
+  "providers": [
+    {
+      "name": "NASA LAADS DAAC",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://doi.org/10.5067/VIIRS/VNP46A1.001"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_VIIRS_001_VNP46A1"
+    }
+  ],
+  "sci:citation": "Please visit [LP DAAC 'Citing Our Data' page](https://lpdaac.usgs.gov/citing_our_data)",
+  "sci:doi": "10.5067/VIIRS/VNP46A1.001",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "BrightnessTemperature_M12": {
+      "gee:estimated_range": false,
+      "maximum": 163.835,
+      "minimum": 0
+    },
+    "BrightnessTemperature_M13": {
+      "gee:estimated_range": false,
+      "maximum": 163.835,
+      "minimum": 0
+    },
+    "BrightnessTemperature_M15": {
+      "gee:estimated_range": false,
+      "maximum": 163.835,
+      "minimum": 0
+    },
+    "BrightnessTemperature_M16": {
+      "gee:estimated_range": false,
+      "maximum": 163.835,
+      "minimum": 0
+    },
+    "DNB_At_Sensor_Radiance_500m": {
+      "gee:estimated_range": false,
+      "maximum": 6553.4,
+      "minimum": 0
+    },
+    "Glint_Angle": {
+      "gee:estimated_range": false,
+      "maximum": 180,
+      "minimum": -180
+    },
+    "Granule": {
+      "gee:estimated_range": false,
+      "maximum": 254,
+      "minimum": 0
+    },
+    "Lunar_Azimuth": {
+      "gee:estimated_range": false,
+      "maximum": 180,
+      "minimum": -180
+    },
+    "Lunar_Zenith": {
+      "gee:estimated_range": false,
+      "maximum": 180,
+      "minimum": 0
+    },
+    "Moon_Illumination_Fraction": {
+      "gee:estimated_range": false,
+      "maximum": 100,
+      "minimum": 0
+    },
+    "Moon_Phase_Angle": {
+      "gee:estimated_range": false,
+      "maximum": 180,
+      "minimum": 0
+    },
+    "QF_Cloud_Mask": {
+      "gee:estimated_range": false,
+      "maximum": 65534,
+      "minimum": 0
+    },
+    "QF_DNB": {
+      "gee:estimated_range": false,
+      "maximum": 65534,
+      "minimum": 0
+    },
+    "QF_VIIRS_M10": {
+      "gee:estimated_range": false,
+      "maximum": 65534,
+      "minimum": 0
+    },
+    "QF_VIIRS_M11": {
+      "gee:estimated_range": false,
+      "maximum": 65534,
+      "minimum": 0
+    },
+    "QF_VIIRS_M12": {
+      "gee:estimated_range": false,
+      "maximum": 65534,
+      "minimum": 0
+    },
+    "QF_VIIRS_M13": {
+      "gee:estimated_range": false,
+      "maximum": 65534,
+      "minimum": 0
+    },
+    "QF_VIIRS_M15": {
+      "gee:estimated_range": false,
+      "maximum": 65534,
+      "minimum": 0
+    },
+    "QF_VIIRS_M16": {
+      "gee:estimated_range": false,
+      "maximum": 65534,
+      "minimum": 0
+    },
+    "Radiance_M10": {
+      "gee:estimated_range": false,
+      "maximum": 85.1942,
+      "minimum": 0
+    },
+    "Radiance_M11": {
+      "gee:estimated_range": false,
+      "maximum": 38.00972,
+      "minimum": 0
+    },
+    "Sensor_Azimuth": {
+      "gee:estimated_range": false,
+      "maximum": 180,
+      "minimum": -180
+    },
+    "Sensor_Zenith": {
+      "gee:estimated_range": false,
+      "maximum": 90,
+      "minimum": 0
+    },
+    "Solar_Azimuth": {
+      "gee:estimated_range": false,
+      "maximum": 180,
+      "minimum": -180
+    },
+    "Solar_Zenith": {
+      "gee:estimated_range": false,
+      "maximum": 180,
+      "minimum": 0
+    },
+    "UTC_Time": {
+      "gee:estimated_range": false,
+      "maximum": 24,
+      "minimum": 0
+    },
+    "eo:bands": [
+      {
+        "description": "Brightness temperature of band M12",
+        "gee:offset": 203,
+        "gee:units": "K",
+        "name": "BrightnessTemperature_M12",
+        "gsd": [
+          500
+        ]
+      },
+      {
+        "description": "Brightness temperature of band M13",
+        "gee:offset": 203,
+        "gee:units": "K",
+        "name": "BrightnessTemperature_M13",
+        "gsd": [
+          500
+        ]
+      },
+      {
+        "description": "Brightness temperature of band M15",
+        "gee:offset": 111,
+        "gee:units": "K",
+        "name": "BrightnessTemperature_M15",
+        "gsd": [
+          500
+        ]
+      },
+      {
+        "description": "Brightness temperature of band M16",
+        "gee:offset": 103,
+        "gee:units": "K",
+        "name": "BrightnessTemperature_M16",
+        "gsd": [
+          500
+        ]
+      },
+      {
+        "description": "At-sensor DNB radiance",
+        "name": "DNB_At_Sensor_Radiance_500m",
+        "gsd": [
+          500
+        ]
+      },
+      {
+        "description": "Moon glint angle",
+        "gee:units": "deg",
+        "name": "Glint_Angle",
+        "gsd": [
+          500
+        ]
+      },
+      {
+        "description": "Number of selected Granule",
+        "name": "Granule",
+        "gsd": [
+          500
+        ]
+      },
+      {
+        "description": "Lunar zenith angle",
+        "gee:units": "deg",
+        "name": "Lunar_Zenith",
+        "gsd": [
+          500
+        ]
+      },
+      {
+        "description": "Lunar azimuth angle",
+        "gee:units": "deg",
+        "name": "Lunar_Azimuth",
+        "gsd": [
+          500
+        ]
+      },
+      {
+        "description": "Moon illumination fraction",
+        "gee:units": "%",
+        "name": "Moon_Illumination_Fraction",
+        "gsd": [
+          500
+        ]
+      },
+      {
+        "description": "Moon phase angle",
+        "gee:units": "deg",
+        "name": "Moon_Phase_Angle",
+        "gsd": [
+          500
+        ]
+      },
+      {
+        "description": "Quality flag for cloud mask",
+        "gee:bitmask": {
+          "bitmask_parts": [
+            {
+              "bit_count": 1,
+              "description": "Day/Night",
+              "first_bit": 0,
+              "values": [
+                {
+                  "description": "Night",
+                  "value": 0
+                },
+                {
+                  "description": "Day",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 3,
+              "description": "Land/Water Background",
+              "first_bit": 1,
+              "values": [
+                {
+                  "description": "Land & Desert",
+                  "value": 0
+                },
+                {
+                  "description": "Land no Desert",
+                  "value": 1
+                },
+                {
+                  "description": "Inland Water",
+                  "value": 2
+                },
+                {
+                  "description": "Sea Water",
+                  "value": 3
+                },
+                {
+                  "description": "Coastal",
+                  "value": 5
+                }
+              ]
+            },
+            {
+              "bit_count": 2,
+              "description": "Cloud Mask Quality",
+              "first_bit": 4,
+              "values": [
+                {
+                  "description": "Poor",
+                  "value": 0
+                },
+                {
+                  "description": "Low",
+                  "value": 1
+                },
+                {
+                  "description": "Medium",
+                  "value": 2
+                },
+                {
+                  "description": "High",
+                  "value": 3
+                }
+              ]
+            },
+            {
+              "bit_count": 2,
+              "description": "Cloud Detection Results & Confidence Indicator",
+              "first_bit": 6,
+              "values": [
+                {
+                  "description": " Confident Clear",
+                  "value": 0
+                },
+                {
+                  "description": "Probably Clear",
+                  "value": 1
+                },
+                {
+                  "description": "Probably Cloudy",
+                  "value": 2
+                },
+                {
+                  "description": "Confident Cloudy",
+                  "value": 3
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Shadow Detected",
+              "first_bit": 8,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Cirrus Detection (IR) (BTM15 - BTM16)",
+              "first_bit": 9,
+              "values": [
+                {
+                  "description": "No cloud",
+                  "value": 0
+                },
+                {
+                  "description": "Cloud",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Snow/Ice Surface",
+              "first_bit": 10,
+              "values": [
+                {
+                  "description": "No Snow/Ice",
+                  "value": 0
+                },
+                {
+                  "description": "Snow/Ice",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "total_bit_count": 11
+        },
+        "name": "QF_Cloud_Mask",
+        "gsd": [
+          500
+        ]
+      },
+      {
+        "description": "DNB quality flag",
+        "gee:classes": [
+          {
+            "description": "Substitute_Cal",
+            "value": 1
+          },
+          {
+            "description": "Out_of_Range",
+            "value": 2
+          },
+          {
+            "description": "Saturation",
+            "value": 4
+          },
+          {
+            "description": "Temp_not_Nominal",
+            "value": 8
+          },
+          {
+            "description": "Stray_light",
+            "value": 16
+          },
+          {
+            "description": "Bowtie_Deleted",
+            "value": 256
+          },
+          {
+            "description": "Missing_EV",
+            "value": 512
+          },
+          {
+            "description": "Cal_Fail",
+            "value": 1024
+          },
+          {
+            "description": "Dead_Detector",
+            "value": 2048
+          }
+        ],
+        "name": "QF_DNB",
+        "gsd": [
+          500
+        ]
+      },
+      {
+        "description": "Quality flag of band M10",
+        "gee:classes": [
+          {
+            "description": "Substitute_Cal",
+            "value": 1
+          },
+          {
+            "description": "Out_of_Range",
+            "value": 2
+          },
+          {
+            "description": "Saturation",
+            "value": 4
+          },
+          {
+            "description": "Temp_not_Nominal",
+            "value": 8
+          },
+          {
+            "description": "Bowtie_Deleted",
+            "value": 256
+          },
+          {
+            "description": "Missing_EV",
+            "value": 512
+          },
+          {
+            "description": "Cal_Fail",
+            "value": 1024
+          },
+          {
+            "description": "Dead_Detector",
+            "value": 2048
+          }
+        ],
+        "name": "QF_VIIRS_M10",
+        "gsd": [
+          500
+        ]
+      },
+      {
+        "description": "Quality flag of band M11",
+        "gee:classes": [
+          {
+            "description": "Substitute_Cal",
+            "value": 1
+          },
+          {
+            "description": "Out_of_Range",
+            "value": 2
+          },
+          {
+            "description": "Saturation",
+            "value": 4
+          },
+          {
+            "description": "Temp_not_Nominal",
+            "value": 8
+          },
+          {
+            "description": "Bowtie_Deleted",
+            "value": 256
+          },
+          {
+            "description": "Missing_EV",
+            "value": 512
+          },
+          {
+            "description": "Cal_Fail",
+            "value": 1024
+          },
+          {
+            "description": "Dead_Detector",
+            "value": 2048
+          }
+        ],
+        "name": "QF_VIIRS_M11",
+        "gsd": [
+          500
+        ]
+      },
+      {
+        "description": "Quality flag of band M12",
+        "gee:classes": [
+          {
+            "description": "Substitute_Cal",
+            "value": 1
+          },
+          {
+            "description": "Out_of_Range",
+            "value": 2
+          },
+          {
+            "description": "Saturation",
+            "value": 4
+          },
+          {
+            "description": "Temp_not_Nominal",
+            "value": 8
+          },
+          {
+            "description": "Bowtie_Deleted",
+            "value": 256
+          },
+          {
+            "description": "Missing_EV",
+            "value": 512
+          },
+          {
+            "description": "Cal_Fail",
+            "value": 1024
+          },
+          {
+            "description": "Dead_Detector",
+            "value": 2048
+          }
+        ],
+        "name": "QF_VIIRS_M12",
+        "gsd": [
+          500
+        ]
+      },
+      {
+        "description": "Quality flag of band M13",
+        "gee:classes": [
+          {
+            "description": "Substitute_Cal",
+            "value": 1
+          },
+          {
+            "description": "Out_of_Range",
+            "value": 2
+          },
+          {
+            "description": "Saturation",
+            "value": 4
+          },
+          {
+            "description": "Temp_not_Nominal",
+            "value": 8
+          },
+          {
+            "description": "Bowtie_Deleted",
+            "value": 256
+          },
+          {
+            "description": "Missing_EV",
+            "value": 512
+          },
+          {
+            "description": "Cal_Fail",
+            "value": 1024
+          },
+          {
+            "description": "Dead_Detector",
+            "value": 2048
+          }
+        ],
+        "name": "QF_VIIRS_M13",
+        "gsd": [
+          500
+        ]
+      },
+      {
+        "description": "Quality flag of band M15",
+        "gee:classes": [
+          {
+            "description": "Substitute_Cal",
+            "value": 1
+          },
+          {
+            "description": "Out_of_Range",
+            "value": 2
+          },
+          {
+            "description": "Saturation",
+            "value": 4
+          },
+          {
+            "description": "Temp_not_Nominal",
+            "value": 8
+          },
+          {
+            "description": "Bowtie_Deleted",
+            "value": 256
+          },
+          {
+            "description": "Missing_EV",
+            "value": 512
+          },
+          {
+            "description": "Cal_Fail",
+            "value": 1024
+          },
+          {
+            "description": "Dead_Detector",
+            "value": 2048
+          }
+        ],
+        "name": "QF_VIIRS_M15",
+        "gsd": [
+          500
+        ]
+      },
+      {
+        "description": "Quality flag of band M16",
+        "gee:classes": [
+          {
+            "description": "Substitute_Cal",
+            "value": 1
+          },
+          {
+            "description": "Out_of_Range",
+            "value": 2
+          },
+          {
+            "description": "Saturation",
+            "value": 4
+          },
+          {
+            "description": "Temp_not_Nominal",
+            "value": 8
+          },
+          {
+            "description": "Bowtie_Deleted",
+            "value": 256
+          },
+          {
+            "description": "Missing_EV",
+            "value": 512
+          },
+          {
+            "description": "Cal_Fail",
+            "value": 1024
+          },
+          {
+            "description": "Dead_Detector",
+            "value": 2048
+          }
+        ],
+        "name": "QF_VIIRS_M16",
+        "gsd": [
+          500
+        ]
+      },
+      {
+        "description": "Radiance in band M10",
+        "gee:offset": -0.04,
+        "name": "Radiance_M10",
+        "gsd": [
+          500
+        ]
+      },
+      {
+        "description": "Radiance in band M11",
+        "gee:offset": -0.02,
+        "name": "Radiance_M11",
+        "gsd": [
+          500
+        ]
+      },
+      {
+        "description": "Sensor azimuth angle",
+        "gee:units": "deg",
+        "name": "Sensor_Azimuth",
+        "gsd": [
+          500
+        ]
+      },
+      {
+        "description": "Sensor zenith angle",
+        "gee:units": "deg",
+        "name": "Sensor_Zenith",
+        "gsd": [
+          500
+        ]
+      },
+      {
+        "description": "Solar azimuth angle",
+        "gee:units": "deg",
+        "name": "Solar_Azimuth",
+        "gsd": [
+          500
+        ]
+      },
+      {
+        "description": "Solar zenith angle",
+        "gee:units": "deg",
+        "name": "Solar_Zenith",
+        "gsd": [
+          500
+        ]
+      },
+      {
+        "description": "UTC time",
+        "gee:units": "h",
+        "name": "UTC_Time",
+        "gsd": [
+          500
+        ]
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "Day-Night Band (DNB) at sensor radiance 500m",
+        "image_visualization": {
+          "band_vis": {
+            "bands": [
+              "DNB_At_Sensor_Radiance_500m"
+            ],
+            "max": [
+              100
+            ],
+            "min": [
+              0
+            ]
+          }
+        },
+        "lookat": {
+          "lat": -79.4,
+          "lon": 43.1,
+          "zoom": 8
+        }
+      }
+    ],
+    "gsd": [
+      500
+    ],
+    "instruments": [
+      "VIIRS"
+    ],
+    "platform": [
+      "Suomi NPP"
+    ]
+  },
+  "title": "VNP46A1: VIIRS Daily Gridded Day Night Band 500m Linear Lat Lon Grid Night",
+  "type": "Collection",
+  "version": "1",
+  "gee:status": "ready"
+}

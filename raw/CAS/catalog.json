@@ -1,0 +1,42 @@
+{
+  "description": "Evapotranspiration (ET) dataset from the\n[Chinese Academy of Sciences (CAS)](https://www.cas.cn/)\n[Institute of Geographic Sciences and Natural Resources Research (IGSNRR)](http://english.igsnrr.cas.cn/).\n\n",
+  "id": "CAS",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CAS/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CAS/CAS_IGSNRR_PML_V2.json",
+      "rel": "child",
+      "title": "CAS_IGSNRR_PML_V2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CAS/CAS_IGSNRR_PML_V2_v017.json",
+      "rel": "child",
+      "title": "CAS_IGSNRR_PML_V2_v017",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CAS/CAS_IGSNRR_PML_V2_v018.json",
+      "rel": "child",
+      "title": "CAS_IGSNRR_PML_V2_v018",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "CAS",
+  "type": "Catalog"
+}

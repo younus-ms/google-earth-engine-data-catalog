@@ -1,0 +1,90 @@
+{
+  "description": "[Landscape Change Monitoring System](https://www.fs.usda.gov/rmrs/tools/landscape-change-monitoring-system-lcms)\ndatasets from the\n[US Forest Service (USFS)](https://www.fs.usda.gov/)\n[Geospatial Technology and Applications Center (GTAC)](https://www.fs.usda.gov/about-agency/gtac).\n",
+  "id": "USFS",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USFS/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USFS/USFS_GTAC_LCMS_v2020-5.json",
+      "rel": "child",
+      "title": "USFS_GTAC_LCMS_v2020-5",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USFS/USFS_GTAC_LCMS_v2020-6.json",
+      "rel": "child",
+      "title": "USFS_GTAC_LCMS_v2020-6",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USFS/USFS_GTAC_LCMS_v2021-7.json",
+      "rel": "child",
+      "title": "USFS_GTAC_LCMS_v2021-7",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USFS/USFS_GTAC_LCMS_v2022-8.json",
+      "rel": "child",
+      "title": "USFS_GTAC_LCMS_v2022-8",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USFS/USFS_GTAC_LCMS_v2023-9.json",
+      "rel": "child",
+      "title": "USFS_GTAC_LCMS_v2023-9",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USFS/USFS_GTAC_LCMS_v2024-10.json",
+      "rel": "child",
+      "title": "USFS_GTAC_LCMS_v2024-10",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USFS/USFS_GTAC_MTBS_burned_area_boundaries_v1.json",
+      "rel": "child",
+      "title": "USFS_GTAC_MTBS_burned_area_boundaries_v1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USFS/USFS_GTAC_MTBS_annual_burn_severity_mosaics_v1.json",
+      "rel": "child",
+      "title": "USFS_GTAC_MTBS_annual_burn_severity_mosaics_v1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USFS/USFS_GTAC_TreeMap_v2016.json",
+      "rel": "child",
+      "title": "USFS_GTAC_TreeMap_v2016",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USFS/USFS_GTAC_TreeMap_v2020.json",
+      "rel": "child",
+      "title": "USFS_GTAC_TreeMap_v2020",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USFS/USFS_GTAC_TreeMap_v2022.json",
+      "rel": "child",
+      "title": "USFS_GTAC_TreeMap_v2022",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "USFS",
+  "type": "Catalog"
+}

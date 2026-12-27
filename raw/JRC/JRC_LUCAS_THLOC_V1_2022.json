@@ -1,0 +1,1693 @@
+{
+  "description": "The\n[Land Use/Cover Area frame Survey (LUCAS)](https://ec.europa.eu/eurostat/web/lucas)\nin the European Union (EU) was set up to provide statistical information.\nIt represents a triennial in-situ landcover and land-use data-collection\nexercise that extends over the whole of the EU's territory. LUCAS collects\ninformation on land cover and land use, agro-environmental variables, soil,\nand grassland. The surveys also provide spatial information to analyse the\nmutual influences between agriculture, environment, and countryside, such as\nirrigation and land management.\n\nThe dataset presented here is the 2022 version of the LUCAS\nsurveys. Each point's location is using\nthe fields 'POINT_LAT' and 'POINT_LON', that is, the LUCAS theoretical\nlocation (THLOC), as prescribed by the LUCAS grid.  For more information\nplease see Citations.\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -13.359375,
+          34.307144,
+          34.804688,
+          71.187754
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2022-01-01T00:00:00Z",
+          "2022-12-31T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "landuse-landcover"
+  ],
+  "gee:terms_of_use": "[CC-BY-4.0](https://spdx.org/licenses/CC-BY-4.0.html)",
+  "gee:type": "table",
+  "id": "JRC/LUCAS/THLOC/V1/2022",
+  "keywords": [
+    "eu",
+    "jrc",
+    "landcover",
+    "landuse",
+    "landuse-landcover",
+    "lucas",
+    "table"
+  ],
+  "license": "CC-BY-4.0",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_LUCAS_THLOC_V1_2022.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/JRC/JRC_LUCAS_THLOC_V1_2022",
+      "rel": "related",
+      "title": "Run the example for JRC/LUCAS/THLOC/V1/2022 in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/JRC/JRC_LUCAS_THLOC_V1_2022_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/JRC_LUCAS_THLOC_V1_2022#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/JRC/JRC_LUCAS_THLOC_V1_2022_FeatureView",
+      "rel": "related",
+      "title": "Run the example for JRC/LUCAS/THLOC/V1/2022 in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://spdx.org/licenses/CC-BY-4.0.html",
+      "rel": "license",
+      "type": "text/html"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Joint Research Center, Unit D5",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://ec.europa.eu/eurostat/web/lucas/database/2022"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/JRC_LUCAS_THLOC_V1_2022"
+    }
+  ],
+  "sci:citation": "Ghassemi, B., Izquierdo-Verdiguier, E., Verhegghen, A. et al.\nEuropean Union crop map 2022: Earth observation\u2019s 10-meter dive into\nEurope's crop tapestry. Sci Data 11, 1048 (2024).\n[doi:10.1038/s41597-024-03884-y](https://doi.org/10.1038/s41597-024-03884-y)\n",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "gee:feature_view_ingestion_params": {
+      "max_features_per_tile": 1500,
+      "thinning_strategy": "HIGHER_DENSITY"
+    },
+    "gee:schema": [
+      {
+        "description": "Theoretical point position in LAEA: First 4 digits are X_LAEA and other 4 digits are Y_LAEA.\n",
+        "name": "POINT_ID",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Country (NUTS 2021 classification).",
+        "name": "POINT_NUTS0",
+        "type": "STRING"
+      },
+      {
+        "description": "Sub country division (NUTS 2021 classification).\n",
+        "name": "POINT_NUTS1",
+        "type": "STRING"
+      },
+      {
+        "description": "Region (NUTS 2021 classification).",
+        "name": "POINT_NUTS2",
+        "type": "STRING"
+      },
+      {
+        "description": "Province (NUTS 2021 classification).",
+        "name": "POINT_NUTS3",
+        "type": "STRING"
+      },
+      {
+        "description": "Point altitude.",
+        "name": "POINT_ALTITUDE",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "SOIL 2022 sample.",
+        "name": "POINT_SOIL",
+        "type": "STRING"
+      },
+      {
+        "description": "Ex-Ante point.",
+        "name": "POINT_EX_ANTE",
+        "type": "STRING"
+      },
+      {
+        "description": "PI extension point",
+        "name": "PI_EXTENSION",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "COPERNICUS 2022 sample",
+        "name": "POINT_COPERNICUS",
+        "type": "STRING"
+      },
+      {
+        "description": "GULLY EROSION point",
+        "name": "POINT_EROSION",
+        "type": "STRING"
+      },
+      {
+        "description": "SOIL_BULK_0_10 point",
+        "name": "POINT_SOIL_BULK_0_10",
+        "type": "STRING"
+      },
+      {
+        "description": "SOIL_BULK_10_20 point",
+        "name": "POINT_SOIL_BULK_10_20",
+        "type": "STRING"
+      },
+      {
+        "description": "SOIL_BULK_20_30 point",
+        "name": "POINT_SOIL_BULK_20_30",
+        "type": "STRING"
+      },
+      {
+        "description": "SOIL BIO point",
+        "name": "POINT_SOIL_BIO",
+        "type": "STRING"
+      },
+      {
+        "description": "LANSCAPE FEATURES 2022 sample",
+        "name": "POINT_LF",
+        "type": "STRING"
+      },
+      {
+        "description": "Date.",
+        "name": "SURVEY_DATE",
+        "type": "STRING"
+      },
+      {
+        "description": "Type of Observation.\n\nValues:\n\n* 1 Field survey, point visible, <= 100 m\n* 2 Field survey, point visible, >100 m to point\n* 3 Photo-interpretation in the field\n* 4 Point not visible. PI not possible\n* 5 Out of national territory\n* 6 Out of EU\n* 7 Photo-interpretation in the office\n",
+        "name": "SURVEY_OBS_TYPE",
+        "type": "STRING"
+      },
+      {
+        "description": "GPS coordinate system.\n\nValues:\n\n* WGS84\n* Problem with Signal\n* N.R.\n",
+        "name": "SURVEY_GPS_PROJ",
+        "type": "STRING"
+      },
+      {
+        "description": "GPS elevation (meters).",
+        "name": "SURVEY_GPS_ALTITUDE",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "GPS precision (meters).",
+        "name": "SURVEY_GPS_PREC",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "GPS distance to point.",
+        "name": "SURVEY_OBS_DIST",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Direction of observation.\n\nValues:\n\n* 1 On the point\n* 2 To North\n* 3 To East\n* 4 N.R.\n",
+        "name": "SURVEY_OBS_DIRECT",
+        "type": "STRING"
+      },
+      {
+        "description": "Parcel area (ha).\n\nValues:\n\n* 1 area < 0.1\n* 2 0.1 <= area < 0.5\n* 3 0.5 <= area < 1\n* 4 1 <= area < 10\n* 5 area >= 10\n* 6 N.R.\n",
+        "name": "SURVEY_PARCEL_AREA_HA",
+        "type": "STRING"
+      },
+      {
+        "description": "LC1 land cover 1. Land cover code (C3 doc).\nIn case of PI, in addition to the detailed classification, also an aggregated classification can be used.\n",
+        "name": "SURVEY_LC1",
+        "type": "STRING"
+      },
+      {
+        "description": "LC1 crop species. List of detailed crop species (C3 doc, codes B00), and an option \u201cAssessment not possible\u201d for PI (observation type 3 or 7).\n",
+        "name": "SURVEY_LC1_SPEC",
+        "type": "STRING"
+      },
+      {
+        "description": "LC1 Crop-coverage (%).",
+        "name": "SURVEY_LC1_PERC",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "LC2 land cover 2. Land cover code (C3 doc).\nIn case of PI, in addition to the detailed classification, also an aggregated classification can be used.\n",
+        "name": "SURVEY_LC2",
+        "type": "STRING"
+      },
+      {
+        "description": "LC2 crop species. List of detailed crop species (C3 doc, codes B00), and an option \u201cAssessment not possible\u201d for PI (observation type 3 or 7).\n",
+        "name": "SURVEY_LC2_SPEC",
+        "type": "STRING"
+      },
+      {
+        "description": "LC2 Crop-coverage (%).",
+        "name": "SURVEY_LC2_PERC",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Height of trees (CXX, D10, E10)/crops (B70,B80) at survey.\n\nValues:\n\n* 1 < 5 m\n* 2 >= 5 m\n* 3 N.R.\n* 4 Assessment not possible\n",
+        "name": "SURVEY_TREE_HEIGHT_SURVEY",
+        "type": "STRING"
+      },
+      {
+        "description": "Height of trees (CXX, D10, E10)/crops (B70,B80) at maturity.\n\nValues:\n\n* 1 < 5 m\n* 2 >= 5 m\n* 3 N.R.\n* 4 Assessment not possible\n",
+        "name": "SURVEY_TREE_HEIGHT_MATURITY",
+        "type": "STRING"
+      },
+      {
+        "description": "Width of feature.\n\nValues:\n\n* 1 < 20 m\n* 2 >= 20 m\n* 3 N.R.\n",
+        "name": "SURVEY_FEATURE_WIDTH",
+        "type": "STRING"
+      },
+      {
+        "description": "LU1 land use 1. Land use code (C3 doc).\nIn case of PI, in addition to the detailed classification, also an aggregated classification can be used.\n",
+        "name": "SURVEY_LU1",
+        "type": "STRING"
+      },
+      {
+        "description": "LU1 land use type. List of detailed crop species (C3 doc, codes U22Xn and U315n), and an option \u201cAssessment not possible\u201d for PI (observation type 3 or 7).\n",
+        "name": "SURVEY_LU1_TYPE",
+        "type": "STRING"
+      },
+      {
+        "description": "LU1 coverage (%).",
+        "name": "SURVEY_LU1_PERC",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "LU2 land use 2. Land use code (C3 doc).\nIn case of PI, in addition to the detailed classification, also an aggregated classification can be used.\n",
+        "name": "SURVEY_LU2",
+        "type": "STRING"
+      },
+      {
+        "description": "LU2 land use type. List of detailed crop species (C3 doc, codes U22Xn, U315n), and an option \u201cAssessment not possible\u201d for PI (observation type 3 or 7).\n",
+        "name": "SURVEY_LU2_TYPE",
+        "type": "STRING"
+      },
+      {
+        "description": "LU2 coverage (%).",
+        "name": "SURVEY_LU2_PERC",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Signs of grazing in the field (for points with LC in BXX, CXX, DXX, EXX,FXX,HXX).\n\nValues:\n\n* 1 Visible signs of grazing\n* 2 No signs of grazing\n* 3 N.R.\n",
+        "name": "SURVEY_GRAZING",
+        "type": "STRING"
+      },
+      {
+        "description": "Special status.\n\nValues:\n\n* 1 Protected\n* 2 Hunting\n* 3 Protected and Hunting\n* 4 No special status\n* 5 N.R.\n",
+        "name": "SURVEY_SPECIAL_STATUS",
+        "type": "STRING"
+      },
+      {
+        "description": "Special remarks on land cover/ land use.\n\nValues:\n\n* 1 Crop not recognizable - Field harvested (no re-visit)\n* 2 Crop not recognizable - Tilled and/or sowed (To be re-visited)\n* 3 Clear cut\n* 4 Burnt area\n* 5 Fire break\n* 6 Nursery\n* 7 Dump site\n* 8 Currently dry (river bed / lake)\n* 9 Currently flooded\n* 10 No remark\n* 11 N.R.\n",
+        "name": "SURVEY_LC_LU_SPECIAL_REMARK",
+        "type": "STRING"
+      },
+      {
+        "description": "Coniferous forest trees (%).",
+        "name": "SURVEY_INSPIRE_PLCC1",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Broadleaved forest trees (%).",
+        "name": "SURVEY_INSPIRE_PLCC2",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Shrubs (%).",
+        "name": "SURVEY_INSPIRE_PLCC3",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Herbaceous plants (%).",
+        "name": "SURVEY_INSPIRE_PLCC4",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Lichens and mosses (%).",
+        "name": "SURVEY_INSPIRE_PLCC5",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Consolidated (bare) surface (%).",
+        "name": "SURVEY_INSPIRE_PLCC6",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Unconsolidated (bare) surface (%).",
+        "name": "SURVEY_INSPIRE_PLCC7",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Presence of water management.\n\nValues:\n\n* 1 Irrigation\n* 2 Potential irrigation\n* 3 Drainage\n* 4 Irrigation and drainage\n* 5 No visible water management\n* 6 N.R.\n",
+        "name": "SURVEY_WM",
+        "type": "STRING"
+      },
+      {
+        "description": "Type of irrigation.\n\nValues:\n\n* 1 Gravity\n* 2 Pressure: Sprinkler irrigation\n* 3 Pressure: Micro-irrigation\n* 4 Gravity/Pressure\n* 5 Other/not identifiable\n* 6 N.R.\n",
+        "name": "SURVEY_WM_TYPE",
+        "type": "STRING"
+      },
+      {
+        "description": "Source of irrigation.\n\nValues:\n\n* 1 Well\n* 2 Pond/Lake/Reservoir\n* 3 Stream/Canal/Ditch\n* 4 Lagoon/Wastewater\n* 5 Other/not identifiable\n* 6 N.R\n",
+        "name": "SURVEY_WM_SOURCE",
+        "type": "STRING"
+      },
+      {
+        "description": "Delivery System.\n\nValues:\n\n* 1 Canal\n* 2 Ditch\n* 3 Pipeline\n* 4 Other/not identifiable\n* 5 N.R.\n",
+        "name": "SURVEY_WM_DELIVERY",
+        "type": "STRING"
+      },
+      {
+        "description": "Standard soil sample taken?\n\nValues:\n\n* 1 Yes\n* 2 Not possible\n* 3 N.R.\n",
+        "name": "SURVEY_SOIL_STD_TAKEN",
+        "type": "STRING"
+      },
+      {
+        "description": "Presence of hedgerows.\n\nValues:\n\n* 1 Yes\n* 2 No\n* 3 N.R.\n",
+        "name": "SURVEY_LM_HEDGE",
+        "type": "STRING"
+      },
+      {
+        "description": "Stones on the surface (% related to the area of the circular sampling zone of 2-m radius, possible values 0-100).\n\nValues:\n\n* 0-25%\n* 25-50%\n* 50-75%\n* 75-100%\n",
+        "name": "SURVEY_SOIL_STONES_PERC",
+        "type": "STRING"
+      },
+      {
+        "description": "Presence of stone walls.\n\nValues:\n\n* 1 No\n* 2 Stone wall, not maintained\n* 3 Stone wall, well maintained\n* 4 N.R.\n",
+        "name": "SURVEY_LM_STONE_WALLS",
+        "type": "STRING"
+      },
+      {
+        "description": "Presence of grass margins.\n\nValues:\n\n* 1 No\n* 2 Grass margins <= 1m\n* 3 Grass margins > 1m\n* 4 N.R.\n",
+        "name": "SURVEY_LM_GRASS_MARGINS",
+        "type": "STRING"
+      },
+      {
+        "description": "Extension of LC to the North (in m).\n\nSource: C1(Instructions), p.233, sec.9.1.12\n",
+        "name": "SURVEY_CPRN_LC1N",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Extension of LC to the East (in m).\n\nSource: C1(Instructions), p.233, sec.9.1.12\n",
+        "name": "SURVEY_CPRNC_LC1E",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Extension of LC to the South (in m).\n\nSource: C1(Instructions), p.233, sec.9.1.12\n",
+        "name": "SURVEY_CPRNC_LC1S",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Extension of LC to the West (in m).\n\nSource: C1(Instructions), p.233, sec.9.1.12\n",
+        "name": "SURVEY_CPRNC_LC1W",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Point in urban area?\n\nValues:\n\n* 1 Yes\n* 2 No\n* 3 N.R.\n",
+        "name": "SURVEY_CPRN_URBAN",
+        "type": "STRING"
+      },
+      {
+        "description": "Trees with secondary crops or grazing 2 (within the extended + homogenous plot).\n\nValues:\n\n* 1 Cultivated trees with secondary crops, meadow or pasture (X06)\n* 2 Forest trees with grazed grassland, heathland and/or woodland flora (X09)\n* 3 N.R.\n",
+        "name": "SURVEY_TREES_SECONDARY",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Biodiversity sample taken?\n\nValues:\n\n* 1 Yes\n* 2 Not possible\n* 3 N.R.\n",
+        "name": "SURVEY_SOIL_BIO_TAKEN",
+        "type": "STRING"
+      },
+      {
+        "description": "Bulk (0-10 cm) sample taken?\n\nValues:\n\n* 1 Yes\n* 2 Not possible\n* 3 N.R.\n",
+        "name": "SURVEY_SOIL_BLK_0_10_TAKEN",
+        "type": "STRING"
+      },
+      {
+        "description": "Bulk (10-20 cm) sample taken?\n\nValues:\n\n* 1 Yes\n* 2 Not possible\n* 3 N.R.\n",
+        "name": "SURVEY_SOIL_BLK_10_20_TAKEN",
+        "type": "STRING"
+      },
+      {
+        "description": "Bulk (20-30 cm) sample taken?\n\nValues:\n\n* 1 Yes\n* 2 Not possible\n* 3 N.R.\n",
+        "name": "SURVEY_SOIL_BLK_20_30_TAKEN",
+        "type": "STRING"
+      },
+      {
+        "description": "0-10 cores taken: Point.",
+        "name": "SURVEY_SOIL_BLK_0_10_CO_P",
+        "type": "STRING"
+      },
+      {
+        "description": "0-10 cores taken: North.",
+        "name": "SURVEY_SOIL_BLK_0_10_CO_N",
+        "type": "STRING"
+      },
+      {
+        "description": "0-10 cores taken: East.",
+        "name": "SURVEY_SOIL_BLK_0_10_CO_E",
+        "type": "STRING"
+      },
+      {
+        "description": "0-10 cores taken: South.",
+        "name": "SURVEY_SOIL_BLK_0_10_CO_S",
+        "type": "STRING"
+      },
+      {
+        "description": "0-10 cores taken: West.",
+        "name": "SURVEY_SOIL_BLK_0_10_CO_W",
+        "type": "STRING"
+      },
+      {
+        "description": "10-20 cores taken: Point.",
+        "name": "SURVEY_SOIL_BLK_10_20_CO_P",
+        "type": "STRING"
+      },
+      {
+        "description": "10-20 cores taken: North.",
+        "name": "SURVEY_SOIL_BLK_10_20_CO_N",
+        "type": "STRING"
+      },
+      {
+        "description": "10-20 cores taken: East.",
+        "name": "SURVEY_SOIL_BLK_10_20_CO_E",
+        "type": "STRING"
+      },
+      {
+        "description": "10-20 cores taken: South.",
+        "name": "SURVEY_SOIL_BLK_10_20_CO_S",
+        "type": "STRING"
+      },
+      {
+        "description": "10-20 cores taken: West.",
+        "name": "SURVEY_SOIL_BLK_10_20_CO_W",
+        "type": "STRING"
+      },
+      {
+        "description": "20-30 cores taken: Point.",
+        "name": "SURVEY_SOIL_BLK_20_30_CO_P",
+        "type": "STRING"
+      },
+      {
+        "description": "20-30 cores taken: North.",
+        "name": "SURVEY_SOIL_BLK_20_30_CO_N",
+        "type": "STRING"
+      },
+      {
+        "description": "20-30 cores taken: East.",
+        "name": "SURVEY_SOIL_BLK_20_30_CO_E",
+        "type": "STRING"
+      },
+      {
+        "description": "20-30 cores taken: South.",
+        "name": "SURVEY_SOIL_BLK_20_30_CO_S",
+        "type": "STRING"
+      },
+      {
+        "description": "20-30 cores taken: West.",
+        "name": "SURVEY_SOIL_BLK_20_30_CO_W",
+        "type": "STRING"
+      },
+      {
+        "description": "Bulk 0-10 moist weight (g)",
+        "name": "SURVEY_SOIL_BLK_0_10_MST_W_G",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Bulk 0-10 dried weight (g)",
+        "name": "SURVEY_SOIL_BLK_0_10_DRY_W_G",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Bulk 10-20 moist weight (g)",
+        "name": "SURVEY_SOIL_BLK_10_20_MST_W_G",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Bulk 10-20 dried weight (g)",
+        "name": "SURVEY_SOIL_BLK_10_20_DRY_W_G",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Bulk 20-30 moist weight (g)",
+        "name": "SURVEY_SOIL_BLK_20_30_MST_W_G",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Bulk 20-30 dried weight (g)",
+        "name": "SURVEY_SOIL_BLK_20_30_DRY_W_G",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "GPS calculated distance to point.",
+        "name": "SURVEY_CALC_DIST",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Copernicus LC.",
+        "name": "SURVEY_CPRN_LC",
+        "type": "STRING"
+      },
+      {
+        "description": "Can you do the Copernicus survey?\n\nValues:\n\n* 1 Yes\n* 2 No\n",
+        "name": "SURVEY_CPRN_CANDO",
+        "type": "STRING"
+      },
+      {
+        "description": "Homogenous plot fills extended window.\n\nValues:\n\n* Yes\n* No\n",
+        "name": "SURVEY_HOMPLOT_FILLS_EXTWIN",
+        "type": "STRING"
+      },
+      {
+        "description": "Reason for changing direction of observation.\n\nValues:\n\n* 1 Border between ...\n* 2 Linear Feature ...\n",
+        "name": "SURVEY_REASON_DIRCHANGE",
+        "type": "STRING"
+      },
+      {
+        "description": "Border from. C1 - Annex 9.2.1 / 9.2.2 code list. If observation type is not 3 or 7, only 3rd level codes can be selected. If observation type is 3 or 7, codes in any level codes can be selected.\n",
+        "name": "SURVEY_REASON_BORDER_FROM",
+        "type": "STRING"
+      },
+      {
+        "description": "Border to. C1 - Annex 9.2.1 / 9.2.2 code list. If observation type is not 3 or 7, only 3rd level codes can be selected. If observation type is 3 or 7, codes in any level codes can be selected.\n",
+        "name": "SURVEY_REASON_BORDER_TO",
+        "type": "STRING"
+      },
+      {
+        "description": "Linear feature. C1 - Annex 9.2.7 code list.\n",
+        "name": "SURVEY_REASON_LF",
+        "type": "STRING"
+      },
+      {
+        "description": "Poor Ortho-photo conditions ?\n\nValues:\n\n* 1 Outdated\n* 2 Detail quality issue\n* 3 Outdated and Detail quality issue\n* 4 No\n",
+        "name": "SURVEY_PHOTO_POOR",
+        "type": "STRING"
+      },
+      {
+        "description": "LC/LU assessment by using additional sources.\n\nValues:\n\n* 1 for LC\n* 2 for LU\n* 3 for LC/LU\n* 4 Not Used\n",
+        "name": "SURVEY_PHOTO_ADD_SOURCES",
+        "type": "STRING"
+      },
+      {
+        "description": "Additional sources used.\n\nValues:\n\n* 1 Google Earth /Google Maps\n* 2 Previous Campaign information\n* 3 Other additional sources\n* 4 No other suitable sources available\n",
+        "name": "SURVEY_PHOTO_SOURCES_USED",
+        "type": "STRING"
+      },
+      {
+        "description": "Only assessment on lower detail level possible.\n\nValues:\n\n* 1 for LC\n* 2 for LU\n* 3 for LC/LU\n* 4 No restriction, full assessment possible\n",
+        "name": "SURVEY_PHOTO_LOW_DETAIL",
+        "type": "STRING"
+      },
+      {
+        "description": "Artificial constructions (%).",
+        "name": "SURVEY_INSPIRE_ARTIF",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Arable land (%).",
+        "name": "SURVEY_INSPIRE_ARABLE",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Permanent woody and shrubby crops (%).",
+        "name": "SURVEY_INSPIRE_PERCON",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Wetlands and marshes (%).",
+        "name": "SURVEY_INSPIRE_WETCON",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Organic deposits (peatland) (%).",
+        "name": "SURVEY_INSPIRE_ORGCON",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Chemical deposits (%).",
+        "name": "SURVEY_INSPIRE_CHECON",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Intertidal flats (%).",
+        "name": "SURVEY_INSPIRE_INTCON",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Fresh water course (%).",
+        "name": "SURVEY_INSPIRE_FRECON",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Fresh water bodies (%).",
+        "name": "SURVEY_INSPIRE_FRECON1",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Salt or brackish water (%).",
+        "name": "SURVEY_INSPIRE_SALCON",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Unvegetated Area (%).",
+        "name": "SURVEY_INSPIRE_UNVEGETATED",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Presence of combined grass margin + hedgegrow.\n\nValues:\n\n* 1 Yes\n* 2 No\n* 3 N.R.\n",
+        "name": "SURVEY_LM_GRASS_HEDGE",
+        "type": "STRING"
+      },
+      {
+        "description": "Presence of soil surface covers: standing vegetation.\n\nValues:\n\n* 1 Yes\n* 2 No\n* 3 N.R.\n",
+        "name": "SURVEY_LM_STAND_VEGET",
+        "type": "STRING"
+      },
+      {
+        "description": "Percentage of surface cover by standing vegetation.\n\nValues:\n\n* 1 0-25%\n* 2 25-50%\n* 3 50-75%\n* 4 75-100%\n",
+        "name": "SURVEY_LM_BY_VEGET",
+        "type": "STRING"
+      },
+      {
+        "description": "Presence of soil surface covers: crop residues.\n\nValues:\n\n* 1 Yes\n* 2 No\n* 3 N.R.\n",
+        "name": "SURVEY_LM_CROP_RESID",
+        "type": "STRING"
+      },
+      {
+        "description": "Percentage of surface cover by crop residues.\n\nValues:\n\n* 1 0-25%\n* 2 25-50%\n* 3 50-75%\n* 4 75-100%\n",
+        "name": "SURVEY_LM_CROP_RESID_PERC",
+        "type": "STRING"
+      },
+      {
+        "description": "Can you see signs of gully erosion?\n\nValues:\n\n* 1 Yes\n* 2 No\n",
+        "name": "SURVEY_GULLY_SIGNS",
+        "type": "STRING"
+      },
+      {
+        "description": "What type of gully do you observe?\n\nValues:\n\n* 1 Ephemeral gully (affects only the topsoil, <0.5 m deep)\n* 2 Permanent gullies (affects both topsoil and subsoil, 0.5-30 m deep)\n* 3 Badlands (i.e. gullied landscape areas)\n",
+        "name": "SURVEY_GULLY_TYPE",
+        "type": "STRING"
+      },
+      {
+        "description": "Direction from point.\n\nValues:\n\n* North\n* East\n* South\n* West\n",
+        "name": "SURVEY_GULLY_DIRECTION",
+        "type": "STRING"
+      },
+      {
+        "description": "Mean length (L) in meters.\n\nValues:\n\n* <1\n* 1-10\n* 10-50\n* 50-100\n* > 100\n",
+        "name": "SURVEY_GULLY_LEN",
+        "type": "STRING"
+      },
+      {
+        "description": "Mean width (W) in meters.\n\nValues:\n\n* <1\n* 1-5\n* 5-10\n* 10-20\n* >20\n",
+        "name": "SURVEY_GULLY_WID",
+        "type": "STRING"
+      },
+      {
+        "description": "Mean depth (D) in meters.\n\nValues:\n\n* <0.3\n* 0.3-1\n* 1-5\n* 5-10\n* >10\n",
+        "name": "SURVEY_GULLY_DEP",
+        "type": "STRING"
+      },
+      {
+        "description": "Signs of use of reclaimed water.\n\nValues:\n\n* 1 Yes\n* 2 No\n",
+        "name": "SURVEY_WM_RECLAIM_SIGNS",
+        "type": "STRING"
+      },
+      {
+        "description": "Can you do the soil assessement?",
+        "name": "SURVEY_SOIL_CANDO",
+        "type": "STRING"
+      },
+      {
+        "description": "Only for soil samples in woodland sites: Litter sample taken? (CXX).\n\nValues:\n\n* 1 Yes\n* 2 Not possible\n",
+        "name": "SURVEY_SOIL_LITTER_TAKEN",
+        "type": "STRING"
+      },
+      {
+        "description": "Landscape feature survey possible?\n\nValues:\n\n* 1 Yes (PI office)\n* 2 No (PI office)\n* N.R.\n",
+        "name": "SURVEY_LF_PICANDO",
+        "type": "STRING"
+      },
+      {
+        "description": "Landscape feature survey possible?\n\nValues:\n\n* 1 Yes (field assessment)\n* 2 No (field assessment)\n* N.R.\n",
+        "name": "SURVEY_LF_SUCANDO",
+        "type": "STRING"
+      },
+      {
+        "description": "Office PI confirmed? (after the PI assessment).\n\nValues:\n\n* 1 Yes, office PI is confirmed\n* 2 No, field situation different, edit sub-points. (default value)\n",
+        "name": "SURVEY_LF_OFFPI_CONFIRMED",
+        "type": "STRING"
+      },
+      {
+        "description": "After editing.\n\nValues:\n\n* 1 Confirm changes (default value)\n* 2 Close without changes\n",
+        "name": "SURVEY_LF_AFTER_EDIT",
+        "type": "STRING"
+      },
+      {
+        "description": "Orthophoto outdated within the quadrant?\n\nValues:\n\n* 1 Yes\n* 2 No\n",
+        "name": "SURVEY_LF_PHOTO_OUTDATED",
+        "type": "STRING"
+      },
+      {
+        "description": "Additional walking needed in the field?\n\nValues:\n\n* 1 Yes\n* 2 No\n",
+        "name": "SURVEY_LF_ADDIT_WALKING",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect A1",
+        "name": "PI_FEATURE_1_A1",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect A1",
+        "name": "PI_FEATURE_2_A1",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect A1",
+        "name": "FIELD_FEATURE_1_A1",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect A1",
+        "name": "FIELD_FEATURE_2_A1",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect A3",
+        "name": "PI_FEATURE_1_A3",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect A3",
+        "name": "PI_FEATURE_2_A3",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect A3",
+        "name": "FIELD_FEATURE_1_A3",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect A3",
+        "name": "FIELD_FEATURE_2_A3",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect A5",
+        "name": "PI_FEATURE_1_A5",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect A5",
+        "name": "PI_FEATURE_2_A5",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect A5",
+        "name": "FIELD_FEATURE_1_A5",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect A5",
+        "name": "FIELD_FEATURE_2_A5",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect A7",
+        "name": "PI_FEATURE_1_A7",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect A7",
+        "name": "PI_FEATURE_2_A7",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect A7",
+        "name": "FIELD_FEATURE_1_A7",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect A7",
+        "name": "FIELD_FEATURE_2_A7",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect A9",
+        "name": "PI_FEATURE_1_A9",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect A9",
+        "name": "PI_FEATURE_2_A9",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect A9",
+        "name": "FIELD_FEATURE_1_A9",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect A9",
+        "name": "FIELD_FEATURE_2_A9",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect B2",
+        "name": "PI_FEATURE_1_B2",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect B2",
+        "name": "PI_FEATURE_2_B2",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect B2",
+        "name": "FIELD_FEATURE_1_B2",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect B2",
+        "name": "FIELD_FEATURE_2_B2",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect B4",
+        "name": "PI_FEATURE_1_B4",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect B4",
+        "name": "PI_FEATURE_2_B4",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect B4",
+        "name": "FIELD_FEATURE_1_B4",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect B4",
+        "name": "FIELD_FEATURE_2_B4",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect B6",
+        "name": "PI_FEATURE_1_B6",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect B6",
+        "name": "PI_FEATURE_2_B6",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect B6",
+        "name": "FIELD_FEATURE_1_B6",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect B6",
+        "name": "FIELD_FEATURE_2_B6",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect B8",
+        "name": "PI_FEATURE_1_B8",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect B8",
+        "name": "PI_FEATURE_2_B8",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect B8",
+        "name": "FIELD_FEATURE_1_B8",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect B8",
+        "name": "FIELD_FEATURE_2_B8",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect C1",
+        "name": "PI_FEATURE_1_C1",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect C1",
+        "name": "PI_FEATURE_2_C1",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect C1",
+        "name": "FIELD_FEATURE_1_C1",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect C1",
+        "name": "FIELD_FEATURE_2_C1",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect C3",
+        "name": "PI_FEATURE_1_C3",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect C3",
+        "name": "PI_FEATURE_2_C3",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect C3",
+        "name": "FIELD_FEATURE_1_C3",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect C3",
+        "name": "FIELD_FEATURE_2_C3",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect C5",
+        "name": "PI_FEATURE_1_C5",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect C5",
+        "name": "PI_FEATURE_2_C5",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect C5",
+        "name": "FIELD_FEATURE_1_C5",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect C5",
+        "name": "FIELD_FEATURE_2_C5",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect C7",
+        "name": "PI_FEATURE_1_C7",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect C7",
+        "name": "PI_FEATURE_2_C7",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect C7",
+        "name": "FIELD_FEATURE_1_C7",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect C7",
+        "name": "FIELD_FEATURE_2_C7",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect C9",
+        "name": "PI_FEATURE_1_C9",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect C9",
+        "name": "PI_FEATURE_2_C9",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect C9",
+        "name": "FIELD_FEATURE_1_C9",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect C9",
+        "name": "FIELD_FEATURE_2_C9",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect D2",
+        "name": "PI_FEATURE_1_D2",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect D2",
+        "name": "PI_FEATURE_2_D2",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect D2",
+        "name": "FIELD_FEATURE_1_D2",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect D2",
+        "name": "FIELD_FEATURE_2_D2",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect D4",
+        "name": "PI_FEATURE_1_D4",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect D4",
+        "name": "PI_FEATURE_2_D4",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect D4",
+        "name": "FIELD_FEATURE_1_D4",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect D4",
+        "name": "FIELD_FEATURE_2_D4",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect D6",
+        "name": "PI_FEATURE_1_D6",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect D6",
+        "name": "PI_FEATURE_2_D6",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect D6",
+        "name": "FIELD_FEATURE_1_D6",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect D6",
+        "name": "FIELD_FEATURE_2_D6",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect D8",
+        "name": "PI_FEATURE_1_D8",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect D8",
+        "name": "PI_FEATURE_2_D8",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect D8",
+        "name": "FIELD_FEATURE_1_D8",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect D8",
+        "name": "FIELD_FEATURE_2_D8",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect E1",
+        "name": "PI_FEATURE_1_E1",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect E1",
+        "name": "PI_FEATURE_2_E1",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect E1",
+        "name": "FIELD_FEATURE_1_E1",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect E1",
+        "name": "FIELD_FEATURE_2_E1",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect E3",
+        "name": "PI_FEATURE_1_E3",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect E3",
+        "name": "PI_FEATURE_2_E3",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect E3",
+        "name": "FIELD_FEATURE_1_E3",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect E3",
+        "name": "FIELD_FEATURE_2_E3",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect E5",
+        "name": "PI_FEATURE_1_E5",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect E5",
+        "name": "PI_FEATURE_2_E5",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect E5",
+        "name": "FIELD_FEATURE_1_E5",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect E5",
+        "name": "FIELD_FEATURE_2_E5",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect E7",
+        "name": "PI_FEATURE_1_E7",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect E7",
+        "name": "PI_FEATURE_2_E7",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect E7",
+        "name": "FIELD_FEATURE_1_E7",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect E7",
+        "name": "FIELD_FEATURE_2_E7",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect E9",
+        "name": "PI_FEATURE_1_E9",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect E9",
+        "name": "PI_FEATURE_2_E9",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect E9",
+        "name": "FIELD_FEATURE_1_E9",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect E9",
+        "name": "FIELD_FEATURE_2_E9",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect F2",
+        "name": "PI_FEATURE_1_F2",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect F2",
+        "name": "PI_FEATURE_2_F2",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect F2",
+        "name": "FIELD_FEATURE_1_F2",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect F2",
+        "name": "FIELD_FEATURE_2_F2",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect F4",
+        "name": "PI_FEATURE_1_F4",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect F4",
+        "name": "PI_FEATURE_2_F4",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect F4",
+        "name": "FIELD_FEATURE_1_F4",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect F4",
+        "name": "FIELD_FEATURE_2_F4",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect F6",
+        "name": "PI_FEATURE_1_F6",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect F6",
+        "name": "PI_FEATURE_2_F6",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect F6",
+        "name": "FIELD_FEATURE_1_F6",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect F6",
+        "name": "FIELD_FEATURE_2_F6",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect F8",
+        "name": "PI_FEATURE_1_F8",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect F8",
+        "name": "PI_FEATURE_2_F8",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect F8",
+        "name": "FIELD_FEATURE_1_F8",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect F8",
+        "name": "FIELD_FEATURE_2_F8",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect G1",
+        "name": "PI_FEATURE_1_G1",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect G1",
+        "name": "PI_FEATURE_2_G1",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect G1",
+        "name": "FIELD_FEATURE_1_G1",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect G1",
+        "name": "FIELD_FEATURE_2_G1",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect G3",
+        "name": "PI_FEATURE_1_G3",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect G3",
+        "name": "PI_FEATURE_2_G3",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect G3",
+        "name": "FIELD_FEATURE_1_G3",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect G3",
+        "name": "FIELD_FEATURE_2_G3",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect G5",
+        "name": "PI_FEATURE_1_G5",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect G5",
+        "name": "PI_FEATURE_2_G5",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect G5",
+        "name": "FIELD_FEATURE_1_G5",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect G5",
+        "name": "FIELD_FEATURE_2_G5",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect G7",
+        "name": "PI_FEATURE_1_G7",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect G7",
+        "name": "PI_FEATURE_2_G7",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect G7",
+        "name": "FIELD_FEATURE_1_G7",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect G7",
+        "name": "FIELD_FEATURE_2_G7",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect G9",
+        "name": "PI_FEATURE_1_G9",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect G9",
+        "name": "PI_FEATURE_2_G9",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect G9",
+        "name": "FIELD_FEATURE_1_G9",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect G9",
+        "name": "FIELD_FEATURE_2_G9",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect H2",
+        "name": "PI_FEATURE_1_H2",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect H2",
+        "name": "PI_FEATURE_2_H2",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect H2",
+        "name": "FIELD_FEATURE_1_H2",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect H2",
+        "name": "FIELD_FEATURE_2_H2",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect H4",
+        "name": "PI_FEATURE_1_H4",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect H4",
+        "name": "PI_FEATURE_2_H4",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect H4",
+        "name": "FIELD_FEATURE_1_H4",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect H4",
+        "name": "FIELD_FEATURE_2_H4",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect H6",
+        "name": "PI_FEATURE_1_H6",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect H6",
+        "name": "PI_FEATURE_2_H6",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect H6",
+        "name": "FIELD_FEATURE_1_H6",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect H6",
+        "name": "FIELD_FEATURE_2_H6",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect H8",
+        "name": "PI_FEATURE_1_H8",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect H8",
+        "name": "PI_FEATURE_2_H8",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect H8",
+        "name": "FIELD_FEATURE_1_H8",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect H8",
+        "name": "FIELD_FEATURE_2_H8",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect I1",
+        "name": "PI_FEATURE_1_I1",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect I1",
+        "name": "PI_FEATURE_2_I1",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect I1",
+        "name": "FIELD_FEATURE_1_I1",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect I1",
+        "name": "FIELD_FEATURE_2_I1",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect I3",
+        "name": "PI_FEATURE_1_I3",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect I3",
+        "name": "PI_FEATURE_2_I3",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect I3",
+        "name": "FIELD_FEATURE_1_I3",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect I3",
+        "name": "FIELD_FEATURE_2_I3",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect I5",
+        "name": "PI_FEATURE_1_I5",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect I5",
+        "name": "PI_FEATURE_2_I5",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect I5",
+        "name": "FIELD_FEATURE_1_I5",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect I5",
+        "name": "FIELD_FEATURE_2_I5",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect I7",
+        "name": "PI_FEATURE_1_I7",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect I7",
+        "name": "PI_FEATURE_2_I7",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect I7",
+        "name": "FIELD_FEATURE_1_I7",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect I7",
+        "name": "FIELD_FEATURE_2_I7",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 1 in transect I9",
+        "name": "PI_FEATURE_1_I9",
+        "type": "STRING"
+      },
+      {
+        "description": "PI linear feature 2 in transect I9",
+        "name": "PI_FEATURE_2_I9",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 1 in transect I9",
+        "name": "FIELD_FEATURE_1_I9",
+        "type": "STRING"
+      },
+      {
+        "description": "Field linear feature 2 in transect I9",
+        "name": "FIELD_FEATURE_2_I9",
+        "type": "STRING"
+      },
+      {
+        "description": "Permanent snow and ice (%).",
+        "name": "SURVEY_INSPIRE_PERCON1",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Point latitude.",
+        "name": "SURVEY_GPS_LAT",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Point longitude.",
+        "name": "SURVEY_GPS_LONG",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Car park latitude.",
+        "name": "SURVEY_CAR_LATITUDE",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Car park longitude.",
+        "name": "SURVEY_CAR_LONGITUDE",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Point latitude",
+        "name": "SURVEY_SOIL_LAT",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Point longitude",
+        "name": "SURVEY_SOIL_LONG",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Litter depth(if sample taken)",
+        "name": "SURVEY_SOIL_LITTER_DEPTH",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "URL of photo looking North.\n\nSource: C1(Instructions), p.258, sec.9.1.19\n",
+        "name": "photo_north",
+        "type": "STRING"
+      },
+      {
+        "description": "URL of photo looking South.\n\nSource: C1(Instructions), p.258, sec.9.1.19\n",
+        "name": "photo_south",
+        "type": "STRING"
+      },
+      {
+        "description": "URL of photo looking East.\n\nSource: C1(Instructions), p.258, sec.9.1.19\n",
+        "name": "photo_east",
+        "type": "STRING"
+      },
+      {
+        "description": "URL of photo looking West.\n\nSource: C1(Instructions), p.258, sec.9.1.19\n",
+        "name": "photo_west",
+        "type": "STRING"
+      },
+      {
+        "description": "URL of photo on the point.\n\nSource: C1(Instructions), p.258, sec.9.1.19\n",
+        "name": "photo_point",
+        "type": "STRING"
+      },
+      {
+        "description": "URL of crop LC1 photo.\n\nSource: C1(Instructions), p.258, sec.9.1.19\n",
+        "name": "photo_croplc1",
+        "type": "STRING"
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "LUCAS Points",
+        "lookat": {
+          "lat": 37,
+          "lon": -6,
+          "zoom": 10
+        },
+        "table_visualization": {
+          "color": "489734",
+          "point_size": 3
+        }
+      },
+      {
+        "display_name": "LUCAS Points",
+        "lookat": {
+          "lat": 37,
+          "lon": -6,
+          "zoom": 10
+        },
+        "visualize_as": "FeatureView"
+      }
+    ]
+  },
+  "title": "LUCAS THLOC (Points with attributes, 2022) V1",
+  "type": "Collection",
+  "version": "V1",
+  "gee:status": "ready"
+}

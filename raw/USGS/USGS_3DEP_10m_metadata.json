@@ -1,0 +1,343 @@
+{
+  "description": "This is a table with metadata [for the 3DEP 10m DEM asset](USGS_3DEP_10m).\n\nThe Work unit Extent Spatial Metadata (WESM) contains current lidar data\navailability and basic information about lidar projects, including lidar\nquality level, data acquisition dates, and links to project-level metadata.\n\nSee more details\n[in this document](https://prd-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/atoms/files/3DEP_Spatial_Metadata_Glossary_0.pdf) (taken from\n[this page](https://www.usgs.gov/media/files/3dep-spatial-metadata-glossary)).\n\nDataset uploaded by [Farmers Business Network](https://fbn.com).\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -171,
+          -16.6,
+          164,
+          76.9
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "1998-08-16T00:00:00Z",
+          "2020-05-06T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "elevation-topography"
+  ],
+  "gee:terms_of_use": "Most U.S. Geological Survey (USGS) information resides\nin the public domain and may be used without restriction. Additional\ninformation on [Acknowledging or Crediting USGS as Information\nSource](https://www.usgs.gov/information-policies-and-instructions/crediting-usgs)\nis available.\n",
+  "gee:type": "table",
+  "gee:user_uploaded": true,
+  "id": "USGS/3DEP/10m_metadata",
+  "keywords": [
+    "3dep",
+    "elevation-topography",
+    "table",
+    "usgs"
+  ],
+  "license": "proprietary",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_3DEP_10m_metadata.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/USGS/USGS_3DEP_10m_metadata",
+      "rel": "related",
+      "title": "Run the example for USGS/3DEP/10m_metadata in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/USGS/USGS_3DEP_10m_metadata_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/USGS_3DEP_10m_metadata#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/USGS/USGS_3DEP_10m_metadata_FeatureView",
+      "rel": "related",
+      "title": "Run the example for USGS/3DEP/10m_metadata in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://www.usgs.gov/information-policies-and-instructions/crediting-usgs",
+      "rel": "license",
+      "type": "text/html"
+    }
+  ],
+  "providers": [
+    {
+      "name": "United States Geological Survey",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://www.usgs.gov/core-science-systems/ngp/ss/3dep-spatial-metadata"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/USGS_3DEP_10m_metadata"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "gee:feature_view_ingestion_params": {
+      "max_features_per_tile": 12000,
+      "prerender_tiles": true,
+      "thinning_strategy": "HIGHER_DENSITY",
+      "z_order_ranking": [
+        ".minZoomLevel DESC"
+      ]
+    },
+    "gee:schema": [
+      {
+        "description": "Sample Size. Always 0",
+        "name": "abspts",
+        "type": "INT"
+      },
+      {
+        "description": "Absolute accuracy in X\n\nThis field applies only to standard production USGS DEMs and echoes data\nelement 2 of the source DEM's Type C record,(Digital Elevation Models,\nUSGS, 1993). See Standards for Digital Elevation Models for more\ninformation. This field is populated with zero if not available.\n\nFor DEMs introduced after April 1, 2014 this field will be populated\nwith -100.\n",
+        "name": "absx",
+        "type": "INT"
+      },
+      {
+        "description": "Absolute accuracy in Y\n\nThis field applies only to standard production USGS DEMs and echoes data\nelement 2 of the source DEM's Type C record,(Digital Elevation Models,\nUSGS, 1993). See Standards for Digital Elevation Models for more\ninformation. This field is populated with zero if not available.\n\nFor DEMs introduced after April 1, 2014 this field will be populated\nwith -100.\n",
+        "name": "absy",
+        "type": "INT"
+      },
+      {
+        "description": "Absolute accuracy in Z\n\nThis field applies only to standard production USGS DEMs and echoes data\nelement 2 of the source DEM's Type C record,(Digital Elevation Models,\nUSGS, 1993). See Standards for Digital Elevation Models for more\ninformation. This field is populated with zero if not available.\n\nFor DEMs introduced after April 1, 2014 this field will be populated\nwith -100.\n",
+        "name": "absz",
+        "type": "INT"
+      },
+      {
+        "description": "Data Name.\n\nThe name of the original project that was adapted for incorporation into\nthe elevation layers. The format of this field will most commonly be\nthree parts separated by underscores: PRIMARYSTATE,\nBRIEF-PROJECT-DESCRIPTION, YEAR\n",
+        "name": "demname",
+        "type": "STRING"
+      },
+      {
+        "description": "Free Text Description\n\nFor DEMs derived from standard USGS paper map series, this field is\nfirst 136 bytes of the source DEM file, including the quadrangle name,\nfree format text, and process field. This field may contain additional\ninformation, though there are no standards for the use of the free text\nfield.\n\nExample: NORTH CHINOOK RESERVOIR, MT -VDYA 1-09 9/06/75 WILD A-7 60000 4 - 10915 0.0000 4845 0.00002\n\nFor DEMs introduced after April 1, 2014 this field will no longer\nbe populated.\n",
+        "name": "freetext",
+        "type": "STRING"
+      },
+      {
+        "description": "Horizontal Datum\n\nValid values:\n  * 0: Unknown\n  * 27: North American Datum of 1927 (NAD 27)\n  * 83: North American Datum of 1983 (NAD 83)\n  * 72: World Geodetic System of 1972 (WGS 72)\n  * 84: World Geodetic System of 1984 (WGS 84)\n  * 99: Other\n",
+        "name": "hdatum",
+        "type": "INT"
+      },
+      {
+        "description": "Horizontal Resolution of Source DEM\n\nThe horizontal resolution (x, y) of the original DEM which was used to\nproduce elevation products, expressed in meters. Regardless of the\nsource DEM horizontal units, this field is expressed in the common unit\nmeters for more meaningful comparisons and simplified queries.\n\nThis is a new field in the spatial metadata shapefiles for DEMs used to\nproduce elevation products after April 1, 2014. For DEMs used to produce\nelevation products prior to March 31, 2014, this field will be populated\nwith -100.\n",
+        "name": "horizres_m",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Data Inspection Date\n\nFor DEMs derived from standard USGS paper map series, this field is\ndata element 22 in the source DEMs Type A record: DEM Edit System (DES)\ninspection date (Digital Elevation Models, USGS, 1993). This information\nwas not provided with some standard DEMs.\n\nFormat is either YYYY or YYMM.\n\nFor DEMs introduced after April 1, 2014 this field be populated\nwith -100.\n",
+        "name": "i_date",
+        "type": "INT"
+      },
+      {
+        "description": "Southern extent in latitude.",
+        "name": "lrlat",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Eastern extent in longitude.",
+        "name": "lrlon",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Unknown",
+        "name": "meta_p_are",
+        "type": "INT"
+      },
+      {
+        "description": "Unknown",
+        "name": "meta_p_per",
+        "type": "INT"
+      },
+      {
+        "description": "Production Device\n\nThe name of the instrument used to compile the source DEM. This field\nis of significance primarily to DEMs produced by manual profiling\n(PMETHOD = 2). For DEMs introduced after April 1, 2014 this field\nwill no longer be populated.\n\nThe current list of identified instruments is:\n  * Wild A-7: Wild Autograph A7 - Mechanical Stereoplotter\n  * Wild AG-1: Wild AG1 - Analytical Stereoplotter\n  * OMI AS11A: OMI AS11A - Mechanical Stereoplotter\n  * Wild B-8: Wild Aviograph B8 - Mechanical Stereoplotter\n  * Wild BC-1: Wild BC1 - Analytical Stereoplotter\n  * Wild BC-2: Wild BC2 - Analytical Stereoplotter\n  * Zeiss C-8: Zeiss Stereoplanigraph C8 - Stereoplotter\n  * Zeiss C100: Zeiss C100 Planicomp - Analytical Stereoplotter\n  * GPM: Gestalt Photo Mapper II (GPM II)\n  * KELSH: Kelsh - Optical Stereoplotter\n  * Kern: PG-2 Kern PG-2 - Mechanical Stereoplotter\n  * Wild: PPO-8 Wild PPO-8 Orthophoto Equipment (Used with Wild A8)\n  * Santoni IIC: Santoni IIC - Analytical Stereoplotter\n  * Galileo IIId: Galileo-Santoni Stereosimplex IIId\n  * Jena Topocart B: Zeiss Jena Topocart B\n  * Matra Traster: Matra Optique Traster - Photogrammetric Workstation\n  * Helava US-2: Helava US-2 - Analytical Stereoplotter\n  * CP100: Unknown, but appears to be a stereoplotter\n  * CTOG: Contour to Grid Conversion\n  * DCASS: Digital Cartographic Software System (USGS Software)\n  * DLG: Digital Line Graph\n  * LT4X: Either LT4X or LTPlus software\n  * GDM COTS: DEM made by GeoDigital Mapping, Inc.\n  * GTR COTS: DEM made by GTRSystems, Inc.\n  * LT2000: Windows version of LT4X by Titan Systems, Inc.\n  * SRTM: Shuttle Radar Topographic Mission\n  * Unknown: Unknown\n  * ADS40: Leica ADS40 Digital Camera\n",
+        "name": "pdevice",
+        "type": "STRING"
+      },
+      {
+        "description": "Production Method\n\nThe method used to compile or capture the source DEM. For more\ninformation regarding PMETHODS see Digital Elevation Models (USGS, 1993).\n\nValid codes are:\n  * 0: Unknown\n  * 1: Electronic Image Correlation (specifically GPM II)\n  * 2: Manual Profiling\n  * 3: DLG2DEM\n  * 4: DCASS\n  * 5: LT4X\n  * 6: Complex polynomial interpolation, such as ANUDEM\n  * 7: Lidar\n  * 8: Photogrammetric mass points and break lines\n  * 9: Digital camera correlation\n  * 10: Ifsar\n  * 11: Other remote sensing technique\n  * 12: Topobathymetric model\n  * 13: Topobathymetric lidar\n  * 14: Bathymetric lidar\n  * 15: Geiger mode lidar\n  * 16: Single photon lidar\n  * 17: Flash lidar\n  * 18: Acoustic\n  * 19: Structure from motion\n",
+        "name": "pmethod",
+        "type": "INT"
+      },
+      {
+        "description": "Production Site\n\nThe site or party who created the source DEM for DEMs used to produce\nelevation products prior to March 31, 2014. For DEMs introduced after\nApril 1, 2014 this field will be populated with the value UNKNOWN.\n\nValid codes are:\n  * UNKNOWN: Unknown\n  * CONT: Contractor\n  * MCMC: Mid-Continent Mapping Center\n  * RMMC: Rocky Mountain Mapping Center\n  * EMC: Eastern Mapping Center\n  * WMC: Western Mapping Center\n  * MAC: Mapping Applications Center\n  * FS: Forest Service\n  * USFS: Forest Service\n  * BLM: Bureau of Land Management\n  * NGTO: National Geospatial Technical Operations Center\n  * AB: Alberta Sustainable Resource Development: Edmonton, Alberta, Canada\n  * GDB: Center for Topographic Information, Geomatics Canada\n  * NS: Nova Scotia Geomatics Center\n  * NTDB: Center for TopographicInformation Geomatics Canada: Ottawa, Ontario, Canada or Landscape Analysis - Canadian Forest Service: Sault Ste. Marie, Ontario, Canada\n  * ON: Water Resources Information Program: Ottawa, Ontario, Canada\n  * RS: Center for Topographic Information Geomatics Canada: Ottawa, Ontario, Canada\n  * Z: Direction generale de l'information geographique, MRNF, Quebec, Canada\n  * YT: Yukon Environment Information Management and Technology\n  * BC: Base Mapping and Geomatic Services: Victoria, British Columbia, Canada\n  * MULT: Multiple Canadian government agencies\n",
+        "name": "psite",
+        "type": "STRING"
+      },
+      {
+        "description": "Unknown",
+        "name": "pts_id",
+        "type": "INT"
+      },
+      {
+        "description": "Date the data were used to produce the elevation product\n\nThe date on which the source DEM was first processed into elevation\nproducts. This field is particularly useful in the identification\nof recently updated areas.\n\nFormat: YYYYMMDD\n",
+        "name": "quaddate",
+        "type": "INT"
+      },
+      {
+        "description": "Quadrangle Name.\nAdditional source information. For DEMs introduced after April 1, 2014 this field will not be populated.\n",
+        "name": "quadname",
+        "type": "STRING"
+      },
+      {
+        "description": "Source Resolution\n\nThis code indicates the planimetric (x, y) spacing of elevation postings\nwithin the source DEM. Note that all source data are resampled to a\ncommon resolution during production.\n\nFor DEMs used to produce elevation products prior to March 31, 2014\nvalid values are:\n\n  * 0: Unknown\n  * 1: 1 arc-second (Alaska, Canada, Mexico)\n  * 2: 2 arc-seconds (1:100k series)\n  * 3: 3 arc-seconds (1:250k series)\n  * 5: 5 meters (non-standard data)\n  * 10: 10 meters (7.5-minute series)\n  * 30: 30 meters (7.5-minute series)\n  * 13: 1/3 arc-second (non-standard data)\n  * 19: 1/9 arc-second (non-standard data)\n\nFor DEMs introduced after April 1, 2014 the actual resolution of the\noriginal high-resolution source DEM will be populated in the HORIZRES_M\nfield, and the RESOLUTION field will be populated with:\n\n  * 100: High-resolution source\n",
+        "name": "resolution",
+        "type": "INT"
+      },
+      {
+        "description": "Availability of Relative Accuracy Statistics\n\nThis field applies only to standard production USGS DEMs and echoes\ndata element 4 of the source DEM's Type C (relative accuracy statistics)\n(Digital Elevation Models, USGS, 1993).\n\nValid codes:\n\n  * 1 Available\n  * 0 Not available\n\nFor DEMs introduced after April 1, 2014 this field will be populated\nwith -100.\n",
+        "name": "rmse",
+        "type": "INT"
+      },
+      {
+        "description": "Sample Size\nThis field applies only to standard production USGS DEMs and echoes data element 6 of the source DEM's Type C (sample size) (Digital Elevation Models, USGS, 1993).\nFor DEMs introduced after April 1, 2014 this field will populated with -100.\n",
+        "name": "rmsepts",
+        "type": "INT"
+      },
+      {
+        "description": "Relative Accuracy X\nThis field applies only to standard production USGS DEMs and echoes data element 5 of the source DEM's Type C (relative accuracy in X, Y, Z (Digital Elevation Models, USGS, 1993). This field is zero if not available.\nFor DEMs introduced after April 1, 2014 this field will be populated with -100.\n",
+        "name": "rmsex",
+        "type": "INT"
+      },
+      {
+        "description": "Relative Accuracy Y\nThis field applies only to standard production USGS DEMs and echoes data element 5 of the source DEM's Type C (relative accuracy in X, Y, Z (Digital Elevation Models, USGS, 1993). This field is zero if not available.\nFor DEMs introduced after April 1, 2014 this field will be populated with -100.\n",
+        "name": "rmsey",
+        "type": "INT"
+      },
+      {
+        "description": "Relative Accuracy Z\nThis field applies only to standard production USGS DEMs and echoes data element 5 of the source DEM's Type C (relative accuracy in X, Y, Z (Digital Elevation Models, USGS, 1993). This field is zero if not available.\nFor DEMs introduced after April 1, 2014 this field will be populated with -100.\n",
+        "name": "rmsez",
+        "type": "INT"
+      },
+      {
+        "description": "Data Source Date\n\nFor DEMs derived from standard USGS paper map series, this field is data\nelement 21 in the source DEM Type A record, the date of original\nphotography from which the DEM was compiled (Digital Elevation Models\n(USGS, 1993). This information was not provided with some standard DEMs\nwith a native resolution of 30 meters.\n\nIn the case of high resolution source data, this field reflects the year\nthat the base elevation data was collected, as in the case of LIDAR\nderived DEMs. For projects whose collection spanned more than\none calendar year, this is the earliest acquisition year.\n\nFormat: YYYY\n",
+        "name": "s_date",
+        "type": "INT"
+      },
+      {
+        "description": "Northern extent in latitude.",
+        "name": "ullat",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Western extent in longitude.",
+        "name": "ullon",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Source UTM or State Plane Zone\nThe projection zone of the source DEM. If two digits, a UTM zone. If four digits, a State Plane zone. A value of zero in this field indicates that the source DEM is cast in geographic (lat/lon) coordinates.\nFor DEMs introduced after April 1, 2014 this field will be populated with -100.\n",
+        "name": "utmzone",
+        "type": "INT"
+      },
+      {
+        "description": "Vertical Datum\n\nThis code represents the vertical datum of source DEM. Valid values are:\n\n  * 0: Unknown\n  * 1: Local Mean Sea Level\n  * 2: American Samoa Vertical Datum of 2002 (ASVD02)\n  * 3: Northern Marianas Vertical Datum of 2003 (NMVD03)\n  * 4: Guam Vertical Datum of 2004 (GUVD04)\n  * 5: Puerto Rico Vertical Datum of 2002 (PRVD02)\n  * 6: Virgin Islands Vertical Datum of 2009 (VIVD09)\n  * 29: National Geodetic Vertical Datum of 1929 (NGVD 29)\n  * 88: North American Vertical Datum of 1988 (NAVD 88)\n  * 99: Other\n",
+        "name": "vdatum",
+        "type": "INT"
+      },
+      {
+        "description": "Horizontal Shift in longitude.\nThe positional shift in longitude applied to each posting in the source DEM to convert from NAD27 coordinates to NAD83 coordinates. These values will be zero if the source DEM's HDATUM field value is 83, 84 or 72. (WGS84 is nearly identical to NAD83, and WGS72 is sufficiently similar that no shift was deemed necessary). The shift values were obtained from NGS's NADCON software, and were calculated at the nominal center of each quadrangle.\nNew high-resolution DEMs introduced after April 1, 2014 generally have a horizontal datum of NAD83 and this field will be populated with -100.\n",
+        "name": "xshift",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Horizontal Shift in latitude.\nThe positional shift in latitude applied to each posting in the source DEM to convert from NAD27 coordinates to NAD83 coordinates. These values will be zero if the source DEM's HDATUM field value is 83, 84 or 72. (WGS84 is nearly identical to NAD83, and WGS72 is sufficiently similar that no shift was deemed necessary). The shift values were obtained from NGS's NADCON software, and were calculated at the nominal center of each quadrangle.\nNew high-resolution DEMs introduced after April 1, 2014 generally have a horizontal datum of NAD83 and this field will be populated with -100.\n",
+        "name": "yshift",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Maximum Elevation of Source DEM\nThe maximum elevation value of the source DEM before any filtering or reprojection, but after conversion to meters and to NAVD88. For DEMs derived from standard USGS maps, subtracting ZSHIFT and converting to the DEM's original units results in the min and max values reported in data element 12 of the DEM's Type A record (Digital Elevation Models, USGS, 1993).\n",
+        "name": "zmax",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Mean Elevation of Elevations in Source DEM\nThe mean elevation value of the source DEM before any filtering or reprojection, but after conversion to meters and to NAVD88.\n",
+        "name": "zmean",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Minimum Elevation of Source DEM\nThe minimum elevation value of the source DEM before any filtering or reprojection, but after conversion to meters and to NAVD88. For DEMs derived from standard USGS maps, subtracting ZSHIFT and converting to the DEM's original units results in the min and max values reported in data element 12 of the DEM's Type A record (Digital Elevation Models, USGS, 1993).\n",
+        "name": "zmin",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Elevation Shift\nThe elevation shift, in meters, applied to each posting within the source DEM to convert to NAVD88 values. The shift values were obtained from NGS's VERTCON software, and were calculated at the nominal center of each quadrangle.\nNew high-resolution DEMs introduced into after April 1, 2014 all have a vertical datum of NAVD88, therefore this field will be populated with -100.\n",
+        "name": "zshift",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Standard Deviation of Elevations in Source DEM\nThe standard deviation of the elevations of the source DEM, before any filtering or reprojection, but after conversion to meters.\n",
+        "name": "zsigma",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Elevation Resolution\n\nFor DEMs derived from standard USGS paper map series, this field,\ntogether with ZUNIT, defines vertical resolution of the source DEM.\nTypical values are 1 and 0.1, though others are possible.\n\nExample: ZSTEP = 0.1 This indicates that the source DEM records\nelevations to the nearest tenth of a meter.\n\nA value of 0 is used when this field does not apply, as in the case\nof source data with floating point precision.\n\nNew high-resolution DEMs introduced after April 1, 2014 all have\nfloating point precision, and this field will be populated with -100.\n",
+        "name": "zstep",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Elevation Unit\n\nThis code represents the unit of elevation values in source DEM.\nValid values:\n\n  * 0: International Feet\n  * 1: Meters\n  * 2: U.S. Survey Feet\n  * 3: Decimal degrees\n  * 4: Centimeters\n  * 5: Inches\n  * 99: Other\n",
+        "name": "zunit",
+        "type": "INT"
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "Mean Source DEM Elevation",
+        "lookat": {
+          "lat": 37.649,
+          "lon": -99.844,
+          "zoom": 5
+        },
+        "polygon_visualization": {
+          "property_name": "zmean",
+          "property_vis": {
+            "max": [
+              2000
+            ],
+            "min": [
+              0
+            ],
+            "palette": [
+              "0000ff",
+              "00ffff",
+              "ffff00",
+              "ff0000",
+              "ffffff"
+            ]
+          }
+        }
+      },
+      {
+        "display_name": "Mean Source DEM Elevation",
+        "visualize_as": "FeatureView"
+      }
+    ]
+  },
+  "title": "USGS 3DEP National Map Spatial Metadata 1/3 Arc-Second (10m)",
+  "type": "Collection",
+  "gee:status": "ready"
+}

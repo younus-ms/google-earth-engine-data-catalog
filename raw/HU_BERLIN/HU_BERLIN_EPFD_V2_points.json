@@ -1,0 +1,272 @@
+{
+  "description": "European primary forest data harmonizes 48 different, mostly field-based\ndatasets of primary forests, and contains 18,411 individual patches\n(41.1 Mha) spread across 33 countries. It includes includes mainly\nold-growth, late-successional forests, but also some early seral stages\nand young forests that originated after natural disturbances and natural\nregeneration, without subsequent management.\n\nFor more information, including a complete list of authors and their\naffiliations, please see the\n[dataset documentation](https://www.nature.com/articles/s41597-021-00988-7)\nThis dataset is a point-based, where each point represents the\napproximate center of a primary forest.\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -90,
+          180,
+          90
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2000-01-01T01:00:00Z",
+          "2019-12-31T16:45:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "forest-biomass"
+  ],
+  "gee:terms_of_use": "European primary forest datasets are provided under the CC BY 4.0\nlicense, which allows for most commmercial, noncommercial, and academic\nuses. See [provider terms of use](https://www.nature.com/articles/s41597-021-00988-7#Tab3:~:text=Full%20size%20table-,Rights%20and%20permissions,-Open%20Access%20This).\n",
+  "gee:type": "table",
+  "id": "HU_BERLIN/EPFD/V2/points",
+  "keywords": [
+    "europe",
+    "forest",
+    "forest-biomass",
+    "table"
+  ],
+  "license": "CC-BY-4.0",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/HU_BERLIN/HU_BERLIN_EPFD_V2_points.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/HU_BERLIN/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/HU_BERLIN/HU_BERLIN_EPFD_V2_points",
+      "rel": "related",
+      "title": "Run the example for HU_BERLIN/EPFD/V2/points in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/HU_BERLIN/HU_BERLIN_EPFD_V2_points_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/HU_BERLIN_EPFD_V2_points#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/HU_BERLIN/HU_BERLIN_EPFD_V2_points_FeatureView",
+      "rel": "related",
+      "title": "Run the example for HU_BERLIN/EPFD/V2/points in the Earth Engine Code Editor",
+      "type": "text/html"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Geography Department, Humboldt University of Berlin, Berlin, Germany",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://www.geographie.hu-berlin.de/en/geography_department"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/HU_BERLIN_EPFD_V2_points"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "gee:feature_view_ingestion_params": {
+      "max_features_per_tile": 250,
+      "thinning_ranking": [
+        ".minZoomLevel DESC"
+      ],
+      "thinning_strategy": "HIGHER_DENSITY"
+    },
+    "gee:schema": [
+      {
+        "description": "Biogeographical region is defined by the European Environmental Agency,\none of: Alpine, Arctic, Atlantic, Black Sea, Boreal, Continental,\nMacaronesia, Mediterranean, Pannonian, or Steppic.\n",
+        "name": "BIOGEOGRAP",
+        "type": "STRING"
+      },
+      {
+        "description": "Contact person",
+        "name": "CONTACT_PE",
+        "type": "STRING"
+      },
+      {
+        "description": "Species (latin name) of the dominant tree species of the overstorey\n",
+        "name": "DOMINANT_1",
+        "type": "STRING"
+      },
+      {
+        "description": "Species (latin name) of the second dominant tree species of the\noverstorey (if any)\n",
+        "name": "DOMINANT_2",
+        "type": "STRING"
+      },
+      {
+        "description": "Species (latin name) of the third dominant tree species of the overstorey\n(if any)\n",
+        "name": "DOMINANT_T",
+        "type": "STRING"
+      },
+      {
+        "description": "Name of the forest stand (if applicable, otherwise can be name of the\nwider area)\n",
+        "name": "FOREST_NAM",
+        "type": "STRING"
+      },
+      {
+        "description": "Actual share of the polygon covered by forest, assuming that primary\nforests in high naturalness classes, and having a large extent, may\nencompass land temporarily or permanently not covered by forest.\n",
+        "name": "FOREST_SHA",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Main forest type according to the forest categories defined by the\nEuropean Environmental Agency, based on the map of Potential Vegetation\ntype for Europe. Possible values:\n\n* 1: Boreal\n* 2: Hemiboreal-nemoral\n* 3: Alpine coniferous\n* 4: Acidophilus oak-birch\n* 5: Mesophytic deciduous\n* 6: Lowland beech\n* 7: Montane beech\n* 8: Thermophilus deciduous\n* 9: Broadleaved evergreen\n* 10: Coniferous Mediterranean\n* 11: Mire and swamp\n* 12: Floodplain\n* 13: Non-riverine Alder-birch-aspen\n",
+        "name": "FOREST_TYP",
+        "type": "INT"
+      },
+      {
+        "description": "Second main forest type according to the forest categories defined by the\nEuropean Environmental Agency, based on the map of Potential Vegetation\ntypes for Europe\n",
+        "name": "FOREST_T_1",
+        "type": "INT"
+      },
+      {
+        "description": "ID of the data set",
+        "name": "ID_Dataset",
+        "type": "STRING"
+      },
+      {
+        "description": "LAST_DISTURBANCE1_TYPE, type of the last disturbance event. Possible\nvalues:\n\n* 1: Fire\n* 2: Windthrow\n* 3: Flood\n* 4: Landslide Avalanche\n* 5: Logging/harvesting\n* 6: Diseases/insect outbreak\n* 7: OTHER natural\n* 8: OTHER anthropogenic\n",
+        "name": "LAST_DISTU",
+        "type": "STRING"
+      },
+      {
+        "description": "LAST_DISTURBANCE1_YEAR, year when disturbance event 1 happened\n",
+        "name": "LAST_DIS_1",
+        "type": "INT"
+      },
+      {
+        "description": "LAST_DISTURBANCE1_INTENSITY, intensity of disturbance event 1. Possible\nvalues:\n\n* 1: Light (<20% of the stand disturbed)\n* 2: Moderate (20-70% of the stand disturbed)\n* 3: Stand replacing (>70% of the stand disturbed)\n",
+        "name": "LAST_DIS_2",
+        "type": "INT"
+      },
+      {
+        "description": "LAST_DISTURBANCE2_TYPE, type of the penultimate disturbance event\nPossible values:\n\n* 1: Fire\n* 2: Windthrow\n* 3: Flood\n* 4: Landslide Avalanche\n* 5: Logging/harvesting\n* 6: Diseases/insect outbreak\n* 7: OTHER natural\n* 8: OTHER anthropogenic\n",
+        "name": "LAST_DIS_3",
+        "type": "STRING"
+      },
+      {
+        "description": "LAST_DISTURBANCE2_YEAR, year when disturbance event 2 happened\n",
+        "name": "LAST_DIS_4",
+        "type": "INT"
+      },
+      {
+        "description": "LAST_DISTURBANCE2_INTENSITY, intensity of disturbance event 2. Possible\nvalues:\n\n* 1: Light (<20% of the stand disturbed)\n* 2: Moderate (20-70% of the stand disturbed)\n* 3: Stand replacing (>70% of the stand disturbed)\n",
+        "name": "LAST_DIS_5",
+        "type": "INT"
+      },
+      {
+        "description": "Municipality, Protected Area, or Region in which the primary forest\nremnant is located\n",
+        "name": "LOCATION",
+        "type": "STRING"
+      },
+      {
+        "description": "Naturalness level of the primary forest remnant: Possible values:\n\n* 10: n10 - Primeval Forest\n* 9: n9 - Virgin Forest\n* 8: n8 - Frontier Forest\n* 7: n7 - Near-virgin Forest\n* 6: n6 - Old-growth Forest\n* 5: n5 - Long Untouched Forest\n* 0: UNKNOWN\n",
+        "name": "NATURALNES",
+        "type": "INT"
+      },
+      {
+        "description": "Optional additional remarks to the forest points/polygon",
+        "name": "Notes",
+        "type": "STRING"
+      },
+      {
+        "description": "Object ID",
+        "name": "OBJECTID",
+        "type": "STRING"
+      },
+      {
+        "description": "Legal protection status of the forest stand as derived from the World\nDatabase of Protected. The original IUCN classification was simplified to\nthree classes:\n\n* Strictly protected (IUCN category I);\n* Protected (IUCN categories II-VI + not classified);\n* Not protected.\n\nIn case more updated/precise information was available from our data\ncontributors, these were given priority. Possible values:\n\n* 0: Not protected\n* 1: Protected\n* 2: Strictly protected\n",
+        "name": "PROTECTION",
+        "type": "INT"
+      },
+      {
+        "description": "Any relevant sources of information describing the forest remnant\n(including journal articles, local reports and websites)\n",
+        "name": "RELEVANT_L",
+        "type": "STRING"
+      },
+      {
+        "description": "Directly attributable source/ownership attribution of the forest remnant\ndata\n",
+        "name": "Source",
+        "type": "STRING"
+      },
+      {
+        "description": "Threat (if any) that is most likely to endanger the primary forest\nremnant. Possible values:\n\n* 1: Plantation development\n* 2: Anthropogenic Fires\n* 3: Tourism/recreation\n* 4: Infrastructure development (including touristic)\n* 5: Mismanagement\n* 6: Illegal logging\n* 7: Timber and fuelwood extraction\n* 8: Non-Timber Forest Products extraction\n* 9: Urbanization and housing construction\n* 10: Climate change\n* 11: Biodiversity loss\n",
+        "name": "THREATS_1",
+        "type": "INT"
+      },
+      {
+        "description": "Threat (if any) that is most likely to endanger the primary forest\nremnant.\n",
+        "name": "THREATS_2",
+        "type": "INT"
+      },
+      {
+        "description": "Data availability",
+        "name": "DATA_AVAIL",
+        "type": "STRING"
+      },
+      {
+        "description": "The total extent of the primary forest patch in hectares. This field\nis only relevant when a polygon feature IS NOT available for the\nforest patch.\n",
+        "name": "FOREST_EXT",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "The order of magnitude of the extent of a primary forest remnant patch.\nThis field is only relevant when a polygon feature IS NOT available for\nthe forest patch and no precise measurement of the total extent of the\nforest remnant is available. Possible values:\n\n* 1: 1-10 ha\n* 2: 11-100 ha\n* 3: 101-1000 ha\n* 4: >1001 ha\n",
+        "name": "FOREST_E_1",
+        "type": "INT"
+      },
+      {
+        "description": "Publication",
+        "name": "PUBLICATIO",
+        "type": "STRING"
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "European Primary Forest Points",
+        "lookat": {
+          "lat": 50.11,
+          "lon": 13.64,
+          "zoom": 4
+        },
+        "table_visualization": {
+          "color": "black",
+          "point_size": 1
+        }
+      }
+    ]
+  },
+  "title": "European Primary Forest Dataset - Points",
+  "type": "Collection",
+  "version": "2.0",
+  "gee:status": "ready"
+}

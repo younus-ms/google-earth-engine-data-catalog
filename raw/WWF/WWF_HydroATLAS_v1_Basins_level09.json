@@ -1,0 +1,1613 @@
+{
+  "description": "BasinATLAS is a component of the\n[HydroATLAS database](https://www.hydrosheds.org/page/hydroatlas),\nwhich is a component of [HydroSHEDS](https://www.hydrosheds.org).\n\nBasinATLAS provides a standardized compendium of hydro-environmental\nattribute information for all watersheds of the world at high\nspatial resolution. This dataset includes data for 56 variables,\npartitioned into 281 attributes and organized in six categories: hydrology;\nphysiography; climate; land cover & use; soils & geology; and anthropogenic\ninfluences (see Table 1 in the HydroATLAS documentation linked below).\n\nWatersheds range from level 1 (coarse) to level 12 (detailed), using\nPfastetter codes. The underlying watershed deleniation uses the NASA\nSRTM Digital Elevatin Map (DEM) below 60oN latitude and the\nUSGS HYDRO1k DEM above 60oN.\n\nTechnical documentation:\n\n[https://www.hydrosheds.org/images/inpages/HydroATLAS_TechDoc_v10.pdf](https://www.hydrosheds.org/images/inpages/HydroATLAS_TechDoc_v10.pdf)\n\nNote that the quality of HydroATLAS data is significantly lower for regions\nabove 60 degrees northern latitude as there is no underlying SRTM elevation\ndata available and thus a coarser-resolution DEM was used\n(HYDRO1k provided by USGS).\n\nHydroSHEDS was developed by the World Wildlife Fund (WWF)\nConservation Science Program in partnership with the U.S. Geological\nSurvey, the International Centre for Tropical Agriculture, The\nNature Conservancy, and the Center for Environmental Systems Research\nof the University of Kassel, Germany.\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -90,
+          180,
+          90
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2000-02-22T00:00:00Z",
+          "2000-02-22T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "surface-ground-water"
+  ],
+  "gee:skip_featureview_generation": true,
+  "gee:terms_of_use": "'The HydroATLAS database is licensed under a Creative Commons Attribution\n(CC-BY) 4.0 International License. Please also refer to the HydroATLAS\n[Technical Documentation](https://data.hydrosheds.org/file/technical-documentation/HydroATLAS_TechDoc_v10.pdf)\nfor more details on the license and requested citations.\n\nBy downloading and using the data the user agrees to the terms and\nconditions of this license.'\n",
+  "gee:type": "table",
+  "id": "WWF/HydroATLAS/v1/Basins/level09",
+  "keywords": [
+    "geophysical",
+    "hydroatlas",
+    "hydrography",
+    "hydrology",
+    "hydrosheds",
+    "srtm",
+    "surface-ground-water",
+    "table",
+    "water",
+    "watershed",
+    "wwf"
+  ],
+  "license": "CC-BY-4.0",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/WWF_HydroATLAS_v1_Basins_level09.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/WWF/WWF_HydroATLAS_v1_Basins_level09",
+      "rel": "related",
+      "title": "Run the example for WWF/HydroATLAS/v1/Basins/level09 in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/WWF/WWF_HydroATLAS_v1_Basins_level09_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/WWF_HydroATLAS_v1_Basins_level09#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "href": "https://www.hydrosheds.org/page/license",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "href": "https://figshare.com/ndownloader/files/20087237",
+      "rel": "source"
+    }
+  ],
+  "providers": [
+    {
+      "name": "WWF",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://www.hydrosheds.org/"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/WWF_HydroATLAS_v1_Basins_level09"
+    }
+  ],
+  "sci:citation": "'Linke, S., Lehner, B., Ouellet Dallaire, C., Ariwi, J., Grill, G.,\nAnand, M., Beames, P., Burchard-Levine, V., Maxwell, S., Moidu, H., Tan, F.,\nThieme, M. (2019). Global hydro-environmental sub-basin and river reach\ncharacteristics at high spatial resolution. Scientific Data 6: 283.\n[DOI:10.1038/s41597-019-0300-6](https://doi.org/10.1038/s41597-019-0300-6).'\n",
+  "sci:publications": [
+    {
+      "citation": "[doi:10.6084/m9.figshare.9890531](https://doi.org/10.6084/m9.figshare.9890531)"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "gee:schema": [
+      {
+        "description": "First 1 digit represents the region:\n  * 1 = Africa\n  * 2 = Europe\n  * 3 = Siberia\n  * 4 = Asia\n  * 5 = Australia\n  * 6 = South America\n  * 7 = North America\n  * 8 = Arctic (North America)\n  * 9 = Greenland.\n\nNext 2 digits define the Pfafstetter level (01-12). The value '00' is used for the\n'Level 0' layer that contains all original sub-basins and all Pfafstetter codes (at\nall levels); 'Level 0' only exists in the standard format of HydroBASINS\n(without lakes).\n\nNext 6 digits represent a unique identifier within the HydroSHEDS network;\nvalues larger than 900,000 represent lakes and only occur in the customized\nformat (with lakes)\n\nLast 1 digit indicates the side of a sub-basin in relation to the river network (0 =\nnoSide; 1 = Left; 2 = Right). Sides are only defined for the customized format\n(with lakes).\n",
+        "name": "HYBAS_ID",
+        "type": "INT"
+      },
+      {
+        "description": "Indicator for lumped coastal basins: 0 = no; 1 = yes. Coastal basins represent\nconglomerates of small coastal watersheds that drain into the ocean between larger\nriver basins.\n",
+        "name": "COAST",
+        "type": "INT"
+      },
+      {
+        "description": "Distance from polygon outlet to the most downstream sink, in km.",
+        "name": "DIST_MAIN",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Distance from polygon outlet to the next downstream sink, in km.",
+        "name": "DIST_SINK",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Indicator for endorheic (inland) basins without surface flow connection to the\nocean: 0 = not part of an endorheic basin; 1 = part of an endorheic basin; 2 = sink\n(i.e. most downstream polygon) of an endorheic basin.\n",
+        "name": "ENDO",
+        "type": "INT"
+      },
+      {
+        "description": "Hybas_id of the most downstream sink, i.e. the outlet of the main river basin.",
+        "name": "MAIN_BAS",
+        "type": "INT"
+      },
+      {
+        "description": "Hybas_id of the next downstream polygon.",
+        "name": "NEXT_DOWN",
+        "type": "INT"
+      },
+      {
+        "description": "Hybas_id of the next downstream sink.",
+        "name": "NEXT_SINK",
+        "type": "INT"
+      },
+      {
+        "description": "The Pfafstetter code.",
+        "name": "PFAF_ID",
+        "type": "INT"
+      },
+      {
+        "description": "Indicator showing the record number (sequence) in which the original polygons are\nstored in the shapefile (i.e. counting upwards from 1 in the original shapefile). The\noriginal polygons are sorted from downstream to upstream. This field can be used to\nsort the polygons back to their original sequence or to perform topological searches.\n",
+        "name": "SORT",
+        "type": "INT"
+      },
+      {
+        "description": "Area of basin, in square kilometers.",
+        "name": "SUB_AREA",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Total upstream area, in square kilometers.",
+        "name": "UP_AREA",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Actual Evapotranspiration: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {01} January",
+        "name": "aet_mm_s01",
+        "type": "INT"
+      },
+      {
+        "description": "Actual Evapotranspiration: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {02} February",
+        "name": "aet_mm_s02",
+        "type": "INT"
+      },
+      {
+        "description": "Actual Evapotranspiration: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {03} March",
+        "name": "aet_mm_s03",
+        "type": "INT"
+      },
+      {
+        "description": "Actual Evapotranspiration: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {04} April",
+        "name": "aet_mm_s04",
+        "type": "INT"
+      },
+      {
+        "description": "Actual Evapotranspiration: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {05} May",
+        "name": "aet_mm_s05",
+        "type": "INT"
+      },
+      {
+        "description": "Actual Evapotranspiration: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {06} June",
+        "name": "aet_mm_s06",
+        "type": "INT"
+      },
+      {
+        "description": "Actual Evapotranspiration: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {07} July",
+        "name": "aet_mm_s07",
+        "type": "INT"
+      },
+      {
+        "description": "Actual Evapotranspiration: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {08} August",
+        "name": "aet_mm_s08",
+        "type": "INT"
+      },
+      {
+        "description": "Actual Evapotranspiration: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {09} September",
+        "name": "aet_mm_s09",
+        "type": "INT"
+      },
+      {
+        "description": "Actual Evapotranspiration: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {10} October",
+        "name": "aet_mm_s10",
+        "type": "INT"
+      },
+      {
+        "description": "Actual Evapotranspiration: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {11} November",
+        "name": "aet_mm_s11",
+        "type": "INT"
+      },
+      {
+        "description": "Actual Evapotranspiration: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {12} December",
+        "name": "aet_mm_s12",
+        "type": "INT"
+      },
+      {
+        "description": "Actual Evapotranspiration: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {yr} annual average",
+        "name": "aet_mm_syr",
+        "type": "INT"
+      },
+      {
+        "description": "Actual Evapotranspiration: Category = Climate; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {yr} annual average",
+        "name": "aet_mm_uyr",
+        "type": "INT"
+      },
+      {
+        "description": "Global Aridity Index: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {av} average",
+        "name": "ari_ix_sav",
+        "type": "INT"
+      },
+      {
+        "description": "Global Aridity Index: Category = Climate; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {av} average",
+        "name": "ari_ix_uav",
+        "type": "INT"
+      },
+      {
+        "description": "Climate Strata: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {mj} spatial majority",
+        "name": "cls_cl_smj",
+        "type": "INT"
+      },
+      {
+        "description": "Clay Fraction in Soil: Category = Soils & Geology; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {av} average",
+        "name": "cly_pc_sav",
+        "type": "INT"
+      },
+      {
+        "description": "Clay Fraction in Soil: Category = Soils & Geology; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {av} average",
+        "name": "cly_pc_uav",
+        "type": "INT"
+      },
+      {
+        "description": "Climate Zones: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {mj} spatial majority",
+        "name": "clz_cl_smj",
+        "type": "INT"
+      },
+      {
+        "description": "Climate Moisture Index: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {01} January",
+        "name": "cmi_ix_s01",
+        "type": "INT"
+      },
+      {
+        "description": "Climate Moisture Index: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {02} February",
+        "name": "cmi_ix_s02",
+        "type": "INT"
+      },
+      {
+        "description": "Climate Moisture Index: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {03} March",
+        "name": "cmi_ix_s03",
+        "type": "INT"
+      },
+      {
+        "description": "Climate Moisture Index: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {04} April",
+        "name": "cmi_ix_s04",
+        "type": "INT"
+      },
+      {
+        "description": "Climate Moisture Index: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {05} May",
+        "name": "cmi_ix_s05",
+        "type": "INT"
+      },
+      {
+        "description": "Climate Moisture Index: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {06} June",
+        "name": "cmi_ix_s06",
+        "type": "INT"
+      },
+      {
+        "description": "Climate Moisture Index: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {07} July",
+        "name": "cmi_ix_s07",
+        "type": "INT"
+      },
+      {
+        "description": "Climate Moisture Index: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {08} August",
+        "name": "cmi_ix_s08",
+        "type": "INT"
+      },
+      {
+        "description": "Climate Moisture Index: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {09} September",
+        "name": "cmi_ix_s09",
+        "type": "INT"
+      },
+      {
+        "description": "Climate Moisture Index: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {10} October",
+        "name": "cmi_ix_s10",
+        "type": "INT"
+      },
+      {
+        "description": "Climate Moisture Index: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {11} November",
+        "name": "cmi_ix_s11",
+        "type": "INT"
+      },
+      {
+        "description": "Climate Moisture Index: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {12} December",
+        "name": "cmi_ix_s12",
+        "type": "INT"
+      },
+      {
+        "description": "Climate Moisture Index: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {yr} annual average",
+        "name": "cmi_ix_syr",
+        "type": "INT"
+      },
+      {
+        "description": "Climate Moisture Index: Category = Climate; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {yr} annual average",
+        "name": "cmi_ix_uyr",
+        "type": "INT"
+      },
+      {
+        "description": "Cropland Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {se} spatial extent (%)",
+        "name": "crp_pc_sse",
+        "type": "INT"
+      },
+      {
+        "description": "Cropland Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {se} spatial extent (%)",
+        "name": "crp_pc_use",
+        "type": "INT"
+      },
+      {
+        "description": "Natural Discharge: Category = Hydrology; Spatial Extent = {p} at sub-bsin pour point; Dimensions = {mn} annual minimum",
+        "name": "dis_m3_pmn",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Natural Discharge: Category = Hydrology; Spatial Extent = {p} at sub-bsin pour point; Dimensions = {mx} annual maximum",
+        "name": "dis_m3_pmx",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Natural Discharge: Category = Hydrology; Spatial Extent = {p} at sub-bsin pour point; Dimensions = {yr} annual average",
+        "name": "dis_m3_pyr",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Degree of Regulation: Category = Hydrology; Spatial Extent = {p} at sub-bsin pour point; Dimensions = {va} value",
+        "name": "dor_pc_pva",
+        "type": "INT"
+      },
+      {
+        "description": "Elevation: Category = Physiography; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {av} average",
+        "name": "ele_mt_sav",
+        "type": "INT"
+      },
+      {
+        "description": "Elevation: Category = Physiography; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {mn} minimum",
+        "name": "ele_mt_smn",
+        "type": "INT"
+      },
+      {
+        "description": "Elevation: Category = Physiography; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {mx} maximum",
+        "name": "ele_mt_smx",
+        "type": "INT"
+      },
+      {
+        "description": "Elevation: Category = Physiography; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {av} average",
+        "name": "ele_mt_uav",
+        "type": "INT"
+      },
+      {
+        "description": "Soil Erosion: Category = Soils & Geology; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {av} average",
+        "name": "ero_kh_sav",
+        "type": "INT"
+      },
+      {
+        "description": "Soil Erosion: Category = Soils & Geology; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {av} average",
+        "name": "ero_kh_uav",
+        "type": "INT"
+      },
+      {
+        "description": "Freshwater Ecoregions: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {mj} spatial majority",
+        "name": "fec_cl_smj",
+        "type": "INT"
+      },
+      {
+        "description": "Freshwater Major Habitat Types: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {mj} spatial majority",
+        "name": "fmh_cl_smj",
+        "type": "INT"
+      },
+      {
+        "description": "Forest Cover Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {se} spatial extent (%)",
+        "name": "for_pc_sse",
+        "type": "INT"
+      },
+      {
+        "description": "Forest Cover Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {se} spatial extent (%)",
+        "name": "for_pc_use",
+        "type": "INT"
+      },
+      {
+        "description": "Global Administrative Areas: Category = Anthropogenic; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {mj} spatial majority",
+        "name": "gad_id_smj",
+        "type": "INT"
+      },
+      {
+        "description": "Gross Domestic Product: Category = Anthropogenic; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {av} average",
+        "name": "gdp_ud_sav",
+        "type": "INT"
+      },
+      {
+        "description": "Gross Domestic Product: Category = Anthropogenic; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {su} sum",
+        "name": "gdp_ud_ssu",
+        "type": "INT"
+      },
+      {
+        "description": "Gross Domestic Product: Category = Anthropogenic; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {su} sum",
+        "name": "gdp_ud_usu",
+        "type": "INT"
+      },
+      {
+        "description": "Glacier Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {se} spatial extent (%)",
+        "name": "gla_pc_sse",
+        "type": "INT"
+      },
+      {
+        "description": "Glacier Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {se} spatial extent (%)",
+        "name": "gla_pc_use",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Classes: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {mj} spatial majority",
+        "name": "glc_cl_smj",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {01} % coverage: Tree Cover, broadleaved, evergreen",
+        "name": "glc_pc_s01",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {02} % coverage: Tree Cover, broadleaved, deciduous, closed",
+        "name": "glc_pc_s02",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {03} % coverage: Tree Cover, broadleaved, deciduous, open",
+        "name": "glc_pc_s03",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {04} % coverage: Tree Cover, needle-leaved, evergreen",
+        "name": "glc_pc_s04",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {05} % coverage: Tree Cover, needle-leaved, deciduous",
+        "name": "glc_pc_s05",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {06} % coverage: Tree Cover, mixed leaf type",
+        "name": "glc_pc_s06",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {07} % coverage: Tree Cover, regularly flooded, fresh  water (& brackish)",
+        "name": "glc_pc_s07",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {08} % coverage: Tree Cover, regularly flooded, saline water",
+        "name": "glc_pc_s08",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {09} % coverage: Mosaic: Tree cover / Other natural vegetation",
+        "name": "glc_pc_s09",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {10} % coverage: Tree Cover, burnt",
+        "name": "glc_pc_s10",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {11} % coverage: Shrub Cover, closed-open, evergreen",
+        "name": "glc_pc_s11",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {12} % coverage: Shrub Cover, closed-open, deciduous",
+        "name": "glc_pc_s12",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {13} % coverage: Herbaceous Cover, closed-open",
+        "name": "glc_pc_s13",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {14} % coverage: Sparse Herbaceous or sparse Shrub Cover",
+        "name": "glc_pc_s14",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {15} % coverage: Regularly flooded Shrub and/or Herbaceous Cover",
+        "name": "glc_pc_s15",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {16} % coverage: Cultivated and managed areas",
+        "name": "glc_pc_s16",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {17} % coverage: Mosaic: Cropland / Tree Cover / Other natural vegetation",
+        "name": "glc_pc_s17",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {18} % coverage: Mosaic: Cropland / Shrub or Grass Cover",
+        "name": "glc_pc_s18",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {19} % coverage: Bare Areas",
+        "name": "glc_pc_s19",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {20} % coverage: Water Bodies",
+        "name": "glc_pc_s20",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {21} % coverage: Snow and Ice",
+        "name": "glc_pc_s21",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {22} % coverage: Artificial surfaces and associated areas",
+        "name": "glc_pc_s22",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {01} % coverage: Tree Cover, broadleaved, evergreen",
+        "name": "glc_pc_u01",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {02} % coverage: Tree Cover, broadleaved, deciduous, closed",
+        "name": "glc_pc_u02",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {03} % coverage: Tree Cover, broadleaved, deciduous, open",
+        "name": "glc_pc_u03",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {04} % coverage: Tree Cover, needle-leaved, evergreen",
+        "name": "glc_pc_u04",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {05} % coverage: Tree Cover, needle-leaved, deciduous",
+        "name": "glc_pc_u05",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {06} % coverage: Tree Cover, mixed leaf type",
+        "name": "glc_pc_u06",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {07} % coverage: Tree Cover, regularly flooded, fresh  water (& brackish)",
+        "name": "glc_pc_u07",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {08} % coverage: Tree Cover, regularly flooded, saline water",
+        "name": "glc_pc_u08",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {09} % coverage: Mosaic: Tree cover / Other natural vegetation",
+        "name": "glc_pc_u09",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {10} % coverage: Tree Cover, burnt",
+        "name": "glc_pc_u10",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {11} % coverage: Shrub Cover, closed-open, evergreen",
+        "name": "glc_pc_u11",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {12} % coverage: Shrub Cover, closed-open, deciduous",
+        "name": "glc_pc_u12",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {13} % coverage: Herbaceous Cover, closed-open",
+        "name": "glc_pc_u13",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {14} % coverage: Sparse Herbaceous or sparse Shrub Cover",
+        "name": "glc_pc_u14",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {15} % coverage: Regularly flooded Shrub and/or Herbaceous Cover",
+        "name": "glc_pc_u15",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {16} % coverage: Cultivated and managed areas",
+        "name": "glc_pc_u16",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {17} % coverage: Mosaic: Cropland / Tree Cover / Other natural vegetation",
+        "name": "glc_pc_u17",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {18} % coverage: Mosaic: Cropland / Shrub or Grass Cover",
+        "name": "glc_pc_u18",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {19} % coverage: Bare Areas",
+        "name": "glc_pc_u19",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {20} % coverage: Water Bodies",
+        "name": "glc_pc_u20",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {21} % coverage: Snow and Ice",
+        "name": "glc_pc_u21",
+        "type": "INT"
+      },
+      {
+        "description": "Land Cover Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {22} % coverage: Artificial surfaces and associated areas",
+        "name": "glc_pc_u22",
+        "type": "INT"
+      },
+      {
+        "description": "Groundwater Table Depth: Category = Hydrology; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {av} average",
+        "name": "gwt_cm_sav",
+        "type": "INT"
+      },
+      {
+        "description": "Human Development Index: Category = Anthropogenic; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {av} average",
+        "name": "hdi_ix_sav",
+        "type": "INT"
+      },
+      {
+        "description": "Human Footprint: Category = Anthropogenic; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {09} year 2009",
+        "name": "hft_ix_s09",
+        "type": "INT"
+      },
+      {
+        "description": "Human Footprint: Category = Anthropogenic; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {93} year 1993",
+        "name": "hft_ix_s93",
+        "type": "INT"
+      },
+      {
+        "description": "Human Footprint: Category = Anthropogenic; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {09} year 2009",
+        "name": "hft_ix_u09",
+        "type": "INT"
+      },
+      {
+        "description": "Human Footprint: Category = Anthropogenic; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {93} year 1993",
+        "name": "hft_ix_u93",
+        "type": "INT"
+      },
+      {
+        "description": "Inundation Extent: Category = Hydrology; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {lt} long-term maximum",
+        "name": "inu_pc_slt",
+        "type": "INT"
+      },
+      {
+        "description": "Inundation Extent: Category = Hydrology; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {mn} annual minimum",
+        "name": "inu_pc_smn",
+        "type": "INT"
+      },
+      {
+        "description": "Inundation Extent: Category = Hydrology; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {mx} annual maximum",
+        "name": "inu_pc_smx",
+        "type": "INT"
+      },
+      {
+        "description": "Inundation Extent: Category = Hydrology; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {lt} long-term maximum",
+        "name": "inu_pc_ult",
+        "type": "INT"
+      },
+      {
+        "description": "Inundation Extent: Category = Hydrology; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {mn} annual minimum",
+        "name": "inu_pc_umn",
+        "type": "INT"
+      },
+      {
+        "description": "Inundation Extent: Category = Hydrology; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {mx} annual maximum",
+        "name": "inu_pc_umx",
+        "type": "INT"
+      },
+      {
+        "description": "Irrigated Area Extent (Equipped): Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {se} spatial extent (%)",
+        "name": "ire_pc_sse",
+        "type": "INT"
+      },
+      {
+        "description": "Irrigated Area Extent (Equipped): Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {se} spatial extent (%)",
+        "name": "ire_pc_use",
+        "type": "INT"
+      },
+      {
+        "description": "Karst Area Extent: Category = Soils & Geology; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {se} spatial extent (%)",
+        "name": "kar_pc_sse",
+        "type": "INT"
+      },
+      {
+        "description": "Karst Area Extent: Category = Soils & Geology; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {se} spatial extent (%)",
+        "name": "kar_pc_use",
+        "type": "INT"
+      },
+      {
+        "description": "Lithological Classes: Category = Soils & Geology; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {mj} spatial majority",
+        "name": "lit_cl_smj",
+        "type": "INT"
+      },
+      {
+        "description": "Limnicity (Percent Lake Area): Category = Hydrology; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {se} spatial extent (%)",
+        "name": "lka_pc_sse",
+        "type": "INT"
+      },
+      {
+        "description": "Limnicity (Percent Lake Area): Category = Hydrology; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {se} spatial extent (%)",
+        "name": "lka_pc_use",
+        "type": "INT"
+      },
+      {
+        "description": "Lake Volume: Category = Hydrology; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {su} sum",
+        "name": "lkv_mc_usu",
+        "type": "INT"
+      },
+      {
+        "description": "Nighttime Lights: Category = Anthropogenic; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {av} average",
+        "name": "nli_ix_sav",
+        "type": "INT"
+      },
+      {
+        "description": "Nighttime Lights: Category = Anthropogenic; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {av} average",
+        "name": "nli_ix_uav",
+        "type": "INT"
+      },
+      {
+        "description": "Protected Area Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {se} spatial extent (%)",
+        "name": "pac_pc_sse",
+        "type": "INT"
+      },
+      {
+        "description": "Protected Area Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {se} spatial extent (%)",
+        "name": "pac_pc_use",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Evapotranspiration: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {01} January",
+        "name": "pet_mm_s01",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Evapotranspiration: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {02} February",
+        "name": "pet_mm_s02",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Evapotranspiration: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {03} March",
+        "name": "pet_mm_s03",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Evapotranspiration: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {04} April",
+        "name": "pet_mm_s04",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Evapotranspiration: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {05} May",
+        "name": "pet_mm_s05",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Evapotranspiration: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {06} June",
+        "name": "pet_mm_s06",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Evapotranspiration: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {07} July",
+        "name": "pet_mm_s07",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Evapotranspiration: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {08} August",
+        "name": "pet_mm_s08",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Evapotranspiration: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {09} September",
+        "name": "pet_mm_s09",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Evapotranspiration: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {10} October",
+        "name": "pet_mm_s10",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Evapotranspiration: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {11} November",
+        "name": "pet_mm_s11",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Evapotranspiration: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {12} December",
+        "name": "pet_mm_s12",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Evapotranspiration: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {yr} annual average",
+        "name": "pet_mm_syr",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Evapotranspiration: Category = Climate; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {yr} annual average",
+        "name": "pet_mm_uyr",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Natural Vegetation Classes: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {mj} spatial majority",
+        "name": "pnv_cl_smj",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Natural Vegetation Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {01} % coverage: Tropical Evergreen Forest/Woodland",
+        "name": "pnv_pc_s01",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Natural Vegetation Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {02} % coverage: Tropical Deciduous Forest/Woodland",
+        "name": "pnv_pc_s02",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Natural Vegetation Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {03} % coverage: Temperate Broadleaf Evergreen Forest/Woodland",
+        "name": "pnv_pc_s03",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Natural Vegetation Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {04} % coverage: Temperate Needleleaf Evergreen Forest/Woodland",
+        "name": "pnv_pc_s04",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Natural Vegetation Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {05} % coverage: Temperate Dciduous Forest/Woodland",
+        "name": "pnv_pc_s05",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Natural Vegetation Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {06} % coverage: Boreal Evergreen Forest/Woodland",
+        "name": "pnv_pc_s06",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Natural Vegetation Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {07} % coverage: Boreal Deciduous Forest/Woodland",
+        "name": "pnv_pc_s07",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Natural Vegetation Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {08} % coverage: Mixed Forest",
+        "name": "pnv_pc_s08",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Natural Vegetation Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {09} % coverage: Savanna",
+        "name": "pnv_pc_s09",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Natural Vegetation Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {10} % coverage: Grassland/Steppe",
+        "name": "pnv_pc_s10",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Natural Vegetation Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {11} % coverage: Dense Shrubland",
+        "name": "pnv_pc_s11",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Natural Vegetation Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {12} % coverage: Open Shrubland",
+        "name": "pnv_pc_s12",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Natural Vegetation Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {13} % coverage: Tundra",
+        "name": "pnv_pc_s13",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Natural Vegetation Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {14} % coverage: Desert",
+        "name": "pnv_pc_s14",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Natural Vegetation Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {15} % coverage: Polar Desert/Rock/Ice",
+        "name": "pnv_pc_s15",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Natural Vegetation Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {01} % coverage: Tropical Evergreen Forest/Woodland",
+        "name": "pnv_pc_u01",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Natural Vegetation Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {02} % coverage: Tropical Deciduous Forest/Woodland",
+        "name": "pnv_pc_u02",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Natural Vegetation Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {03} % coverage: Temperate Broadleaf Evergreen Forest/Woodland",
+        "name": "pnv_pc_u03",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Natural Vegetation Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {04} % coverage: Temperate Needleleaf Evergreen Forest/Woodland",
+        "name": "pnv_pc_u04",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Natural Vegetation Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {05} % coverage: Temperate Dciduous Forest/Woodland",
+        "name": "pnv_pc_u05",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Natural Vegetation Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {06} % coverage: Boreal Evergreen Forest/Woodland",
+        "name": "pnv_pc_u06",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Natural Vegetation Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {07} % coverage: Boreal Deciduous Forest/Woodland",
+        "name": "pnv_pc_u07",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Natural Vegetation Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {08} % coverage: Mixed Forest",
+        "name": "pnv_pc_u08",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Natural Vegetation Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {09} % coverage: Savanna",
+        "name": "pnv_pc_u09",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Natural Vegetation Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {10} % coverage: Grassland/Steppe",
+        "name": "pnv_pc_u10",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Natural Vegetation Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {11} % coverage: Dense Shrubland",
+        "name": "pnv_pc_u11",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Natural Vegetation Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {12} % coverage: Open Shrubland",
+        "name": "pnv_pc_u12",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Natural Vegetation Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {13} % coverage: Tundra",
+        "name": "pnv_pc_u13",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Natural Vegetation Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {14} % coverage: Desert",
+        "name": "pnv_pc_u14",
+        "type": "INT"
+      },
+      {
+        "description": "Potential Natural Vegetation Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {15} % coverage: Polar Desert/Rock/Ice",
+        "name": "pnv_pc_u15",
+        "type": "INT"
+      },
+      {
+        "description": "Population Count: Category = Anthropogenic; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {su} sum",
+        "name": "pop_ct_ssu",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Population Count: Category = Anthropogenic; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {su} sum",
+        "name": "pop_ct_usu",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Population Density: Category = Anthropogenic; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {av} average",
+        "name": "ppd_pk_sav",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Population Density: Category = Anthropogenic; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {av} average",
+        "name": "ppd_pk_uav",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Precipitation: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {01} January",
+        "name": "pre_mm_s01",
+        "type": "INT"
+      },
+      {
+        "description": "Precipitation: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {02} February",
+        "name": "pre_mm_s02",
+        "type": "INT"
+      },
+      {
+        "description": "Precipitation: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {03} March",
+        "name": "pre_mm_s03",
+        "type": "INT"
+      },
+      {
+        "description": "Precipitation: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {04} April",
+        "name": "pre_mm_s04",
+        "type": "INT"
+      },
+      {
+        "description": "Precipitation: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {05} May",
+        "name": "pre_mm_s05",
+        "type": "INT"
+      },
+      {
+        "description": "Precipitation: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {06} June",
+        "name": "pre_mm_s06",
+        "type": "INT"
+      },
+      {
+        "description": "Precipitation: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {07} July",
+        "name": "pre_mm_s07",
+        "type": "INT"
+      },
+      {
+        "description": "Precipitation: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {08} August",
+        "name": "pre_mm_s08",
+        "type": "INT"
+      },
+      {
+        "description": "Precipitation: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {09} September",
+        "name": "pre_mm_s09",
+        "type": "INT"
+      },
+      {
+        "description": "Precipitation: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {10} October",
+        "name": "pre_mm_s10",
+        "type": "INT"
+      },
+      {
+        "description": "Precipitation: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {11} November",
+        "name": "pre_mm_s11",
+        "type": "INT"
+      },
+      {
+        "description": "Precipitation: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {12} December",
+        "name": "pre_mm_s12",
+        "type": "INT"
+      },
+      {
+        "description": "Precipitation: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {yr} annual average",
+        "name": "pre_mm_syr",
+        "type": "INT"
+      },
+      {
+        "description": "Precipitation: Category = Climate; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {yr} annual average",
+        "name": "pre_mm_uyr",
+        "type": "INT"
+      },
+      {
+        "description": "Permafrost Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {se} spatial extent (%)",
+        "name": "prm_pc_sse",
+        "type": "INT"
+      },
+      {
+        "description": "Permafrost Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {se} spatial extent (%)",
+        "name": "prm_pc_use",
+        "type": "INT"
+      },
+      {
+        "description": "Pasture Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {se} spatial extent (%)",
+        "name": "pst_pc_sse",
+        "type": "INT"
+      },
+      {
+        "description": "Pasture Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {se} spatial extent (%)",
+        "name": "pst_pc_use",
+        "type": "INT"
+      },
+      {
+        "description": "Road Density: Category = Anthropogenic; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {av} average",
+        "name": "rdd_mk_sav",
+        "type": "INT"
+      },
+      {
+        "description": "Road Density: Category = Anthropogenic; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {av} average",
+        "name": "rdd_mk_uav",
+        "type": "INT"
+      },
+      {
+        "description": "Reservoir Volume: Category = Hydrology; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {su} sum",
+        "name": "rev_mc_usu",
+        "type": "INT"
+      },
+      {
+        "description": "River Area: Category = Hydrology; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {su} sum",
+        "name": "ria_ha_ssu",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "River Area: Category = Hydrology; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {su} sum",
+        "name": "ria_ha_usu",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "River Volume: Category = Hydrology; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {su} sum",
+        "name": "riv_tc_ssu",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "River Volume: Category = Hydrology; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {su} sum",
+        "name": "riv_tc_usu",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Land Surface Runoff: Category = Hydrology; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {yr} annual average",
+        "name": "run_mm_syr",
+        "type": "INT"
+      },
+      {
+        "description": "Stream Gradient: Category = Physiography; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {av} average",
+        "name": "sgr_dk_sav",
+        "type": "INT"
+      },
+      {
+        "description": "Terrain Slope: Category = Physiography; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {av} average",
+        "name": "slp_dg_sav",
+        "type": "INT"
+      },
+      {
+        "description": "Terrain Slope: Category = Physiography; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {av} average",
+        "name": "slp_dg_uav",
+        "type": "INT"
+      },
+      {
+        "description": "Silt Fraction in Soil: Category = Soils & Geology; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {av} average",
+        "name": "slt_pc_sav",
+        "type": "INT"
+      },
+      {
+        "description": "Silt Fraction in Soil: Category = Soils & Geology; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {av} average",
+        "name": "slt_pc_uav",
+        "type": "INT"
+      },
+      {
+        "description": "Sand Fraction in Soil: Category = Soils & Geology; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {av} average",
+        "name": "snd_pc_sav",
+        "type": "INT"
+      },
+      {
+        "description": "Sand Fraction in Soil: Category = Soils & Geology; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {av} average",
+        "name": "snd_pc_uav",
+        "type": "INT"
+      },
+      {
+        "description": "Snow Cover Extent: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {01} January",
+        "name": "snw_pc_s01",
+        "type": "INT"
+      },
+      {
+        "description": "Snow Cover Extent: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {02} February",
+        "name": "snw_pc_s02",
+        "type": "INT"
+      },
+      {
+        "description": "Snow Cover Extent: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {03} March",
+        "name": "snw_pc_s03",
+        "type": "INT"
+      },
+      {
+        "description": "Snow Cover Extent: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {04} April",
+        "name": "snw_pc_s04",
+        "type": "INT"
+      },
+      {
+        "description": "Snow Cover Extent: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {05} May",
+        "name": "snw_pc_s05",
+        "type": "INT"
+      },
+      {
+        "description": "Snow Cover Extent: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {06} June",
+        "name": "snw_pc_s06",
+        "type": "INT"
+      },
+      {
+        "description": "Snow Cover Extent: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {07} July",
+        "name": "snw_pc_s07",
+        "type": "INT"
+      },
+      {
+        "description": "Snow Cover Extent: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {08} August",
+        "name": "snw_pc_s08",
+        "type": "INT"
+      },
+      {
+        "description": "Snow Cover Extent: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {09} September",
+        "name": "snw_pc_s09",
+        "type": "INT"
+      },
+      {
+        "description": "Snow Cover Extent: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {10} October",
+        "name": "snw_pc_s10",
+        "type": "INT"
+      },
+      {
+        "description": "Snow Cover Extent: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {11} November",
+        "name": "snw_pc_s11",
+        "type": "INT"
+      },
+      {
+        "description": "Snow Cover Extent: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {12} December",
+        "name": "snw_pc_s12",
+        "type": "INT"
+      },
+      {
+        "description": "Snow Cover Extent: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {mx} annual maximum",
+        "name": "snw_pc_smx",
+        "type": "INT"
+      },
+      {
+        "description": "Snow Cover Extent: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {yr} annual average",
+        "name": "snw_pc_syr",
+        "type": "INT"
+      },
+      {
+        "description": "Snow Cover Extent: Category = Climate; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {yr} annual average",
+        "name": "snw_pc_uyr",
+        "type": "INT"
+      },
+      {
+        "description": "Organic Carbon Content in Soil: Category = Soils & Geology; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {av} average",
+        "name": "soc_th_sav",
+        "type": "INT"
+      },
+      {
+        "description": "Organic Carbon Content in Soil: Category = Soils & Geology; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {av} average",
+        "name": "soc_th_uav",
+        "type": "INT"
+      },
+      {
+        "description": "Soil Water Content: Category = Soils & Geology; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {01} January",
+        "name": "swc_pc_s01",
+        "type": "INT"
+      },
+      {
+        "description": "Soil Water Content: Category = Soils & Geology; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {02} February",
+        "name": "swc_pc_s02",
+        "type": "INT"
+      },
+      {
+        "description": "Soil Water Content: Category = Soils & Geology; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {03} March",
+        "name": "swc_pc_s03",
+        "type": "INT"
+      },
+      {
+        "description": "Soil Water Content: Category = Soils & Geology; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {04} April",
+        "name": "swc_pc_s04",
+        "type": "INT"
+      },
+      {
+        "description": "Soil Water Content: Category = Soils & Geology; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {05} May",
+        "name": "swc_pc_s05",
+        "type": "INT"
+      },
+      {
+        "description": "Soil Water Content: Category = Soils & Geology; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {06} June",
+        "name": "swc_pc_s06",
+        "type": "INT"
+      },
+      {
+        "description": "Soil Water Content: Category = Soils & Geology; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {07} July",
+        "name": "swc_pc_s07",
+        "type": "INT"
+      },
+      {
+        "description": "Soil Water Content: Category = Soils & Geology; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {08} August",
+        "name": "swc_pc_s08",
+        "type": "INT"
+      },
+      {
+        "description": "Soil Water Content: Category = Soils & Geology; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {09} September",
+        "name": "swc_pc_s09",
+        "type": "INT"
+      },
+      {
+        "description": "Soil Water Content: Category = Soils & Geology; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {10} October",
+        "name": "swc_pc_s10",
+        "type": "INT"
+      },
+      {
+        "description": "Soil Water Content: Category = Soils & Geology; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {11} November",
+        "name": "swc_pc_s11",
+        "type": "INT"
+      },
+      {
+        "description": "Soil Water Content: Category = Soils & Geology; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {12} December",
+        "name": "swc_pc_s12",
+        "type": "INT"
+      },
+      {
+        "description": "Soil Water Content: Category = Soils & Geology; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {yr} annual average",
+        "name": "swc_pc_syr",
+        "type": "INT"
+      },
+      {
+        "description": "Soil Water Content: Category = Soils & Geology; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {yr} annual average",
+        "name": "swc_pc_uyr",
+        "type": "INT"
+      },
+      {
+        "description": "Terrestrial Biomes: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {mj} spatial majority",
+        "name": "tbi_cl_smj",
+        "type": "INT"
+      },
+      {
+        "description": "Terrestrial Ecoregions: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {mj} spatial majority",
+        "name": "tec_cl_smj",
+        "type": "INT"
+      },
+      {
+        "description": "Air Temperature: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {01} January",
+        "name": "tmp_dc_s01",
+        "type": "INT"
+      },
+      {
+        "description": "Air Temperature: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {02} February",
+        "name": "tmp_dc_s02",
+        "type": "INT"
+      },
+      {
+        "description": "Air Temperature: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {03} March",
+        "name": "tmp_dc_s03",
+        "type": "INT"
+      },
+      {
+        "description": "Air Temperature: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {04} April",
+        "name": "tmp_dc_s04",
+        "type": "INT"
+      },
+      {
+        "description": "Air Temperature: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {05} May",
+        "name": "tmp_dc_s05",
+        "type": "INT"
+      },
+      {
+        "description": "Air Temperature: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {06} June",
+        "name": "tmp_dc_s06",
+        "type": "INT"
+      },
+      {
+        "description": "Air Temperature: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {07} July",
+        "name": "tmp_dc_s07",
+        "type": "INT"
+      },
+      {
+        "description": "Air Temperature: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {08} August",
+        "name": "tmp_dc_s08",
+        "type": "INT"
+      },
+      {
+        "description": "Air Temperature: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {09} September",
+        "name": "tmp_dc_s09",
+        "type": "INT"
+      },
+      {
+        "description": "Air Temperature: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {10} October",
+        "name": "tmp_dc_s10",
+        "type": "INT"
+      },
+      {
+        "description": "Air Temperature: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {11} November",
+        "name": "tmp_dc_s11",
+        "type": "INT"
+      },
+      {
+        "description": "Air Temperature: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {12} December",
+        "name": "tmp_dc_s12",
+        "type": "INT"
+      },
+      {
+        "description": "Air Temperature: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {mn} annual minimum",
+        "name": "tmp_dc_smn",
+        "type": "INT"
+      },
+      {
+        "description": "Air Temperature: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {mx} annual maximum",
+        "name": "tmp_dc_smx",
+        "type": "INT"
+      },
+      {
+        "description": "Air Temperature: Category = Climate; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {yr} annual average",
+        "name": "tmp_dc_syr",
+        "type": "INT"
+      },
+      {
+        "description": "Air Temperature: Category = Climate; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {yr} annual average",
+        "name": "tmp_dc_uyr",
+        "type": "INT"
+      },
+      {
+        "description": "Urban Extent: Category = Anthropogenic; Spatial Extent = {s} in reach catchment; Dimensions = {se} spatial extent (%)",
+        "name": "urb_pc_sse",
+        "type": "INT"
+      },
+      {
+        "description": "Urban Extent: Category = Anthropogenic; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {se} spatial extent (%)",
+        "name": "urb_pc_use",
+        "type": "INT"
+      },
+      {
+        "description": "Wetland Classes: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {mj} spatial majority",
+        "name": "wet_cl_smj",
+        "type": "INT"
+      },
+      {
+        "description": "Wetland Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {01} Wetland class #1: see https://www.worldwildlife.org/pages/global-lakes-and-wetlands-database",
+        "name": "wet_pc_s01",
+        "type": "INT"
+      },
+      {
+        "description": "Wetland Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {02} Wetland class #2: see https://www.worldwildlife.org/pages/global-lakes-and-wetlands-database",
+        "name": "wet_pc_s02",
+        "type": "INT"
+      },
+      {
+        "description": "Wetland Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {03} Wetland class #3: see https://www.worldwildlife.org/pages/global-lakes-and-wetlands-database",
+        "name": "wet_pc_s03",
+        "type": "INT"
+      },
+      {
+        "description": "Wetland Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {04} Wetland class #4: see https://www.worldwildlife.org/pages/global-lakes-and-wetlands-database",
+        "name": "wet_pc_s04",
+        "type": "INT"
+      },
+      {
+        "description": "Wetland Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {05} Wetland class #5: see https://www.worldwildlife.org/pages/global-lakes-and-wetlands-database",
+        "name": "wet_pc_s05",
+        "type": "INT"
+      },
+      {
+        "description": "Wetland Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {06} Wetland class #6: see https://www.worldwildlife.org/pages/global-lakes-and-wetlands-database",
+        "name": "wet_pc_s06",
+        "type": "INT"
+      },
+      {
+        "description": "Wetland Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {07} Wetland class #7: see https://www.worldwildlife.org/pages/global-lakes-and-wetlands-database",
+        "name": "wet_pc_s07",
+        "type": "INT"
+      },
+      {
+        "description": "Wetland Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {08} Wetland class #8: see https://www.worldwildlife.org/pages/global-lakes-and-wetlands-database",
+        "name": "wet_pc_s08",
+        "type": "INT"
+      },
+      {
+        "description": "Wetland Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {09} Wetland class #9: see https://www.worldwildlife.org/pages/global-lakes-and-wetlands-database",
+        "name": "wet_pc_s09",
+        "type": "INT"
+      },
+      {
+        "description": "Wetland Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {g1} Wetland class grouping; see https://www.worldwildlife.org/pages/global-lakes-and-wetlands-database",
+        "name": "wet_pc_sg1",
+        "type": "INT"
+      },
+      {
+        "description": "Wetland Extent: Category = Landcover; Spatial Extent = {s} at sub-bsin pour point; Dimensions = {g2} Wetland class grouping; see https://www.worldwildlife.org/pages/global-lakes-and-wetlands-database",
+        "name": "wet_pc_sg2",
+        "type": "INT"
+      },
+      {
+        "description": "Wetland Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {01} Wetland class #1: see https://www.worldwildlife.org/pages/global-lakes-and-wetlands-database",
+        "name": "wet_pc_u01",
+        "type": "INT"
+      },
+      {
+        "description": "Wetland Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {02} Wetland class #2: see https://www.worldwildlife.org/pages/global-lakes-and-wetlands-database",
+        "name": "wet_pc_u02",
+        "type": "INT"
+      },
+      {
+        "description": "Wetland Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {03} Wetland class #3: see https://www.worldwildlife.org/pages/global-lakes-and-wetlands-database",
+        "name": "wet_pc_u03",
+        "type": "INT"
+      },
+      {
+        "description": "Wetland Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {04} Wetland class #4: see https://www.worldwildlife.org/pages/global-lakes-and-wetlands-database",
+        "name": "wet_pc_u04",
+        "type": "INT"
+      },
+      {
+        "description": "Wetland Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {05} Wetland class #5: see https://www.worldwildlife.org/pages/global-lakes-and-wetlands-database",
+        "name": "wet_pc_u05",
+        "type": "INT"
+      },
+      {
+        "description": "Wetland Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {06} Wetland class #6: see https://www.worldwildlife.org/pages/global-lakes-and-wetlands-database",
+        "name": "wet_pc_u06",
+        "type": "INT"
+      },
+      {
+        "description": "Wetland Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {07} Wetland class #7: see https://www.worldwildlife.org/pages/global-lakes-and-wetlands-database",
+        "name": "wet_pc_u07",
+        "type": "INT"
+      },
+      {
+        "description": "Wetland Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {08} Wetland class #8: see https://www.worldwildlife.org/pages/global-lakes-and-wetlands-database",
+        "name": "wet_pc_u08",
+        "type": "INT"
+      },
+      {
+        "description": "Wetland Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {09} Wetland class #9: see https://www.worldwildlife.org/pages/global-lakes-and-wetlands-database",
+        "name": "wet_pc_u09",
+        "type": "INT"
+      },
+      {
+        "description": "Wetland Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {g1} Wetland class grouping; see https://www.worldwildlife.org/pages/global-lakes-and-wetlands-database",
+        "name": "wet_pc_ug1",
+        "type": "INT"
+      },
+      {
+        "description": "Wetland Extent: Category = Landcover; Spatial Extent = {u} in total watershed upstream of sub-basin pour point; Dimensions = {g2} Wetland class grouping; see https://www.worldwildlife.org/pages/global-lakes-and-wetlands-database",
+        "name": "wet_pc_ug2",
+        "type": "INT"
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "Upstream Drainage Area [mm]",
+        "lookat": {
+          "lat": 36.07,
+          "lon": 19.97,
+          "zoom": 5
+        },
+        "polygon_visualization": {
+          "property_name": "UP_AREA",
+          "property_vis": {
+            "max": [
+              5000
+            ],
+            "palette": [
+              "0300ff",
+              "418504",
+              "efff07",
+              "efff07",
+              "ff0303"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "title": "WWF HydroATLAS Basins Level 09",
+  "type": "Collection",
+  "version": "v1",
+  "gee:status": "ready"
+}

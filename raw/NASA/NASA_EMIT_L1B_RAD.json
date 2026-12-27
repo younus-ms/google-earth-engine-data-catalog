@@ -1,0 +1,2547 @@
+{
+  "description": "The EMIT Project is part of the Earth Venture-Instrument (EV-I) Program\ndirected by the Program Director of the NASA Earth Science Division (ESD).\nEMIT is comprised of a VSWIR Infrared Dyson imaging spectrometer adapted for\ninstallation on the International Space Station (ISS). EMIT measures\nradiance between 380 and 2500 nanometers, with an approximate 7 nm bandpass.\nData are collected in a swath that is approximately 75 km wide at the\nequator, with an approximate ground sampling distance of 60 m. See the\nprovider's [NASA EMIT Overview](https://lpdaac.usgs.gov/documents/1695/EMIT_L2B_GHG_User_Guide_V1.pdf)\nfor more details.\n\nEMIT was a particularly useful tool for mapping out greenhouse gases,\nincluding methane, carbon dioxide, and water vapor. This is consistent with\nprevious findings from airborne data, but global nature, revisit frequency\nand wide swath of EMIT provided an unprecedented opportunity to investigate\ngreenhouse gas retrievals.\n\nThe EMIT Level 1B At-Sensor Calibrated Radiance and Geolocation\n(EMITL1BRAD) Version 1 data product provides at-sensor calibrated radiance\nvalues along with observation data in a spatially raw, non-orthocorrected\nformat.\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -90,
+          180,
+          90
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2022-08-09T00:00:00Z",
+          "2026-08-31T01:25:20Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "satellite-imagery"
+  ],
+  "gee:interval": {
+    "interval": 1,
+    "type": "cadence",
+    "unit": "day"
+  },
+  "gee:terms_of_use": "NASA EMIT data and products acquired through the LP DAAC\nhave no restrictions on subsequent use, sale, or redistribution.\n",
+  "gee:type": "image_collection",
+  "id": "NASA/EMIT/L1B/RAD",
+  "keywords": [
+    "daily",
+    "emit",
+    "nasa",
+    "radiance",
+    "satellite-imagery"
+  ],
+  "license": "proprietary",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NASA/NASA_EMIT_L1B_RAD.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NASA/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/NASA/NASA_EMIT_L1B_RAD",
+      "rel": "related",
+      "title": "Run the example for NASA/EMIT/L1B/RAD in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/NASA/NASA_EMIT_L1B_RAD_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/NASA_EMIT_L1B_RAD#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    }
+  ],
+  "providers": [
+    {
+      "name": "NASA Jet Propulsion Laboratory",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://earth.jpl.nasa.gov/emit/data/data-products/"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_EMIT_L1B_RAD"
+    }
+  ],
+  "sci:citation": "Green, R. (2022). EMIT L1B At-Sensor Calibrated Radiance and Geolocation\nData 60 m V001 dataset. NASA EOSDIS Land Processes Distributed Active\nArchive Center. Accessed 2024-05-20 from\n[https://doi.org/10.5067/EMIT/EMITL1BRAD.001](https://doi.org/10.5067/EMIT/EMITL1BRAD.001)\n",
+  "sci:doi": "10.5067/EMIT/EMITL1BRAD.001",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "eo:bands": [
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n0",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_0",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n1",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_1",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n2",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_2",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n3",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_3",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n4",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_4",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n5",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_5",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n6",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_6",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n7",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_7",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n8",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_8",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n9",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_9",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n10",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_10",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n11",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_11",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n12",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_12",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n13",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_13",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n14",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_14",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n15",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_15",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n16",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_16",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n17",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_17",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n18",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_18",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n19",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_19",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n20",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_20",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n21",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_21",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n22",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_22",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n23",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_23",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n24",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_24",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n25",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_25",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n26",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_26",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n27",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_27",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n28",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_28",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n29",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_29",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n30",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_30",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n31",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_31",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n32",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_32",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n33",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_33",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n34",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_34",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n35",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_35",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n36",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_36",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n37",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_37",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n38",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_38",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n39",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_39",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n40",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_40",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n41",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_41",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n42",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_42",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n43",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_43",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n44",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_44",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n45",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_45",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n46",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_46",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n47",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_47",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n48",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_48",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n49",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_49",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n50",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_50",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n51",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_51",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n52",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_52",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n53",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_53",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n54",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_54",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n55",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_55",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n56",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_56",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n57",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_57",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n58",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_58",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n59",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_59",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n60",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_60",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n61",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_61",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n62",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_62",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n63",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_63",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n64",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_64",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n65",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_65",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n66",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_66",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n67",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_67",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n68",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_68",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n69",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_69",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n70",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_70",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n71",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_71",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n72",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_72",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n73",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_73",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n74",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_74",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n75",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_75",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n76",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_76",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n77",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_77",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n78",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_78",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n79",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_79",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n80",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_80",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n81",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_81",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n82",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_82",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n83",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_83",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n84",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_84",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n85",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_85",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n86",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_86",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n87",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_87",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n88",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_88",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n89",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_89",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n90",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_90",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n91",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_91",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n92",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_92",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n93",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_93",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n94",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_94",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n95",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_95",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n96",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_96",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n97",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_97",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n98",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_98",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n99",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_99",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n100",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_100",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n101",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_101",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n102",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_102",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n103",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_103",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n104",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_104",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n105",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_105",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n106",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_106",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n107",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_107",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n108",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_108",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n109",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_109",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n110",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_110",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n111",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_111",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n112",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_112",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n113",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_113",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n114",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_114",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n115",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_115",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n116",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_116",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n117",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_117",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n118",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_118",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n119",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_119",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n120",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_120",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n121",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_121",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n122",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_122",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n123",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_123",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n124",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_124",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n125",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_125",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n126",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_126",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n127",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_127",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n128",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_128",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n129",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_129",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n130",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_130",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n131",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_131",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n132",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_132",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n133",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_133",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n134",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_134",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n135",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_135",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n136",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_136",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n137",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_137",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n138",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_138",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n139",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_139",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n140",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_140",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n141",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_141",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n142",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_142",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n143",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_143",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n144",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_144",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n145",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_145",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n146",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_146",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n147",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_147",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n148",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_148",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n149",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_149",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n150",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_150",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n151",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_151",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n152",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_152",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n153",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_153",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n154",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_154",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n155",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_155",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n156",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_156",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n157",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_157",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n158",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_158",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n159",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_159",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n160",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_160",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n161",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_161",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n162",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_162",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n163",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_163",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n164",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_164",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n165",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_165",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n166",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_166",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n167",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_167",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n168",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_168",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n169",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_169",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n170",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_170",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n171",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_171",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n172",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_172",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n173",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_173",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n174",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_174",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n175",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_175",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n176",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_176",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n177",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_177",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n178",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_178",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n179",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_179",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n180",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_180",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n181",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_181",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n182",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_182",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n183",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_183",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n184",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_184",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n185",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_185",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n186",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_186",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n187",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_187",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n188",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_188",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n189",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_189",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n190",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_190",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n191",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_191",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n192",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_192",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n193",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_193",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n194",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_194",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n195",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_195",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n196",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_196",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n197",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_197",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n198",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_198",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n199",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_199",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n200",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_200",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n201",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_201",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n202",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_202",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n203",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_203",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n204",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_204",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n205",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_205",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n206",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_206",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n207",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_207",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n208",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_208",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n209",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_209",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n210",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_210",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n211",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_211",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n212",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_212",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n213",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_213",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n214",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_214",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n215",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_215",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n216",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_216",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n217",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_217",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n218",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_218",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n219",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_219",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n220",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_220",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n221",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_221",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n222",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_222",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n223",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_223",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n224",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_224",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n225",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_225",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n226",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_226",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n227",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_227",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n228",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_228",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n229",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_229",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n230",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_230",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n231",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_231",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n232",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_232",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n233",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_233",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n234",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_234",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n235",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_235",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n236",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_236",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n237",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_237",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n238",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_238",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n239",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_239",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n240",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_240",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n241",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_241",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n242",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_242",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n243",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_243",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n244",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_244",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n245",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_245",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n246",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_246",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n247",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_247",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n248",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_248",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n249",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_249",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n250",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_250",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n251",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_251",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n252",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_252",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n253",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_253",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n254",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_254",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n255",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_255",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n256",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_256",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n257",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_257",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n258",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_258",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n259",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_259",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n260",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_260",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n261",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_261",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n262",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_262",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n263",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_263",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n264",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_264",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n265",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_265",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n266",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_266",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n267",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_267",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n268",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_268",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n269",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_269",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n270",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_270",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n271",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_271",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n272",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_272",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n273",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_273",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n274",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_274",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n275",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_275",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n276",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_276",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n277",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_277",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n278",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_278",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n279",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_279",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n280",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_280",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n281",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_281",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n282",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_282",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n283",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_283",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Radiance observed for the corresponding radiance_fwhm and\nradiance_wavelengths settings at index \n284",
+        "gee:units": "nanoWatts/sr/cm^2/nm",
+        "name": "radiance_284",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Total elevation",
+        "gee:units": "m",
+        "name": "elev",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Distance between sensor and ground",
+        "gee:units": "m",
+        "name": "path_length",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "0 to 360 degrees clockwise from N",
+        "gee:units": "deg",
+        "name": "to_sensor_azimuth",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "0 to 90 degrees from zenith",
+        "gee:units": "deg",
+        "name": "to_sensor_zenith",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "0 to 360 degrees clockwise from N",
+        "gee:units": "deg",
+        "name": "to_sun_azimuth",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "0 to 90 degrees from zenith",
+        "gee:units": "deg",
+        "name": "to_sun_zenith",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Degrees between to-sensor and to-sun vectors in principal plane\n",
+        "gee:units": "deg",
+        "name": "solar_phase",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Local surface slope as derived from Digital Elevation Model (DEM) in\ndegrees\n",
+        "gee:units": "deg",
+        "name": "slope",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Local surface aspect 0 to 360 degrees clockwise from N",
+        "gee:units": "deg",
+        "name": "aspect",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Apparent local illumination factor based on DEM slope and aspect and\nto sun vector, 0 to 1\n",
+        "name": "cosine_i",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Fractional hours since UTC midnight",
+        "gee:units": "h",
+        "name": "utc_time",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Distance between the Earth and the Sun",
+        "gee:units": "AU",
+        "name": "earth_sun_distance",
+        "gsd": [
+          60
+        ]
+      }
+    ],
+    "gee:schema": [
+      {
+        "description": "Unique Orbit Identification Number",
+        "name": "ORBIT",
+        "type": "STRING"
+      },
+      {
+        "description": "Orbit Segment",
+        "name": "ORBIT_SEGMENT",
+        "type": "STRING"
+      },
+      {
+        "description": "Unique scene identification number",
+        "name": "SCENE",
+        "type": "STRING"
+      },
+      {
+        "description": "Solar Azimuth",
+        "name": "SOLAR_AZIMUTH",
+        "type": "STRING"
+      },
+      {
+        "description": "Solar Zenith",
+        "name": "SOLAR_ZENITH",
+        "type": "STRING"
+      },
+      {
+        "description": "An array of length 285, where the value at index i is the full width\nat half maximum setting for radiance band i.\n",
+        "name": "radiance_fwhm",
+        "type": "DOUBLE_LIST"
+      },
+      {
+        "description": "An array of length 285, where the value at index i is the wavelength\ncenter setting for radiance band i.\n",
+        "name": "radiance_wavelengths",
+        "type": "DOUBLE_LIST"
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "Emit Radiance",
+        "image_visualization": {
+          "band_vis": {
+            "bands": [
+              "radiance_1"
+            ],
+            "max": [
+              10
+            ],
+            "min": [
+              0
+            ]
+          }
+        },
+        "lookat": {
+          "lat": 32.04,
+          "lon": -100.24,
+          "zoom": 5
+        }
+      }
+    ],
+    "gsd": [
+      60
+    ]
+  },
+  "title": "EMIT L1B At-Sensor Calibrated Radiance and Geolocation Data 60 m",
+  "type": "Collection",
+  "version": "1",
+  "gee:status": "ready"
+}

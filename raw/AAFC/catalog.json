@@ -1,0 +1,30 @@
+{
+  "description": "Crop type datasets from\n[Agriculture and Agri-Food Canada (AAFC)](https://www.agr.gc.ca/).\n",
+  "id": "AAFC",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/AAFC/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/AAFC/AAFC_ACI.json",
+      "rel": "child",
+      "title": "AAFC_ACI",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "AAFC",
+  "type": "Catalog"
+}

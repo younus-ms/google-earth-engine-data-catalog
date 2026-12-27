@@ -1,0 +1,114 @@
+{
+  "description": "[OpenLandMap](https://OpenLandMap.org) datasets.\n",
+  "id": "OpenLandMap",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenLandMap/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenLandMap/OpenLandMap_CLM_CLM_LST_MOD11A2-DAYNIGHT_M_v01.json",
+      "rel": "child",
+      "title": "OpenLandMap_CLM_CLM_LST_MOD11A2-DAYNIGHT_M_v01",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenLandMap/OpenLandMap_CLM_CLM_LST_MOD11A2-DAY_M_v01.json",
+      "rel": "child",
+      "title": "OpenLandMap_CLM_CLM_LST_MOD11A2-DAY_M_v01",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenLandMap/OpenLandMap_CLM_CLM_LST_MOD11A2-DAY_SD_v01.json",
+      "rel": "child",
+      "title": "OpenLandMap_CLM_CLM_LST_MOD11A2-DAY_SD_v01",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenLandMap/OpenLandMap_CLM_CLM_PRECIPITATION_SM2RAIN_M_v01.json",
+      "rel": "child",
+      "title": "OpenLandMap_CLM_CLM_PRECIPITATION_SM2RAIN_M_v01",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenLandMap/OpenLandMap_PNV_PNV_BIOME-TYPE_BIOME00K_C_v01.json",
+      "rel": "child",
+      "title": "OpenLandMap_PNV_PNV_BIOME-TYPE_BIOME00K_C_v01",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenLandMap/OpenLandMap_PNV_PNV_FAPAR_PROBA-V_D_v01.json",
+      "rel": "child",
+      "title": "OpenLandMap_PNV_PNV_FAPAR_PROBA-V_D_v01",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenLandMap/OpenLandMap_SOL_SOL_BULKDENS-FINEEARTH_USDA-4A1H_M_v02.json",
+      "rel": "child",
+      "title": "OpenLandMap_SOL_SOL_BULKDENS-FINEEARTH_USDA-4A1H_M_v02",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenLandMap/OpenLandMap_SOL_SOL_CLAY-WFRACTION_USDA-3A1A1A_M_v02.json",
+      "rel": "child",
+      "title": "OpenLandMap_SOL_SOL_CLAY-WFRACTION_USDA-3A1A1A_M_v02",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenLandMap/OpenLandMap_SOL_SOL_GRTGROUP_USDA-SOILTAX-HAPLUDALFS_P_v01.json",
+      "rel": "child",
+      "title": "OpenLandMap_SOL_SOL_GRTGROUP_USDA-SOILTAX-HAPLUDALFS_P_v01",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenLandMap/OpenLandMap_SOL_SOL_GRTGROUP_USDA-SOILTAX_C_v01.json",
+      "rel": "child",
+      "title": "OpenLandMap_SOL_SOL_GRTGROUP_USDA-SOILTAX_C_v01",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenLandMap/OpenLandMap_SOL_SOL_ORGANIC-CARBON_USDA-6A1C_M_v02.json",
+      "rel": "child",
+      "title": "OpenLandMap_SOL_SOL_ORGANIC-CARBON_USDA-6A1C_M_v02",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenLandMap/OpenLandMap_SOL_SOL_PH-H2O_USDA-4C1A2A_M_v02.json",
+      "rel": "child",
+      "title": "OpenLandMap_SOL_SOL_PH-H2O_USDA-4C1A2A_M_v02",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenLandMap/OpenLandMap_SOL_SOL_SAND-WFRACTION_USDA-3A1A1A_M_v02.json",
+      "rel": "child",
+      "title": "OpenLandMap_SOL_SOL_SAND-WFRACTION_USDA-3A1A1A_M_v02",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenLandMap/OpenLandMap_SOL_SOL_TEXTURE-CLASS_USDA-TT_M_v02.json",
+      "rel": "child",
+      "title": "OpenLandMap_SOL_SOL_TEXTURE-CLASS_USDA-TT_M_v02",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenLandMap/OpenLandMap_SOL_SOL_WATERCONTENT-33KPA_USDA-4B1C_M_v01.json",
+      "rel": "child",
+      "title": "OpenLandMap_SOL_SOL_WATERCONTENT-33KPA_USDA-4B1C_M_v01",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "OpenLandMap",
+  "type": "Catalog"
+}

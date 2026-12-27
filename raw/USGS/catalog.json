@@ -1,0 +1,252 @@
+{
+  "description": "Datasets from the [U.S. Geological Survey (USGS)](https://www.usgs.gov/).\n",
+  "id": "USGS",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_GMTED2010.json",
+      "rel": "child",
+      "title": "USGS_GMTED2010",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_GMTED2010_FULL.json",
+      "rel": "child",
+      "title": "USGS_GMTED2010_FULL",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_GTOPO30.json",
+      "rel": "child",
+      "title": "USGS_GTOPO30",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_NED.json",
+      "rel": "child",
+      "title": "USGS_NED",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_NLCD.json",
+      "rel": "child",
+      "title": "USGS_NLCD",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_SRTMGL1_003.json",
+      "rel": "child",
+      "title": "USGS_SRTMGL1_003",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_3DEP_10m.json",
+      "rel": "child",
+      "title": "USGS_3DEP_10m",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_3DEP_10m_collection.json",
+      "rel": "child",
+      "title": "USGS_3DEP_10m_collection",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_3DEP_10m_metadata.json",
+      "rel": "child",
+      "title": "USGS_3DEP_10m_metadata",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_3DEP_1m.json",
+      "rel": "child",
+      "title": "USGS_3DEP_1m",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_GAP_AK_2001.json",
+      "rel": "child",
+      "title": "USGS_GAP_AK_2001",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_GAP_CONUS_2011.json",
+      "rel": "child",
+      "title": "USGS_GAP_CONUS_2011",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_GAP_HI_2001.json",
+      "rel": "child",
+      "title": "USGS_GAP_HI_2001",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_GAP_PAD-US_v20_designation.json",
+      "rel": "child",
+      "title": "USGS_GAP_PAD-US_v20_designation",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_GAP_PAD-US_v20_easement.json",
+      "rel": "child",
+      "title": "USGS_GAP_PAD-US_v20_easement",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_GAP_PAD-US_v20_fee.json",
+      "rel": "child",
+      "title": "USGS_GAP_PAD-US_v20_fee",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_GAP_PAD-US_v20_proclamation.json",
+      "rel": "child",
+      "title": "USGS_GAP_PAD-US_v20_proclamation",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_GAP_PR_2001.json",
+      "rel": "child",
+      "title": "USGS_GAP_PR_2001",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_GFSAD1000_V0.json",
+      "rel": "child",
+      "title": "USGS_GFSAD1000_V0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_GFSAD1000_V1.json",
+      "rel": "child",
+      "title": "USGS_GFSAD1000_V1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_LIMA_MOSAIC.json",
+      "rel": "child",
+      "title": "USGS_LIMA_MOSAIC",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_LIMA_SR.json",
+      "rel": "child",
+      "title": "USGS_LIMA_SR",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_LIMA_SR_METADATA.json",
+      "rel": "child",
+      "title": "USGS_LIMA_SR_METADATA",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_NLCD_RELEASES_2016_REL.json",
+      "rel": "child",
+      "title": "USGS_NLCD_RELEASES_2016_REL",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_NLCD_RELEASES_2019_REL_NLCD.json",
+      "rel": "child",
+      "title": "USGS_NLCD_RELEASES_2019_REL_NLCD",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_NLCD_RELEASES_2023_REL_RCMAP_V6_COVER.json",
+      "rel": "child",
+      "title": "USGS_NLCD_RELEASES_2023_REL_RCMAP_V6_COVER",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_NLCD_RELEASES_2023_REL_RCMAP_V6_TRENDS_YEAR.json",
+      "rel": "child",
+      "title": "USGS_NLCD_RELEASES_2023_REL_RCMAP_V6_TRENDS_YEAR",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_NLCD_RELEASES_2020_REL_NALCMS.json",
+      "rel": "child",
+      "title": "USGS_NLCD_RELEASES_2020_REL_NALCMS",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_NLCD_RELEASES_2021_REL_NLCD.json",
+      "rel": "child",
+      "title": "USGS_NLCD_RELEASES_2021_REL_NLCD",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_NLCD_RELEASES_2021_REL_TCC_v2021-4.json",
+      "rel": "child",
+      "title": "USGS_NLCD_RELEASES_2021_REL_TCC_v2021-4",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_NLCD_RELEASES_2023_REL_TCC_v2023-5.json",
+      "rel": "child",
+      "title": "USGS_NLCD_RELEASES_2023_REL_TCC_v2023-5",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_NLCD_RELEASES_2023_REL_RCMAP_V6_TRENDS.json",
+      "rel": "child",
+      "title": "USGS_NLCD_RELEASES_2023_REL_RCMAP_V6_TRENDS",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_WBD_2017_HUC02.json",
+      "rel": "child",
+      "title": "USGS_WBD_2017_HUC02",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_WBD_2017_HUC04.json",
+      "rel": "child",
+      "title": "USGS_WBD_2017_HUC04",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_WBD_2017_HUC06.json",
+      "rel": "child",
+      "title": "USGS_WBD_2017_HUC06",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_WBD_2017_HUC08.json",
+      "rel": "child",
+      "title": "USGS_WBD_2017_HUC08",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_WBD_2017_HUC10.json",
+      "rel": "child",
+      "title": "USGS_WBD_2017_HUC10",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_WBD_2017_HUC12.json",
+      "rel": "child",
+      "title": "USGS_WBD_2017_HUC12",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "USGS",
+  "type": "Catalog"
+}

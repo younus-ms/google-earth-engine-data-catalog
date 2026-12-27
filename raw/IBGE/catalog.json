@@ -1,0 +1,60 @@
+{
+  "description": "The Instituto Brasileiro de Geografia e Estat\u00edstica (IBGE) is the main provider\nof data and information about Brazil, meeting the needs of civil society and\ngovernment agencies.\n",
+  "id": "IBGE",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/IBGE/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/IBGE/IBGE_IMEDIATAS_V2025.json",
+      "rel": "child",
+      "title": "IBGE_IMEDIATAS_V2025",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/IBGE/IBGE_INTERMEDIARIAS_V2025.json",
+      "rel": "child",
+      "title": "IBGE_INTERMEDIARIAS_V2025",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/IBGE/IBGE_MUNICIPIOS_V2025.json",
+      "rel": "child",
+      "title": "IBGE_MUNICIPIOS_V2025",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/IBGE/IBGE_PAIS_V2025.json",
+      "rel": "child",
+      "title": "IBGE_PAIS_V2025",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/IBGE/IBGE_REGIOES_V2025.json",
+      "rel": "child",
+      "title": "IBGE_REGIOES_V2025",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/IBGE/IBGE_UF_V2025.json",
+      "rel": "child",
+      "title": "IBGE_UF_V2025",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "IBGE",
+  "type": "Catalog"
+}

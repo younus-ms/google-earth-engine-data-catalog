@@ -1,0 +1,192 @@
+{
+  "description": "[OpenET](https://openetdata.org) provides satellite-based data on the total amount of water that is transferred from the land surface to the atmosphere through the process of evapotranspiration (ET). OpenET uses proven, science-backed methods to produce ET data at the field scale (30m x 30m) using a multi-model ensemble approach, combining results from several independent, peer-reviewed ET models (METRIC, geeSEBAL, DisALEXI, SSEBop, PT-JPL, SIMS). Each model is rooted in decades of scientific research and uses inputs with satellite imagery, weather data, and land surface information.\n",
+  "gee:publisher": {
+    "contactDisplay": "support@openetdata.org",
+    "contactLink": "https://etdata.org/contact-us/",
+    "link": "https://etdata.org",
+    "type": "PUBLISHER"
+  },
+  "id": "OpenET",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenET/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenET/projects_openet_assets_ensemble_conus_gridmet_monthly_v2_1.json",
+      "rel": "child",
+      "title": "projects_openet_assets_ensemble_conus_gridmet_monthly_v2_1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenET/projects_openet_assets_disalexi_conus_gridmet_monthly_v2_1.json",
+      "rel": "child",
+      "title": "projects_openet_assets_disalexi_conus_gridmet_monthly_v2_1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenET/projects_openet_assets_eemetric_conus_gridmet_monthly_v2_1.json",
+      "rel": "child",
+      "title": "projects_openet_assets_eemetric_conus_gridmet_monthly_v2_1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenET/projects_openet_assets_geesebal_conus_gridmet_monthly_v2_1.json",
+      "rel": "child",
+      "title": "projects_openet_assets_geesebal_conus_gridmet_monthly_v2_1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenET/projects_openet_assets_ptjpl_conus_gridmet_monthly_v2_1.json",
+      "rel": "child",
+      "title": "projects_openet_assets_ptjpl_conus_gridmet_monthly_v2_1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenET/projects_openet_assets_sims_conus_gridmet_monthly_v2_1.json",
+      "rel": "child",
+      "title": "projects_openet_assets_sims_conus_gridmet_monthly_v2_1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenET/projects_openet_assets_ssebop_conus_gridmet_monthly_v2_1.json",
+      "rel": "child",
+      "title": "projects_openet_assets_ssebop_conus_gridmet_monthly_v2_1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenET/projects_openet_assets_ensemble_conus_gridmet_monthly_v2_0.json",
+      "rel": "child",
+      "title": "projects_openet_assets_ensemble_conus_gridmet_monthly_v2_0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenET/projects_openet_assets_disalexi_conus_gridmet_monthly_v2_0.json",
+      "rel": "child",
+      "title": "projects_openet_assets_disalexi_conus_gridmet_monthly_v2_0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenET/projects_openet_assets_eemetric_conus_gridmet_monthly_v2_0.json",
+      "rel": "child",
+      "title": "projects_openet_assets_eemetric_conus_gridmet_monthly_v2_0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenET/projects_openet_assets_geesebal_conus_gridmet_monthly_v2_0.json",
+      "rel": "child",
+      "title": "projects_openet_assets_geesebal_conus_gridmet_monthly_v2_0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenET/projects_openet_assets_ptjpl_conus_gridmet_monthly_v2_0.json",
+      "rel": "child",
+      "title": "projects_openet_assets_ptjpl_conus_gridmet_monthly_v2_0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenET/projects_openet_assets_sims_conus_gridmet_monthly_v2_0.json",
+      "rel": "child",
+      "title": "projects_openet_assets_sims_conus_gridmet_monthly_v2_0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenET/projects_openet_assets_ssebop_conus_gridmet_monthly_v2_0.json",
+      "rel": "child",
+      "title": "projects_openet_assets_ssebop_conus_gridmet_monthly_v2_0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenET/projects_openet_assets_ensemble_conus_gridmet_monthly_v2_0_pre2000.json",
+      "rel": "child",
+      "title": "projects_openet_assets_ensemble_conus_gridmet_monthly_v2_0_pre2000",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenET/projects_openet_assets_eemetric_conus_gridmet_monthly_v2_0_pre2000.json",
+      "rel": "child",
+      "title": "projects_openet_assets_eemetric_conus_gridmet_monthly_v2_0_pre2000",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenET/projects_openet_assets_geesebal_conus_gridmet_monthly_v2_0_pre2000.json",
+      "rel": "child",
+      "title": "projects_openet_assets_geesebal_conus_gridmet_monthly_v2_0_pre2000",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenET/projects_openet_assets_ptjpl_conus_gridmet_monthly_v2_0_pre2000.json",
+      "rel": "child",
+      "title": "projects_openet_assets_ptjpl_conus_gridmet_monthly_v2_0_pre2000",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenET/projects_openet_assets_sims_conus_gridmet_monthly_v2_0_pre2000.json",
+      "rel": "child",
+      "title": "projects_openet_assets_sims_conus_gridmet_monthly_v2_0_pre2000",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenET/projects_openet_assets_ssebop_conus_gridmet_monthly_v2_0_pre2000.json",
+      "rel": "child",
+      "title": "projects_openet_assets_ssebop_conus_gridmet_monthly_v2_0_pre2000",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenET/OpenET_ENSEMBLE_CONUS_GRIDMET_MONTHLY_v2_0.json",
+      "rel": "child",
+      "title": "OpenET_ENSEMBLE_CONUS_GRIDMET_MONTHLY_v2_0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenET/OpenET_DISALEXI_CONUS_GRIDMET_MONTHLY_v2_0.json",
+      "rel": "child",
+      "title": "OpenET_DISALEXI_CONUS_GRIDMET_MONTHLY_v2_0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenET/OpenET_EEMETRIC_CONUS_GRIDMET_MONTHLY_v2_0.json",
+      "rel": "child",
+      "title": "OpenET_EEMETRIC_CONUS_GRIDMET_MONTHLY_v2_0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenET/OpenET_GEESEBAL_CONUS_GRIDMET_MONTHLY_v2_0.json",
+      "rel": "child",
+      "title": "OpenET_GEESEBAL_CONUS_GRIDMET_MONTHLY_v2_0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenET/OpenET_PTJPL_CONUS_GRIDMET_MONTHLY_v2_0.json",
+      "rel": "child",
+      "title": "OpenET_PTJPL_CONUS_GRIDMET_MONTHLY_v2_0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenET/OpenET_SIMS_CONUS_GRIDMET_MONTHLY_v2_0.json",
+      "rel": "child",
+      "title": "OpenET_SIMS_CONUS_GRIDMET_MONTHLY_v2_0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenET/OpenET_SSEBOP_CONUS_GRIDMET_MONTHLY_v2_0.json",
+      "rel": "child",
+      "title": "OpenET_SSEBOP_CONUS_GRIDMET_MONTHLY_v2_0",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "OpenET",
+  "type": "Catalog"
+}

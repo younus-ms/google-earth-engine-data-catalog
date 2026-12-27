@@ -1,0 +1,42 @@
+{
+  "description": "Continuous Global Mangrove Dynamics (CGMD) is a suite of global mangrove datasets designed to support long-term monitoring of mangrove extent, canopy structure, degradation, recovery, and blue carbon dynamics.\n\nThe current release includes annual mangrove extent and fractional canopy cover datasets from 1984 to 2023, generated from long-term Landsat time series.",
+  "gee:publisher": {
+    "contactDisplay": "The Mangrove Lab",
+    "contactLink": "mailto:zzhang58@tulane.edu",
+    "link": "https://www.themangrovelab.com/",
+    "type": "PUBLISHER"
+  },
+  "id": "mangrovedatahub2",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/mangrovedatahub2/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/mangrovedatahub2/projects_mangrovedatahub2_assets_CGMD-AFCC30.json",
+      "rel": "child",
+      "title": "projects_mangrovedatahub2_assets_CGMD-AFCC30",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/mangrovedatahub2/projects_mangrovedatahub2_assets_CGMD-Extent30.json",
+      "rel": "child",
+      "title": "projects_mangrovedatahub2_assets_CGMD-Extent30",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "Continuous Global Mangrove Dynamics",
+  "type": "Catalog"
+}

@@ -1,0 +1,72 @@
+{
+  "description": "Nature Trace is a growing suite of geospatial layers from next-generation\nAI models developed by Google DeepMind and Google Research for\nunderstanding environments that can support nature.\n",
+  "gee:publisher": {
+    "contactDisplay": "nature-trace@google.com",
+    "contactLink": "mailto:nature-trace@google.com",
+    "link": "https://deepmind.google",
+    "type": "PUBLISHER"
+  },
+  "id": "nature-trace",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/nature-trace/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/nature-trace/projects_nature-trace_assets_forest_typology_natural_forest_2020_v1_0_collection.json",
+      "rel": "child",
+      "title": "projects_nature-trace_assets_forest_typology_natural_forest_2020_v1_0_collection",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/nature-trace/projects_nature-trace_assets_forest_typology_forest_typology_2020_v1_0_collection.json",
+      "rel": "child",
+      "title": "projects_nature-trace_assets_forest_typology_forest_typology_2020_v1_0_collection",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/nature-trace/projects_nature-trace_assets_farmscapes_england_v1_0.json",
+      "rel": "child",
+      "title": "projects_nature-trace_assets_farmscapes_england_v1_0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/nature-trace/projects_nature-trace_assets_farmscapes_england_v1_0_vectorised.json",
+      "rel": "child",
+      "title": "projects_nature-trace_assets_farmscapes_england_v1_0_vectorised",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/nature-trace/projects_nature-trace_assets_species_distribution_models_australia_mammals_v0.json",
+      "rel": "child",
+      "title": "projects_nature-trace_assets_species_distribution_models_australia_mammals_v0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/nature-trace/projects_nature-trace_assets_ghg_emit_mapl_emit_plumes_v1_0.json",
+      "rel": "child",
+      "title": "projects_nature-trace_assets_ghg_emit_mapl_emit_plumes_v1_0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/nature-trace/projects_nature-trace_assets_ghg_emit_mapl_emit_enhancements_v1_0.json",
+      "rel": "child",
+      "title": "projects_nature-trace_assets_ghg_emit_mapl_emit_enhancements_v1_0",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "Nature Trace",
+  "type": "Catalog"
+}

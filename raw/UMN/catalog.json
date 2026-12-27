@@ -1,0 +1,72 @@
+{
+  "description": "Datasets from the [Polar Geospatial Center (PGC)](https://www.pgc.umn.edu/)\nat the [University of Minnesota (UMN)](https://umn.edu/).\n",
+  "id": "UMN",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UMN/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UMN/UMN_PGC_ArcticDEM_V2_2m.json",
+      "rel": "child",
+      "title": "UMN_PGC_ArcticDEM_V2_2m",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UMN/UMN_PGC_ArcticDEM_V2_5m.json",
+      "rel": "child",
+      "title": "UMN_PGC_ArcticDEM_V2_5m",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UMN/UMN_PGC_ArcticDEM_V3_2m.json",
+      "rel": "child",
+      "title": "UMN_PGC_ArcticDEM_V3_2m",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UMN/UMN_PGC_ArcticDEM_V3_2m_mosaic.json",
+      "rel": "child",
+      "title": "UMN_PGC_ArcticDEM_V3_2m_mosaic",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UMN/UMN_PGC_ArcticDEM_V4_2m_mosaic.json",
+      "rel": "child",
+      "title": "UMN_PGC_ArcticDEM_V4_2m_mosaic",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UMN/UMN_PGC_REMA_V1_1_8m.json",
+      "rel": "child",
+      "title": "UMN_PGC_REMA_V1_1_8m",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UMN/UMN_PGC_REMA_V1_2m.json",
+      "rel": "child",
+      "title": "UMN_PGC_REMA_V1_2m",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UMN/UMN_PGC_REMA_V1_8m.json",
+      "rel": "child",
+      "title": "UMN_PGC_REMA_V1_8m",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "UMN",
+  "type": "Catalog"
+}

@@ -1,0 +1,42 @@
+{
+  "description": "The [Political administrative boundaries](https://www.geoboundaries.org/index.html) datasets.\n",
+  "id": "WM",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WM/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WM/WM_geoLab_geoBoundaries_600_ADM0.json",
+      "rel": "child",
+      "title": "WM_geoLab_geoBoundaries_600_ADM0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WM/WM_geoLab_geoBoundaries_600_ADM1.json",
+      "rel": "child",
+      "title": "WM_geoLab_geoBoundaries_600_ADM1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WM/WM_geoLab_geoBoundaries_600_ADM2.json",
+      "rel": "child",
+      "title": "WM_geoLab_geoBoundaries_600_ADM2",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "WM",
+  "type": "Catalog"
+}

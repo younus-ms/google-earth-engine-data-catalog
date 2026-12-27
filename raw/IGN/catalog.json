@@ -1,0 +1,30 @@
+{
+  "description": "Data from Institut national de l'information g\u00e9ographique et foresti\u00e8re (National Institute of Geographic and Forest Information, France).\n",
+  "id": "IGN",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/IGN/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/IGN/IGN_RGE_ALTI_1M_2_0.json",
+      "rel": "child",
+      "title": "IGN_RGE_ALTI_1M_2_0",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "IGN",
+  "type": "Catalog"
+}

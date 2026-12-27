@@ -1,0 +1,60 @@
+{
+  "description": "[HYbrid Coordinate Ocean Model (HYCOM)](https://hycom.org/) datasets from\n[National Ocean Partnership Program (NOPP)](https://nopp.org/).\n",
+  "id": "HYCOM",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/HYCOM/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/HYCOM/HYCOM_GLBu0_08_sea_surface_elevation.json",
+      "rel": "child",
+      "title": "HYCOM_GLBu0_08_sea_surface_elevation",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/HYCOM/HYCOM_GLBu0_08_sea_temp_salinity.json",
+      "rel": "child",
+      "title": "HYCOM_GLBu0_08_sea_temp_salinity",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/HYCOM/HYCOM_GLBu0_08_sea_water_velocity.json",
+      "rel": "child",
+      "title": "HYCOM_GLBu0_08_sea_water_velocity",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/HYCOM/HYCOM_sea_surface_elevation.json",
+      "rel": "child",
+      "title": "HYCOM_sea_surface_elevation",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/HYCOM/HYCOM_sea_temp_salinity.json",
+      "rel": "child",
+      "title": "HYCOM_sea_temp_salinity",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/HYCOM/HYCOM_sea_water_velocity.json",
+      "rel": "child",
+      "title": "HYCOM_sea_water_velocity",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "HYCOM",
+  "type": "Catalog"
+}

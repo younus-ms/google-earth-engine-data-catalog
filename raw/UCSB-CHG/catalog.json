@@ -1,0 +1,42 @@
+{
+  "description": "[Climate Hazards Center InfraRed Precipitation With Station data (CHIRPS)](https://chc.ucsb.edu/data/chirps)\ndatasets.\n",
+  "id": "UCSB-CHG",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UCSB-CHG/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UCSB-CHG/UCSB-CHG_CHIRPS_DAILY.json",
+      "rel": "child",
+      "title": "UCSB-CHG_CHIRPS_DAILY",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UCSB-CHG/UCSB-CHG_CHIRPS_PENTAD.json",
+      "rel": "child",
+      "title": "UCSB-CHG_CHIRPS_PENTAD",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UCSB-CHG/UCSB-CHG_CHIRTS_DAILY.json",
+      "rel": "child",
+      "title": "UCSB-CHG_CHIRTS_DAILY",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "UCSB-CHG",
+  "type": "Catalog"
+}

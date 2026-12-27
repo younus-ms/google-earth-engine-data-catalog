@@ -1,0 +1,299 @@
+{
+  "description": "The World Database on Protected Areas (WDPA) is the\nmost up-to-date and complete source of information on protected\nareas, updated monthly with submissions from governments, non-governmental\norganizations, landowners, and communities. It is managed by\nthe United Nations Environment Programme's World Conservation\nMonitoring Centre (UNEP-WCMC) with support from IUCN and its\nWorld Commission on Protected Areas (WCPA).\n\n**WDPA User Manual.** For details including methodologies,standards, data\nproviders, metadata field definitions and descriptions, refer\nto the [WDPA User Manual](https://pp-import-production.s3.amazonaws.com/WDPA_Manual_1_5.pdf).\n\nThe WDPA has two feature classes with associated spatial\nand tabular data on more than 200k protected areas. About 91%\ncontain polygon boundaries, with the remaining only as points,\nrepresenting the center of the protected area as much as possible.\n\n**Asset Naming Conventions.** WCMC updates the WDPA on a\nmonthly basis. The most recent version is always available as\nWCMC/WDPA/current/polygons and WCMC/WDPA/current/points. Historical\nversions, starting with July 2017, are available in the format\nWCMC/WDPA/YYYYMM/polygons and WCMC/WDPA/YYYYMM/points.\n\nPlease see the [WDPA User Manual](https://pp-import-production.s3.amazonaws.com/WDPA_Manual_1_5.pdf)\nfor additional details on the field list.\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -90,
+          180,
+          90
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2017-07-01T00:00:00Z",
+          "2030-01-01T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "ecosystems",
+    "oceans"
+  ],
+  "gee:terms_of_use": "Please visit the [full terms and conditions page](https://www.protectedplanet.net/c/terms-and-conditions)\nof Protected Planet. Select highlights below:\n\n**No Commercial Use.** Neither (a) the WDPA Materials nor (b) any work\nderived from or based upon the WDPA Materials (\\\"Derivative Works\\\")\nmay be put to Commercial Use without the prior written permission\nof UNEP-WCMC. \\\"Commercial Use\\\" means a) any use by, on behalf\nof, or to inform or assist the activities of, a commercial entity\n(an entity that operates 'for profit') or b) use by any individual\nor non-profit entity for the purposes of revenue generation.\n\n**Disclaimer.** The designations of geographical entities\nin any Data Set do not imply the expression of any view or opinion\nwhatsoever on the part of UNEP or WCMC concerning the legal status\nof any country, territory, or area, or of its authorities, or\nconcerning the delimitation of its frontiers or boundaries.\n\n**Attribution.** You must ensure that the citation is always\nclearly reproduced in any publication or analysis involving the\nWDPA Materials in any derived form or format.\n",
+  "gee:type": "table",
+  "gee:unusual_terms_of_use": true,
+  "id": "WCMC/WDPA/current/polygons",
+  "keywords": [
+    "boundaries",
+    "ecosystems",
+    "iucn",
+    "mpa",
+    "oceans",
+    "protected",
+    "table",
+    "wcmc",
+    "wdpa"
+  ],
+  "license": "proprietary",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WCMC/WCMC_WDPA_current_polygons.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WCMC/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/WCMC/WCMC_WDPA_current_polygons",
+      "rel": "related",
+      "title": "Run the example for WCMC/WDPA/current/polygons in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/WCMC/WCMC_WDPA_current_polygons_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/WCMC_WDPA_current_polygons#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/WCMC/WCMC_WDPA_current_polygons_FeatureView",
+      "rel": "related",
+      "title": "Run the example for WCMC/WDPA/current/polygons in the Earth Engine Code Editor",
+      "type": "text/html"
+    }
+  ],
+  "providers": [
+    {
+      "name": "UN Environment World Conservation Monitoring Centre (UNEP-WCMC) / Protected Planet",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://www.protectedplanet.net/"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/WCMC_WDPA_current_polygons"
+    }
+  ],
+  "sci:citation": "UNEP-WCMC and IUCN (year), Protected Planet: The World Database\non Protected Areas (WDPA) [On-line], [insert month/year of the\nversion used], Cambridge, UK: UNEP-WCMC and IUCN Available at:\nwww.protectedplanet.net.\n",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "gee:feature_view_ingestion_params": {
+      "max_features_per_tile": 16000,
+      "prerender_tiles": true,
+      "thinning_ranking": [
+        "REP_AREA DESC"
+      ],
+      "thinning_strategy": "HIGHER_DENSITY",
+      "z_order_ranking": [
+        "REP_AREA DESC"
+      ]
+    },
+    "gee:schema": [
+      {
+        "description": "Unique identifier for a protected area (PA), assigned by UNEP-WCMC.",
+        "name": "WDPAID",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Unique identifier for parcels or zones within a PA, assigned by UNEP-WCMC.",
+        "name": "WDPA_PID",
+        "type": "STRING"
+      },
+      {
+        "description": "PA definition. Whether this site meets the IUCN\nand/or CBD definition of a PA: 1=yes, 0=no (currently stored\noutside WDPA).\n",
+        "name": "PA_DEF",
+        "type": "STRING"
+      },
+      {
+        "description": "Name of the PA as provided by the data provider.",
+        "name": "NAME",
+        "type": "STRING"
+      },
+      {
+        "description": "Name of the PA in the original language.",
+        "name": "ORIG_NAME",
+        "type": "STRING"
+      },
+      {
+        "description": "Designation of the PA in the native language.",
+        "name": "DESIG",
+        "type": "STRING"
+      },
+      {
+        "description": "Designation of the PA in English. Allowed values\nfor international-level designations: Ramsar Site, Wetland\nof International Importance; UNESCO-MAB Biosphere Reserve;\nor World Heritage Site. Allowed values for regional-level designations:\nBaltic Sea Protected Area (HELCOM), Specially Protected Area\n(Cartagena Convention), Marine Protected Area (CCAMLR), Marine\nProtected Area (OSPAR), Site of Community Importance (Habitats\nDirective), Special Protection Area (Birds Directive), or Specially\nProtected Areas of Mediterranean Importance (Barcelona Convention).\nNo fixed values for PAs designated at a national level.\n",
+        "name": "DESIG_ENG",
+        "type": "STRING"
+      },
+      {
+        "description": "Designation type, one of: national, regional, international, or not applicable",
+        "name": "DESIG_TYPE",
+        "type": "STRING"
+      },
+      {
+        "description": "IUCN management category, one of: Ia (strict nature\nreserve), Ib (wilderness area), II (national park), III (natural\nmonument or feature), IV (habitat/species management area),\nV (protected landscape/seascape), VI (PA with sustainable use\nof natural resources), not applicable, not assigned, or not\nreported.\n",
+        "name": "IUCN_CAT",
+        "type": "STRING"
+      },
+      {
+        "description": "International criteria, assigned by UNEP-WCMC. For World Heritage and Ramsar sites only.",
+        "name": "INT_CRIT",
+        "type": "STRING"
+      },
+      {
+        "description": "This field describes whether a PA falls totally\nor partially within the marine environment, one of: 0 (100%\nterrestrial PA), 1 (coastal: marine and terrestrial PA), or\n2 (100% marine PA).\n",
+        "name": "MARINE",
+        "type": "STRING"
+      },
+      {
+        "description": "Marine area in square kilometers provided by the data provider.",
+        "name": "REP_M_AREA",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "The total PA extent, including both marine (if applicable)\nand terrestrial areas, in square kilometers provided by data\nprovider as specified in the legal text for the site.\n",
+        "name": "REP_AREA",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "No take means that the taking of living or dead\nnatural resources, inclusive of all methods of fishing, extraction,\ndumping, dredging and construction, is strictly prohibited\nin all or part of a marine PA. This is only applicable to PAs\nwhere the field marine = 1 or 2. One of: all, part, none, not\nreported, or not applicable (if MARINE field = 0).\n",
+        "name": "NO_TAKE",
+        "type": "STRING"
+      },
+      {
+        "description": "Area of the marine no-take area in square kilometers.",
+        "name": "NO_TK_AREA",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Status of a PA, one of: proposed, inscribed, adopted, designated, or established.",
+        "name": "STATUS",
+        "type": "STRING"
+      },
+      {
+        "description": "Year of enactment of status in the STATUS field.",
+        "name": "STATUS_YR",
+        "type": "INT"
+      },
+      {
+        "description": "Description of the decision-making structure of\na PA. One of: federal or national ministry or agency, sub-national\nministry or agency, government-delegated management, transboundary\ngovernance, collaborative governance, joint governance, individual\nlandowners, non-profit organizations, for-profit organizations,\nindigenous peoples, local communities, or not reported.\n",
+        "name": "GOV_TYPE",
+        "type": "STRING"
+      },
+      {
+        "description": "Ownership type, one of: state, communal, individual\nlandowners, for-profit organizations, non-profit organizations,\njoint ownership, multiple ownership, contested, or not Reported.\n",
+        "name": "OWN_TYPE",
+        "type": "STRING"
+      },
+      {
+        "description": "Management authority. Agency, organization, individual or group that manages the PA.",
+        "name": "MANG_AUTH",
+        "type": "STRING"
+      },
+      {
+        "description": "Link or reference to the PAs management plan.",
+        "name": "MANG_PLAN",
+        "type": "STRING"
+      },
+      {
+        "description": "Verification status, assigned by UNEP-WCMC. One\nof: state verified, expert verified, not reported (for unverified\ndata that was already in the WDPA prior to the inclusion of\nthe ''Verification'' field).\n",
+        "name": "VERIF",
+        "type": "STRING"
+      },
+      {
+        "description": "Metadata ID, assigned by UNEP-WCMC. Link to WDPA source table.",
+        "name": "METADATAID",
+        "type": "INT"
+      },
+      {
+        "description": "Sub-national location. [ISO 3166-2 sub-national\ncode](https://en.wikipedia.org/wiki/ISO_3166-2) where the PA\nis located. If the PA is in more than one state, province,\nregion etc., multiple ISO-3166-2 codes can be listed separated\nby a comma and space.\n",
+        "name": "SUB_LOC",
+        "type": "STRING"
+      },
+      {
+        "description": "Parent ISO3 code. [ISO 3166-3 character code](https://en.wikipedia.org/wiki/ISO_3166-3)\nof country where the PA is located.\n",
+        "name": "PARENT_ISO",
+        "type": "STRING"
+      },
+      {
+        "description": "ISO3 Code. [ISO 3166-3 character code](https://en.wikipedia.org/wiki/ISO_3166-3)\nof the country or territory where the PA is located.\n",
+        "name": "ISO3",
+        "type": "STRING"
+      },
+      {
+        "description": "Protected area total extent, including both marine\n(if applicable) and terrestrial areas, in square kilometers calculated\nby UNEP-WCMC projecting the protected area polygon in the standard\nMollweide projection and using GIS software tools.\n",
+        "name": "GIS_AREA",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Protected area marine extent in square kilometers\ncalculated by UNEP-WCMC projecting the protected area polygon\nin the standard Mollweide projection and using GIS software tools.\n",
+        "name": "GIS_M_AREA",
+        "type": "DOUBLE"
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "Protected Area Extent",
+        "lookat": {
+          "lat": -9.8,
+          "lon": 124.45,
+          "zoom": 2
+        },
+        "polygon_visualization": {
+          "property_name": "REP_AREA",
+          "property_vis": {
+            "max": [
+              1550000
+            ],
+            "min": [
+              0
+            ],
+            "palette": [
+              "2ed033",
+              "5aff05",
+              "67b9ff",
+              "5844ff",
+              "0a7618",
+              "2c05ff"
+            ]
+          }
+        }
+      },
+      {
+        "display_name": "Protected Area Extent",
+        "visualize_as": "FeatureView"
+      }
+    ]
+  },
+  "title": "WDPA: World Database on Protected Areas (polygons)",
+  "type": "Collection",
+  "version": "June 2020",
+  "gee:status": "ready"
+}

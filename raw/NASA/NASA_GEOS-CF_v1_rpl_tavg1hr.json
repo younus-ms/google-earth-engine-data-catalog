@@ -1,0 +1,1231 @@
+{
+  "description": "This dataset contains meteorological replay (rpl) of time-average one hour\ndata (tavg1hr). It is built by merging the original GEOS-CF collections\nchm_tavg_1hr_g1440x721_v1, met_tavg_1hr_g1440x721_x1, and\nxgc_tavg_1hr_g1440x721_x1.\nThe Goddard Earth Observing System Composition Forecast (GEOS-CF) system is\na global constituent prediction system from NASA's [Global Modeling and Assimilation Office (GMAO)](https://gmao.gsfc.nasa.gov/).\n\nGEOS-CF offers a new tool for atmospheric chemistry research, with the goal\nto supplement NASA's broad range of space-based and in-situ observations.\nGEOS-CF expands on the GEOS weather and aerosol modeling system by\nintroducing the [GEOS-Chem](http://wiki.seas.harvard.edu/geos-chem/)\nchemistry module to provide hindcasts and 5-days forecasts of atmospheric\nconstituents including ozone (O<sub>3</sub>), carbon monoxide (CO), nitrogen dioxide\n(NO<sub>2</sub>), sulfur dioxide (SO<sub>2</sub>), and fine particulate matter (PM<sub>2.5</sub>). The\nchemistry module integrated in GEOS-CF is identical to the offline GEOS-Chem\nmodel and readily benefits from the innovations provided by the GEOS-Chem\ncommunity. Model outputs are provided on a 0.25\u00b0 latitude-longitude grid.\nPlease refer to the [GEOS-CF Product Page](https://gmao.gsfc.nasa.gov/gmao-products/geos-cf/) for more details.\n\n[Evaluation of GEOS-CF](https://doi.org/10.1029/2020MS002413) against satellite, ozonesonde, and surface\nobservations for years 2018\u20132019 shows realistic simulated\nconcentrations of O<sub>3</sub>, NO<sub>2</sub>, and CO, with normalized mean biases of \u22120.1\nto 0.3, normalized root mean square errors between 0.1\u20130.4, and\ncorrelations between 0.3\u20130.8. Comparisons against surface observations\nhighlight the successful representation of air pollutants in many regions of\nthe world and during all seasons, yet also highlight current limitations,\nsuch as a global high bias in SO<sub>2</sub> and an overprediction of summertime O<sub>3</sub>\nover the Southeast United States.\nGEOS-CF v1 generally overestimates aerosols by 20%\u201350% due to known\nissues in GEOS-Chem v12.0.1 that have been addressed in later versions. The\n5-days forecasts have skill scores comparable to the 1-day hindcast. Model\nskills can be improved significantly by applying a bias-correction to the\nsurface model output using a machine-learning approach.\n\n**Please Note:** A new version of GEOS-CF, v2, was released in January 2026. The updates \nto the GEOS-CF system include updates to the GEOS atmospheric general \ncirculation model and the GEOS-Chem chemical model, replaying meteorology \nto [GEOS IT](https://gmao.gsfc.nasa.gov/gmao-products/geos-it/), direct assimilation of stratospheric profiles and column ozone, \nand updates to the anthropogenic emission source. Many of the same products \nare available, and some new products have been added, but other products have \nbeen discontinued. Furthermore, GEOS-CF v2 data will not be back-processed to\ncover the same period as GEOS-CF v1. For this reason, we consider GEOS-CF v2 \nto be a continuation and supplement to the GEOS-CF v data record, but not a \nreplacement for GEOS-CF v1 data. Please see the [GEOS-CF system description](https://gmao.gsfc.nasa.gov/gmao-products/geos-cf/system-description_geos-cf/) \nfor a summary of the updates, and consider the \n[preliminary GEOS-CF v2 evaluation results](https://gmao.gsfc.nasa.gov/science-snapshots/improved-atmospheric-composition-forecasting-in-geos-cf-version-2/) \nwhen deciding which version to use in your analysis.\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -90,
+          180,
+          90
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2018-01-01T00:00:00Z",
+          "2026-01-02T11:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "atmosphere"
+  ],
+  "gee:terms_of_use": "Unless otherwise noted, all NASA-produced data may be used for any purpose\nwithout prior permission. For more information and exceptions visit the\n[NASA Data & Information Policy page](https://earthdata.nasa.gov/collaborate/open-data-services-and-software/data-information-policy).\n",
+  "gee:type": "image_collection",
+  "id": "NASA/GEOS-CF/v1/rpl/tavg1hr",
+  "keywords": [
+    "atmosphere",
+    "composition",
+    "forecast",
+    "geos",
+    "gmao",
+    "nasa"
+  ],
+  "license": "proprietary",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NASA/NASA_GEOS-CF_v1_rpl_tavg1hr.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NASA/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/NASA/NASA_GEOS-CF_v1_rpl_tavg1hr",
+      "rel": "related",
+      "title": "Run the example for NASA/GEOS-CF/v1/rpl/tavg1hr in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/NASA/NASA_GEOS-CF_v1_rpl_tavg1hr_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/NASA_GEOS-CF_v1_rpl_tavg1hr#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    }
+  ],
+  "providers": [
+    {
+      "name": "NASA / GMAO",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://gmao.gsfc.nasa.gov/gmao-products/geos-cf/"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_GEOS-CF_v1_rpl_tavg1hr"
+    }
+  ],
+  "sci:citation": "Keller, C. A., Knowland, K. E., Duncan, B. N., Liu, J., Anderson, D. C.,\nDas, S., ... & Pawson, S. (2021). Description of the NASA GEOS composition\nforecast modeling system GEOS-CF v1. 0. Journal of Advances in Modeling\nEarth Systems, 13(4), e2020MS002413.\n[doi:10.1029/2020MS002413](https://doi.org/10.1029/2020MS002413)\n",
+  "sci:doi": "10.1029/2020MS002413",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "eo:bands": [
+      {
+        "description": "Acetone (CH3C(O)CH3, MW = 58.08 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "ACET",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Acetaldehyde (CH3CHO, MW = 44.05 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "ALD2",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Lumped >= C4 Alkanes (MW = 58.12 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "ALK4",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Black carbon optical depth at 550nm",
+        "name": "AOD550_BC",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Cloud optical depth",
+        "name": "AOD550_CLOUD",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Dust bin1 optical depth at 550nm",
+        "name": "AOD550_DST1",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Dust bin2 optical depth at 550nm",
+        "name": "AOD550_DST2",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Dust bin3 optical depth at 550nm",
+        "name": "AOD550_DST3",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Dust bin4 optical depth at 550nm",
+        "name": "AOD550_DST4",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Dust bin5 optical depth at 550nm",
+        "name": "AOD550_DST5",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Dust bin6 optical depth at 550nm",
+        "name": "AOD550_DST6",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Dust bin7 optical depth at 550nm",
+        "name": "AOD550_DST7",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Dust optical depth at 550nm",
+        "name": "AOD550_DUST",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Organic carbon optical depth at 550nm",
+        "name": "AOD550_OC",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Accumulation mode sea salt optical depth at 550nm",
+        "name": "AOD550_SALA",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Coarse mode sea salt optical depth at 550nm",
+        "name": "AOD550_SALC",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Sulfate optical depth at 550nm",
+        "name": "AOD550_SULFATE",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Hydrophilic black carbon aerosol (MW = 12.01 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "BCPI",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Hydrophobic black carbon aerosol (MW = 12.01 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "BCPO",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Benzene (C6H6, MW = 78.11 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "BENZ",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Ethane (C2H6, MW = 30.07 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "C2H6",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Propane (C3H8, MW = 44.10 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "C3H8",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Methane (CH4, MW = 16.00 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "CH4",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Total cloud area fraction",
+        "name": "CLDTT",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Carbon monoxide (CO, MW = 28.00 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "CO",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Hydrophilic black carbon aerosol (MW = 12.01 g mol-1) dry deposition flux",
+        "gee:units": "molec cm-2 s-1",
+        "name": "DRYDEPFLX_BCPI",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Hydrophobic black carbon aerosol (MW = 12.01 g mol-1) dry deposition flux",
+        "gee:units": "molec cm-2 s-1",
+        "name": "DRYDEPFLX_BCPO",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Dust aerosol, Reff = 0.7 microns (MW = 29.00 g mol-1) dry deposition flux",
+        "gee:units": "molec cm-2 s-1",
+        "name": "DRYDEPFLX_DST1",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Dust aerosol, Reff = 1.4 microns (MW = 29.00 g mol-1) dry deposition flux",
+        "gee:units": "molec cm-2 s-1",
+        "name": "DRYDEPFLX_DST2",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Dust aerosol, Reff = 2.4 microns (MW = 29.00 g mol-1) dry deposition flux",
+        "gee:units": "molec cm-2 s-1",
+        "name": "DRYDEPFLX_DST3",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Dust aerosol, Reff = 4.5 microns (MW = 29.00 g mol-1) dry deposition flux",
+        "gee:units": "molec cm-2 s-1",
+        "name": "DRYDEPFLX_DST4",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Formaldehyde (CH2O, MW = 30.00 g mol-1) dry deposition flux",
+        "gee:units": "molec cm-2 s-1",
+        "name": "DRYDEPFLX_HCHO",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Nitric acid (HNO3, MW = 63.00 g mol-1) dry deposition flux",
+        "gee:units": "molec cm-2 s-1",
+        "name": "DRYDEPFLX_HNO3",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Ammonia (NH3, MW = 17.00 g mol-1) dry deposition flux",
+        "gee:units": "molec cm-2 s-1",
+        "name": "DRYDEPFLX_NH3",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Ammonium (NH4, MW = 18.00 g mol-1) dry deposition flux",
+        "gee:units": "molec cm-2 s-1",
+        "name": "DRYDEPFLX_NH4",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Inorganic nitrates (MW = 62.00 g mol-1) dry deposition flux",
+        "gee:units": "molec cm-2 s-1",
+        "name": "DRYDEPFLX_NIT",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Nitrogen dioxide (NO2, MW = 46.00 g mol-1) dry deposition flux",
+        "gee:units": "molec cm-2 s-1",
+        "name": "DRYDEPFLX_NO2",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Ozone (O3, MW = 48.00 g mol-1) dry deposition flux",
+        "gee:units": "molec cm-2 s-1",
+        "name": "DRYDEPFLX_O3",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Hydrophilic organic carbon aerosol (MW = 12.01 g mol-1) dry deposition flux",
+        "gee:units": "molec cm-2 s-1",
+        "name": "DRYDEPFLX_OCPI",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Hydrophobic organic carbon aerosol (MW = 12.01 g mol-1) dry deposition flux",
+        "gee:units": "molec cm-2 s-1",
+        "name": "DRYDEPFLX_OCPO",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Fine (0.01-0.05 microns) sea salt aerosol (MW = 31.40 g mol-1) dry deposition flux",
+        "gee:units": "molec cm-2 s-1",
+        "name": "DRYDEPFLX_SALA",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Coarse (0.5-8 microns) sea salt aerosol (MW = 31.40 g mol-1) dry deposition flux",
+        "gee:units": "molec cm-2 s-1",
+        "name": "DRYDEPFLX_SALC",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Dust aerosol, Reff = 0.7 microns (MW = 29.00 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "DST1",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Dust aerosol, Reff = 1.4 microns (MW = 29.00 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "DST2",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Dust aerosol, Reff = 2.4 microns (MW = 29.00 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "DST3",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Dust aerosol, Reff = 4.5 microns (MW = 29.00 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "DST4",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Ethanol (C2H5OH, MW = 46.07 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "EOH",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Hydrogen peroxide (H2O2, MW = 34.00 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "H2O2",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Formaldehyde (CH2O, MW = 30.00 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "HCHO",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Nitric acid (HNO3, MW = 63.00 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "HNO3",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Peroxynitric acid (HNO4, MW = 79.00 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "HNO4",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Isoprene (CH2=C(CH3)CH=CH2, MW = 68.12 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "ISOP",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Methacrolein (CH2=C(CH3)CHO, MW = 70.00 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "MACR",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Methyl Ethyl Ketone (RC(O)R, MW = 72.11 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "MEK",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Methyl vinyl ketone (CH2=CHC(=O)CH3, MW = 70.00 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "MVK",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Dinitrogen pentoxide (N2O5, MW = 108.00 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "N2O5",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Ammonia (NH3, MW = 17.00 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "NH3",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Ammonium (NH4, MW = 18.00 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "NH4",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Inorganic nitrates (MW = 62.00 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "NIT",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Nitrogen oxide (NO, MW = 30.00 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "NO",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Nitrogen dioxide (NO2, MW = 46.00 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "NO2",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Reactive nitrogen = NO NO2 HNO3 HNO4 HONO 2xN2O5 PAN OrganicNitrates AerosolNitrates",
+        "gee:units": "Mol fraction",
+        "name": "NOy",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Ozone (O3, MW = 48.00 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "O3",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Hydrophilic organic carbon aerosol (MW = 12.01 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "OCPI",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Hydrophobic organic carbon aerosol (MW = 12.01 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "OCPO",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Peroxyacetyl nitrate (CH3C(O)OONO2, MW = 121.00 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "PAN",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Surface geopotential height",
+        "gee:units": "m^2 s-2",
+        "name": "PHIS",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Particulate matter with diameter below 2.5 um RH 35",
+        "gee:units": "ug m-3",
+        "name": "PM25_RH35_GCC",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Total reconstructed PM2.5 RH 35",
+        "gee:units": "kg/m^3",
+        "name": "PM25_RH35_GOCART",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Black carbon particulate matter with diameter below 2.5 um RH 35",
+        "gee:units": "ug m-3",
+        "name": "PM25bc_RH35_GCC",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Dust particulate matter with diameter below 2.5 um RH 35",
+        "gee:units": "ug m-3",
+        "name": "PM25du_RH35_GCC",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Nitrate particulate matter with diameter below 2.5 um RH 35",
+        "gee:units": "ug m-3",
+        "name": "PM25ni_RH35_GCC",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Organic carbon particulate matter with diameter below 2.5 um RH 35",
+        "gee:units": "ug m-3",
+        "name": "PM25oc_RH35_GCC",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Secondary organic aerosol particulate matter with diameter below 2.5 um RH 35",
+        "gee:units": "ug m-3",
+        "name": "PM25soa_RH35_GCC",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Seasalt particulate matter with diameter below 2.5 um RH 35",
+        "gee:units": "ug m-3",
+        "name": "PM25ss_RH35_GCC",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Sulfate particulate matter with diameter below 2.5 um RH 35",
+        "gee:units": "ug m-3",
+        "name": "PM25su_RH35_GCC",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Lumped >= C3 alkenes (C3H6, MW = 42.08 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "PRPE",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Surface pressure",
+        "gee:units": "Pa",
+        "name": "PS",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Specific humidity",
+        "gee:units": "Mass fraction",
+        "name": "Q",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "10-meter specific humidity",
+        "gee:units": "Mass fraction",
+        "name": "Q10M",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "2-meter specific humidity",
+        "gee:units": "Mass fraction",
+        "name": "Q2M",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Lumped aldehyde >= C3 (CH3CH2CHO, MW = 58.00 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "RCHO",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Relative humidity after moist",
+        "name": "RH",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Fine (0.01-0.05 microns) sea salt aerosol (MW = 31.40 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "SALA",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Coarse (0.5-8 microns) sea salt aerosol (MW = 31.40 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "SALC",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Sea level pressure",
+        "gee:units": "Pa",
+        "name": "SLP",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Sulfur dioxide (SO2, MW = 64.00 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "SO2",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "SOA Precursor - lumped species for simplified SOA parameterization (MW = 150.00 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "SOAP",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "SOA Simple - simplified non-volatile SOA parameterization (MW = 150.00 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "SOAS",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Air temperature",
+        "gee:units": "K",
+        "name": "T",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "10-meter air temperature",
+        "gee:units": "K",
+        "name": "T10M",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "2-meter air temperature",
+        "gee:units": "K",
+        "name": "T2M",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Toluene (C7H8, MW = 92.14 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "TOLU",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Bromine monoxide (BrO, MW = 96.00 g mol-1) total column density",
+        "gee:units": "1.0e15 molec cm-2",
+        "name": "TOTCOL_BrO",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Carbon monoxide (CO, MW = 28.00 g mol-1) total column density",
+        "gee:units": "1.0e15 molec cm-2",
+        "name": "TOTCOL_CO",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Formaldehyde (CH2O, MW = 30.00 g mol-1) total column density",
+        "gee:units": "1.0e15 molec cm-2",
+        "name": "TOTCOL_HCHO",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Iodine monoxide (IO, MW = 143.00 g mol-1) total column density",
+        "gee:units": "1.0e15 molec cm-2",
+        "name": "TOTCOL_IO",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Nitrogen dioxide (NO2, MW = 46.00 g mol-1) total column density",
+        "gee:units": "1.0e15 molec cm-2",
+        "name": "TOTCOL_NO2",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Ozone (O3, MW = 48.00 g mol-1) total column density",
+        "gee:units": "Dobson",
+        "name": "TOTCOL_O3",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Sulfur dioxide (SO2, MW = 64.00 g mol-1) total column density",
+        "gee:units": "1.0e15 molec cm-2",
+        "name": "TOTCOL_SO2",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Total precipitation",
+        "gee:units": "kg/m^2/s",
+        "name": "TPREC",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Bromine monoxide (BrO, MW = 96.00 g mol-1) tropospheric column density",
+        "gee:units": "1.0e15 molec cm-2",
+        "name": "TROPCOL_BrO",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Carbon monoxide (CO, MW = 28.00 g mol-1) tropospheric column density",
+        "gee:units": "1.0e15 molec cm-2",
+        "name": "TROPCOL_CO",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Formaldehyde (CH2O, MW = 30.00 g mol-1) tropospheric column density",
+        "gee:units": "1.0e15 molec cm-2",
+        "name": "TROPCOL_HCHO",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Iodine monoxide (IO, MW = 143.00 g mol-1) tropospheric column density",
+        "gee:units": "1.0e15 molec cm-2",
+        "name": "TROPCOL_IO",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Nitrogen dioxide (NO2, MW = 46.00 g mol-1) tropospheric column density",
+        "gee:units": "1.0e15 molec cm-2",
+        "name": "TROPCOL_NO2",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Ozone (O3, MW = 48.00 g mol-1) tropospheric column density",
+        "gee:units": "Dobson",
+        "name": "TROPCOL_O3",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Sulfur dioxide (SO2, MW = 64.00 g mol-1) tropospheric column density",
+        "gee:units": "1.0e15 molec cm-2",
+        "name": "TROPCOL_SO2",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Tropopause pressure based on blended estimate",
+        "gee:units": "Pa",
+        "name": "TROPPB",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Surface skin temperature",
+        "gee:units": "K",
+        "name": "TS",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Eastward wind",
+        "gee:units": "m/s",
+        "name": "U",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "10-meter eastward wind",
+        "gee:units": "m/s",
+        "name": "U10M",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "2-meter eastward wind",
+        "gee:units": "m/s",
+        "name": "U2M",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Northward wind",
+        "gee:units": "m/s",
+        "name": "V",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "10-meter northward wind",
+        "gee:units": "m/s",
+        "name": "V10M",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "2-meter northward wind",
+        "gee:units": "m/s",
+        "name": "V2M",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Hydrophilic black carbon aerosol (MW = 12.01 g mol-1) vertical integrated loss due to wet scavenging",
+        "gee:units": "kg/m^2/s",
+        "name": "WETDEPFLX_BCPI",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Hydrophobic black carbon aerosol (MW = 12.01 g mol-1) vertical integrated loss due to wet scavenging",
+        "gee:units": "kg/m^2/s",
+        "name": "WETDEPFLX_BCPO",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Dust aerosol, Reff = 0.7 microns (MW = 29.00 g mol-1) vertical integrated loss due to wet scavenging",
+        "gee:units": "kg/m^2/s",
+        "name": "WETDEPFLX_DST1",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Dust aerosol, Reff = 1.4 microns (MW = 29.00 g mol-1) vertical integrated loss due to wet scavenging",
+        "gee:units": "kg/m^2/s",
+        "name": "WETDEPFLX_DST2",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Dust aerosol, Reff = 2.4 microns (MW = 29.00 g mol-1) vertical integrated loss due to wet scavenging",
+        "gee:units": "kg/m^2/s",
+        "name": "WETDEPFLX_DST3",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Dust aerosol, Reff = 4.5 microns (MW = 29.00 g mol-1) vertical integrated loss due to wet scavenging",
+        "gee:units": "kg/m^2/s",
+        "name": "WETDEPFLX_DST4",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Formaldehyde (CH2O, MW = 30.00 g mol-1) vertical integrated loss due to wet scavenging",
+        "gee:units": "kg/m^2/s",
+        "name": "WETDEPFLX_HCHO",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Nitric acid (HNO3, MW = 63.00 g mol-1) vertical integrated loss due to wet scavenging",
+        "gee:units": "kg/m^2/s",
+        "name": "WETDEPFLX_HNO3",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Ammonia (NH3, MW = 17.00 g mol-1) vertical integrated loss due to wet scavenging",
+        "gee:units": "kg/m^2/s",
+        "name": "WETDEPFLX_NH3",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Ammonium (NH4, MW = 18.00 g mol-1) vertical integrated loss due to wet scavenging",
+        "gee:units": "kg/m^2/s",
+        "name": "WETDEPFLX_NH4",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Inorganic nitrates (MW = 62.00 g mol-1) vertical integrated loss due to wet scavenging",
+        "gee:units": "kg/m^2/s",
+        "name": "WETDEPFLX_NIT",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Hydrophilic organic carbon aerosol (MW = 12.01 g mol-1) vertical integrated loss due to wet scavenging",
+        "gee:units": "kg/m^2/s",
+        "name": "WETDEPFLX_OCPI",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Hydrophobic organic carbon aerosol (MW = 12.01 g mol-1) vertical integrated loss due to wet scavenging",
+        "gee:units": "kg/m^2/s",
+        "name": "WETDEPFLX_OCPO",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Fine (0.01-0.05 microns) sea salt aerosol (MW = 31.40 g mol-1) vertical integrated loss due to wet scavenging",
+        "gee:units": "kg/m^2/s",
+        "name": "WETDEPFLX_SALA",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Coarse (0.5-8 microns) sea salt aerosol (MW = 31.40 g mol-1) vertical integrated loss due to wet scavenging",
+        "gee:units": "kg/m^2/s",
+        "name": "WETDEPFLX_SALC",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Sulfur dioxide (SO2, MW = 64.00 g mol-1) vertical integrated loss due to wet scavenging",
+        "gee:units": "kg/m^2/s",
+        "name": "WETDEPFLX_SO2",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Sulfate (SO4, MW = 96.00 g mol-1) vertical integrated loss due to wet scavenging",
+        "gee:units": "kg/m^2/s",
+        "name": "WETDEPFLX_SO4",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Xylene (C8H10, MW = 106.16 g mol-1) volume mixing ratio dry air",
+        "gee:units": "Mol fraction",
+        "name": "XYLE",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Mid layer heights",
+        "gee:units": "m",
+        "name": "ZL",
+        "gsd": [
+          27750
+        ]
+      },
+      {
+        "description": "Planetary boundary layer height",
+        "gee:units": "m",
+        "name": "ZPBL",
+        "gsd": [
+          27750
+        ]
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "Temperature",
+        "image_visualization": {
+          "band_vis": {
+            "bands": [
+              "T"
+            ],
+            "max": [
+              320
+            ],
+            "min": [
+              220
+            ],
+            "palette": [
+              "d7191c",
+              "fdae61",
+              "ffffbf",
+              "abd9e9",
+              "2c7bb6"
+            ]
+          }
+        },
+        "lookat": {
+          "lat": 20,
+          "lon": 100,
+          "zoom": 3
+        }
+      },
+      {
+        "display_name": "NO2",
+        "image_visualization": {
+          "band_vis": {
+            "bands": [
+              "NO2"
+            ],
+            "max": [
+              4.42e-08
+            ],
+            "min": [
+              6.96e-11
+            ]
+          }
+        },
+        "lookat": {
+          "lat": 20,
+          "lon": 100,
+          "zoom": 3
+        }
+      }
+    ],
+    "gsd": [
+      27750
+    ]
+  },
+  "title": "GEOS-CF rpl tavg1hr v1: Goddard Earth Observing System Composition Forecast",
+  "type": "Collection",
+  "version": "v1",
+  "gee:status": "ready"
+}

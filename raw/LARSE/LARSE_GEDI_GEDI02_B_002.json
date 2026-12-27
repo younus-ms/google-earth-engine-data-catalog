@@ -1,0 +1,694 @@
+{
+  "description": "GEDI Level 2B Canopy Cover and Vertical Profile Metrics product (GEDI02_B)\nextracts biophysical metrics from each GEDI waveform. These metrics\nare based on the directional gap probability profile derived from the L1B\nwaveform.\n\nThe vertical step between foliage profile measurements\n(known as dZ in GEDI documentation) is always 5 meters.\nThe original GEDI02_B product is a table of points with a spatial resolution\n(average footprint) of 25 meters.\n\nPlease see [User Guide](https://lpdaac.usgs.gov/documents/986/GEDI02_UserGuide_V2.pdf)\nfor more information.\n\nThe Global Ecosystem Dynamics Investigation [GEDI](https://gedi.umd.edu/)\nmission aims to characterize ecosystem structure and dynamics to enable\nradically improved quantification and understanding of the Earth's carbon cycle\nand biodiversity. The GEDI instrument, attached to the International Space\nStation (ISS), collects data globally between 51.6\u00b0 N and 51.6\u00b0 S\nlatitudes at the highest resolution and densest sampling of the\n3-dimensional structure of the Earth. The GEDI instrument consists of three\nlasers producing a total of eight beam ground transects, which instantaneously\nsample eight ~25 m footprints spaced approximately every 60 m along-track.\n\nProduct                 | Description\n:---------------------  | :----------------------------------------------\nL2A Vector         | [LARSE/GEDI/GEDI02_A_002](LARSE_GEDI_GEDI02_A_002)\nL2A Monthly raster | [LARSE/GEDI/GEDI02_A_002_MONTHLY](LARSE_GEDI_GEDI02_A_002_MONTHLY)\nL2A table index    | [LARSE/GEDI/GEDI02_A_002_INDEX](LARSE_GEDI_GEDI02_A_002_INDEX)\nL2B Vector         | [LARSE/GEDI/GEDI02_B_002](LARSE_GEDI_GEDI02_B_002)\nL2B Monthly raster | [LARSE/GEDI/GEDI02_B_002_MONTHLY](LARSE_GEDI_GEDI02_B_002_MONTHLY)\nL2B table index    | [LARSE/GEDI/GEDI02_B_002_INDEX](LARSE_GEDI_GEDI02_B_002_INDEX)\nL4A Biomass Vector | [LARSE/GEDI/GEDI04_A_002](LARSE_GEDI_GEDI04_A_002)\nL4A Monthly raster | [LARSE/GEDI/GEDI04_A_002_MONTHLY](LARSE_GEDI_GEDI04_A_002_MONTHLY)\nL4A table index    | [LARSE/GEDI/GEDI04_A_002_INDEX](LARSE_GEDI_GEDI04_A_002_INDEX)\nL4B Biomass        | [LARSE/GEDI/GEDI04_B_002](LARSE_GEDI_GEDI04_B_002)\nL4D Imputed Waveforms | [LARSE/GEDI/GEDI04_D_002](LARSE_GEDI_GEDI04_D_002)",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -51.6,
+          180,
+          51.6
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2019-03-25T00:00:00Z",
+          "2024-11-29T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "forest-biomass"
+  ],
+  "gee:status": "deprecated",
+  "gee:terms_of_use": "This dataset is in the public domain and is available\nwithout restriction on use and distribution. See [NASA's\nEarth Science Data & Information Policy]\n(https://www.earthdata.nasa.gov/engage/open-data-services-and-software/data-and-information-policy)\nfor additional information.\n",
+  "gee:type": "folder",
+  "id": "LARSE/GEDI/GEDI02_B_002",
+  "keywords": [
+    "elevation",
+    "forest-biomass",
+    "gedi",
+    "larse",
+    "nasa",
+    "tree-cover",
+    "usgs"
+  ],
+  "license": "proprietary",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/LARSE_GEDI_GEDI02_B_002.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/LARSE/LARSE_GEDI_GEDI02_B_002",
+      "rel": "related",
+      "title": "Run the example for LARSE/GEDI/GEDI02_B_002 in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/LARSE/LARSE_GEDI_GEDI02_B_002_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/LARSE_GEDI_GEDI02_B_002#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/LARSE_GEDI_GEDI02_B_003.json",
+      "rel": "latest-version",
+      "title": "LARSE/GEDI/GEDI02_B_003",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/LARSE_GEDI_GEDI02_B_003.json",
+      "rel": "successor-version",
+      "title": "LARSE/GEDI/GEDI02_B_003",
+      "type": "application/json"
+    }
+  ],
+  "providers": [
+    {
+      "name": "USFS Laboratory for Applications of Remote Sensing in Ecology (LARSE)",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://www.fs.usda.gov/"
+    },
+    {
+      "name": "NASA GEDI mission, accessed through the USGS LP DAAC",
+      "roles": [
+        "processor"
+      ],
+      "url": "https://lpdaac.usgs.gov/products/gedi02_av002/"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/LARSE_GEDI_GEDI02_B_002"
+    }
+  ],
+  "sci:citation": "GEDI L2B Canopy Cover and Vertical Profile Metrics Data Global Footprint\nLevel - GEDI02_B Dubayah, R., H. Tang, J. Armston, S. Luthcke, M. Hofton,\nJ. Blair. GEDI L2B Canopy Cover and Vertical Profile Metrics Data Global\nFootprint Level V002. 2021, distributed by NASA EOSDIS Land Processes DAAC.\nAccessed YYYY-MM-DD.\n",
+  "sci:doi": "10.5067/GEDI/GEDI02_B.002",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "gee:schema": [
+      {
+        "description": "The L2B algorithm is run if this flag is set to 1 indicating data have\nsufficient waveform fidelity for L2B to run.\n",
+        "name": "algorithmrun_flag",
+        "type": "INT"
+      },
+      {
+        "description": "Beam number",
+        "name": "beam",
+        "type": "INT"
+      },
+      {
+        "description": "Total canopy cover",
+        "name": "cover",
+        "type": "INT"
+      },
+      {
+        "description": "Flag indicating degraded state of pointing and/or\npositioning information.\n\n* 3X - ADF CHU solution unavailable (ST-2)\n* 4X - Platform attitude\n* 5X - Poor solution (filter covariance large)\n* 6X - Data outage (platform attitude gap also)\n* 7X - ST 1+2 unavailable (similar boresight FOV)\n* 8X - ST 1+2+3 unavailable\n* 9X - ST 1+2+3 and ISS unavailable\n* X1 - Maneuver\n* X2 - GPS data gap\n* X3 - ST blinding\n* X4 - Other\n* X5 - GPS receiver clock drift\n* X6 - Maneuver & GPS receiver clock drift\n* X7 - GPS data gap & GPS receiver clock drift\n* X8 - ST blinding & GPS receiver clock drift\n* X9 - Other & GPS receiver clock drift\n",
+        "name": "degrade_flag",
+        "type": "INT"
+      },
+      {
+        "description": "Transmit time of the shot, measured in seconds from the\nmaster_time_epoch since 2018-01-01\n",
+        "name": "delta_time",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Foliage Height Diversity",
+        "name": "fhd_normal",
+        "type": "INT"
+      },
+      {
+        "description": "L2B quality flag",
+        "name": "l2b_quality_flag",
+        "type": "INT"
+      },
+      {
+        "description": "Azimuth of the unit pointing vector for the laser in the local ENU\nframe measured from North and positive towards East.\n",
+        "name": "local_beam_azimuth",
+        "type": "INT"
+      },
+      {
+        "description": "Elevation of the unit pointing vector for the laser in the local ENU\nframe measured from East-North plane and positive towards Up.\n",
+        "name": "local_beam_elevation",
+        "type": "INT"
+      },
+      {
+        "description": "Total Plant Area Index",
+        "name": "pai",
+        "type": "INT"
+      },
+      {
+        "description": "Total Gap Probability (theta)",
+        "name": "pgap_theta",
+        "type": "INT"
+      },
+      {
+        "description": "Selected L2A algorithm setting",
+        "name": "selected_l2a_algorithm",
+        "type": "INT"
+      },
+      {
+        "description": "Selected R (ground) algorithm",
+        "name": "selected_rg_algorithm",
+        "type": "INT"
+      },
+      {
+        "description": "Maximum canopy cover that can be penetrated. Valid range is [0, 1].\nValues outside of this range may be present but must be ignored.\nThey represent noise and non-land surface waveforms.\n",
+        "name": "sensitivity",
+        "type": "INT"
+      },
+      {
+        "description": "The azimuth of the sun position vector from the laser bounce point\nposition in the local ENU frame measured from North and is positive\ntowards East.\n",
+        "name": "solar_azimuth",
+        "type": "INT"
+      },
+      {
+        "description": "The elevation of the sun position vector from the laser bounce point\nposition in the local ENU frame measured from the East-North plane and\nis positive Up.\n",
+        "name": "solar_elevation",
+        "type": "INT"
+      },
+      {
+        "description": "Shot number, a unique identifier.\nThis field has the format of OOOOOBBRRGNNNNNNNN, where:\n\n* OOOOO: Orbit number\n* BB: Beam number\n* RR: Reserved for future use\n* G: Sub-orbit granule number\n* NNNNNNNN: Shot index\n",
+        "name": "shot_number",
+        "type": "STRING"
+      },
+      {
+        "description": "Shot number within beam",
+        "name": "shot_number_within_beam",
+        "type": "INT"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at 0%",
+        "name": "cover_z0",
+        "type": "INT"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at 1%",
+        "name": "cover_z1",
+        "type": "INT"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at 2%",
+        "name": "cover_z2",
+        "type": "INT"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at 3%",
+        "name": "cover_z3",
+        "type": "INT"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at 4%",
+        "name": "cover_z4",
+        "type": "INT"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at 5%",
+        "name": "cover_z5",
+        "type": "INT"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at 6%",
+        "name": "cover_z6",
+        "type": "INT"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at 7%",
+        "name": "cover_z7",
+        "type": "INT"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at 8%",
+        "name": "cover_z8",
+        "type": "INT"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at 9%",
+        "name": "cover_z9",
+        "type": "INT"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at 10%",
+        "name": "cover_z10",
+        "type": "INT"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at 11%",
+        "name": "cover_z11",
+        "type": "INT"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at 12%",
+        "name": "cover_z12",
+        "type": "INT"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at 13%",
+        "name": "cover_z13",
+        "type": "INT"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at 14%",
+        "name": "cover_z14",
+        "type": "INT"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at 15%",
+        "name": "cover_z15",
+        "type": "INT"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at 16%",
+        "name": "cover_z16",
+        "type": "INT"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at 17%",
+        "name": "cover_z17",
+        "type": "INT"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at 18%",
+        "name": "cover_z18",
+        "type": "INT"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at 19%",
+        "name": "cover_z19",
+        "type": "INT"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at 20%",
+        "name": "cover_z20",
+        "type": "INT"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at 21%",
+        "name": "cover_z21",
+        "type": "INT"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at 22%",
+        "name": "cover_z22",
+        "type": "INT"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at 23%",
+        "name": "cover_z23",
+        "type": "INT"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at 24%",
+        "name": "cover_z24",
+        "type": "INT"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at 25%",
+        "name": "cover_z25",
+        "type": "INT"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at 26%",
+        "name": "cover_z26",
+        "type": "INT"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at 27%",
+        "name": "cover_z27",
+        "type": "INT"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at 28%",
+        "name": "cover_z28",
+        "type": "INT"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at 29%",
+        "name": "cover_z29",
+        "type": "INT"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at 30%",
+        "name": "cover_z30",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Index profile in 0 m\u00b2/m\u00b2",
+        "name": "pai_z0",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Index profile in 1 m\u00b2/m\u00b2",
+        "name": "pai_z1",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Index profile in 2 m\u00b2/m\u00b2",
+        "name": "pai_z2",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Index profile in 3 m\u00b2/m\u00b2",
+        "name": "pai_z3",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Index profile in 4 m\u00b2/m\u00b2",
+        "name": "pai_z4",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Index profile in 5 m\u00b2/m\u00b2",
+        "name": "pai_z5",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Index profile in 6 m\u00b2/m\u00b2",
+        "name": "pai_z6",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Index profile in 7 m\u00b2/m\u00b2",
+        "name": "pai_z7",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Index profile in 8 m\u00b2/m\u00b2",
+        "name": "pai_z8",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Index profile in 9 m\u00b2/m\u00b2",
+        "name": "pai_z9",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Index profile in 10 m\u00b2/m\u00b2",
+        "name": "pai_z10",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Index profile in 11 m\u00b2/m\u00b2",
+        "name": "pai_z11",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Index profile in 12 m\u00b2/m\u00b2",
+        "name": "pai_z12",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Index profile in 13 m\u00b2/m\u00b2",
+        "name": "pai_z13",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Index profile in 14 m\u00b2/m\u00b2",
+        "name": "pai_z14",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Index profile in 15 m\u00b2/m\u00b2",
+        "name": "pai_z15",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Index profile in 16 m\u00b2/m\u00b2",
+        "name": "pai_z16",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Index profile in 17 m\u00b2/m\u00b2",
+        "name": "pai_z17",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Index profile in 18 m\u00b2/m\u00b2",
+        "name": "pai_z18",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Index profile in 19 m\u00b2/m\u00b2",
+        "name": "pai_z19",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Index profile in 20 m\u00b2/m\u00b2",
+        "name": "pai_z20",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Index profile in 21 m\u00b2/m\u00b2",
+        "name": "pai_z21",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Index profile in 22 m\u00b2/m\u00b2",
+        "name": "pai_z22",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Index profile in 23 m\u00b2/m\u00b2",
+        "name": "pai_z23",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Index profile in 24 m\u00b2/m\u00b2",
+        "name": "pai_z24",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Index profile in 25 m\u00b2/m\u00b2",
+        "name": "pai_z25",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Index profile in 26 m\u00b2/m\u00b2",
+        "name": "pai_z26",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Index profile in 27 m\u00b2/m\u00b2",
+        "name": "pai_z27",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Index profile in 28 m\u00b2/m\u00b2",
+        "name": "pai_z28",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Index profile in 29 m\u00b2/m\u00b2",
+        "name": "pai_z29",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Index profile in 30 m\u00b2/m\u00b2",
+        "name": "pai_z30",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Volume Density profile in 0 m\u00b2/m\u00b3",
+        "name": "pavd_z0",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Volume Density profile in 1 m\u00b2/m\u00b3",
+        "name": "pavd_z1",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Volume Density profile in 2 m\u00b2/m\u00b3",
+        "name": "pavd_z2",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Volume Density profile in 3 m\u00b2/m\u00b3",
+        "name": "pavd_z3",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Volume Density profile in 4 m\u00b2/m\u00b3",
+        "name": "pavd_z4",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Volume Density profile in 5 m\u00b2/m\u00b3",
+        "name": "pavd_z5",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Volume Density profile in 6 m\u00b2/m\u00b3",
+        "name": "pavd_z6",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Volume Density profile in 7 m\u00b2/m\u00b3",
+        "name": "pavd_z7",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Volume Density profile in 8 m\u00b2/m\u00b3",
+        "name": "pavd_z8",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Volume Density profile in 9 m\u00b2/m\u00b3",
+        "name": "pavd_z9",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Volume Density profile in 10 m\u00b2/m\u00b3",
+        "name": "pavd_z10",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Volume Density profile in 11 m\u00b2/m\u00b3",
+        "name": "pavd_z11",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Volume Density profile in 12 m\u00b2/m\u00b3",
+        "name": "pavd_z12",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Volume Density profile in 13 m\u00b2/m\u00b3",
+        "name": "pavd_z13",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Volume Density profile in 14 m\u00b2/m\u00b3",
+        "name": "pavd_z14",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Volume Density profile in 15 m\u00b2/m\u00b3",
+        "name": "pavd_z15",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Volume Density profile in 16 m\u00b2/m\u00b3",
+        "name": "pavd_z16",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Volume Density profile in 17 m\u00b2/m\u00b3",
+        "name": "pavd_z17",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Volume Density profile in 18 m\u00b2/m\u00b3",
+        "name": "pavd_z18",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Volume Density profile in 19 m\u00b2/m\u00b3",
+        "name": "pavd_z19",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Volume Density profile in 20 m\u00b2/m\u00b3",
+        "name": "pavd_z20",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Volume Density profile in 21 m\u00b2/m\u00b3",
+        "name": "pavd_z21",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Volume Density profile in 22 m\u00b2/m\u00b3",
+        "name": "pavd_z22",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Volume Density profile in 23 m\u00b2/m\u00b3",
+        "name": "pavd_z23",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Volume Density profile in 24 m\u00b2/m\u00b3",
+        "name": "pavd_z24",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Volume Density profile in 25 m\u00b2/m\u00b3",
+        "name": "pavd_z25",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Volume Density profile in 26 m\u00b2/m\u00b3",
+        "name": "pavd_z26",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Volume Density profile in 27 m\u00b2/m\u00b3",
+        "name": "pavd_z27",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Volume Density profile in 28 m\u00b2/m\u00b3",
+        "name": "pavd_z28",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Volume Density profile in 29 m\u00b2/m\u00b3",
+        "name": "pavd_z29",
+        "type": "INT"
+      },
+      {
+        "description": "Plant Area Volume Density profile in 30 m\u00b2/m\u00b3",
+        "name": "pavd_z30",
+        "type": "INT"
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "preview",
+        "lookat": {
+          "lat": 51.01,
+          "lon": 12.6,
+          "zoom": 12
+        },
+        "table_visualization": {
+          "color": "black",
+          "point_size": 1
+        }
+      }
+    ]
+  },
+  "title": "GEDI L2B Vector Canopy Cover Vertical Profile Metrics (Version 2) [deprecated]",
+  "type": "Collection",
+  "version": "2",
+  "deprecated": true
+}

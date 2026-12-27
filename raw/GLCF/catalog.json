@@ -1,0 +1,36 @@
+{
+  "description": "Datasets from [Global Land Cover Facility (GLCF)](https://geog.umd.edu/feature/global-land-cover-facility-%28glcf%29).\n",
+  "id": "GLCF",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/GLCF/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/GLCF/GLCF_GLS_TCC.json",
+      "rel": "child",
+      "title": "GLCF_GLS_TCC",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/GLCF/GLCF_GLS_WATER.json",
+      "rel": "child",
+      "title": "GLCF_GLS_WATER",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "GLCF",
+  "type": "Catalog"
+}

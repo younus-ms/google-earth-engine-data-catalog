@@ -1,0 +1,174 @@
+{
+  "description": "The Instituto Brasileiro de Geografia e Estat\u00edstica (IBGE) provides official\ncartographic representations of the Brazilian territorial structure. This\ndataset contains the boundaries of the 27 Federation Units (26 States and\n1 Federal District) of Brazil for the reference year 2025 (Malha Territorial\n2025).\n\nFederation Units are the primary subnational administrative divisions of\nBrazil, grouped into five macro regions (Norte, Nordeste, Sudeste, Sul, and\nCentro-Oeste).\n\nFor more information on the methodology and technical specifications, visit\nthe [IBGE Municipal Mesh Documentation](https://www.ibge.gov.br/en/geosciences/territorial-organization/territorial-meshes/2786-np-municipal-mesh/18890-municipal-mesh.html).\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -73.99,
+          -33.75,
+          -28.85,
+          5.27
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2025-01-01T00:00:00Z",
+          "2026-01-01T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "infrastructure-boundaries"
+  ],
+  "gee:terms_of_use": "This dataset is made available by the Instituto Brasileiro de Geografia e\nEstat\u00edstica (IBGE) as open public data in accordance with Brazilian\nFederal Law No. 12.527/2011 (Access to Information Law). Users are free to\nuse, modify, and distribute the data for personal, educational, research,\nand commercial applications, with appropriate attribution to IBGE.\n",
+  "gee:type": "table",
+  "id": "IBGE/UF/V2025",
+  "keywords": [
+    "borders",
+    "boundaries",
+    "brazil",
+    "ibge",
+    "infrastructure-boundaries",
+    "states",
+    "table"
+  ],
+  "license": "proprietary",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/IBGE/IBGE_UF_V2025.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/IBGE/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/IBGE/IBGE_UF_V2025",
+      "rel": "related",
+      "title": "Run the example for IBGE/UF/V2025 in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/IBGE/IBGE_UF_V2025_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/IBGE_UF_V2025#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/IBGE/IBGE_UF_V2025_FeatureView",
+      "rel": "related",
+      "title": "Run the example for IBGE/UF/V2025 in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_municipais/municipio_2025/Brasil/BR_UF_2025.zip",
+      "rel": "source"
+    }
+  ],
+  "providers": [
+    {
+      "name": "IBGE",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://www.ibge.gov.br/en/home-eng.html"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/IBGE_UF_V2025"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "gee:feature_view_ingestion_params": {
+      "max_features_per_tile": 250,
+      "thinning_ranking": [
+        "AREA_KM2 DESC"
+      ],
+      "thinning_strategy": "HIGHER_DENSITY"
+    },
+    "gee:schema": [
+      {
+        "description": "2-digit State / Federation Unit Code (e.g., 11=RO, 35=SP, 53=DF)",
+        "name": "CD_UF",
+        "type": "STRING"
+      },
+      {
+        "description": "State / Federation Unit Name",
+        "name": "NM_UF",
+        "type": "STRING"
+      },
+      {
+        "description": "2-letter State Abbreviation (e.g., SP, RJ, MG, DF)",
+        "name": "SIGLA_UF",
+        "type": "STRING"
+      },
+      {
+        "description": "1-digit Macro Region Code (1=Norte, 2=Nordeste, 3=Sudeste, 4=Sul, 5=Centro-Oeste)",
+        "name": "CD_REGIAO",
+        "type": "STRING"
+      },
+      {
+        "description": "Macro Region Name",
+        "name": "NM_REGIAO",
+        "type": "STRING"
+      },
+      {
+        "description": "Macro Region Abbreviation (N, NE, SE, S, CO)",
+        "name": "SIGLA_RG",
+        "type": "STRING"
+      },
+      {
+        "description": "Area in square kilometers",
+        "name": "AREA_KM2",
+        "type": "DOUBLE"
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "State Boundaries",
+        "lookat": {
+          "lat": -14.235,
+          "lon": -51.9253,
+          "zoom": 4
+        },
+        "table_visualization": {
+          "color": "2ca02c",
+          "fill_color": "b5ffb4",
+          "width": 1.5
+        }
+      },
+      {
+        "display_name": "State Boundaries",
+        "visualize_as": "FeatureView"
+      }
+    ]
+  },
+  "title": "IBGE: Brazil State Boundaries 2025 (Federation Units)",
+  "type": "Collection",
+  "version": "2025",
+  "gee:status": "ready"
+}

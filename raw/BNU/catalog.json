@@ -1,0 +1,30 @@
+{
+  "description": "Datasets from [Beijing Normal University (BNC)](https://english.bnu.edu.cn)\n",
+  "id": "BNU",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/BNU/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/BNU/BNU_FGS_CCNL_v1.json",
+      "rel": "child",
+      "title": "BNU_FGS_CCNL_v1",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "BNU",
+  "type": "Catalog"
+}

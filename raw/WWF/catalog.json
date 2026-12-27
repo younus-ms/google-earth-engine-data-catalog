@@ -1,0 +1,216 @@
+{
+  "description": "[HydroSHEDS](https://www.hydrosheds.org/) datasets from the\n[World Wildlife Fund (WWF)](https://www.worldwildlife.org/).\n",
+  "id": "WWF",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/WWF_HydroATLAS_v1_Basins_level03.json",
+      "rel": "child",
+      "title": "WWF_HydroATLAS_v1_Basins_level03",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/WWF_HydroATLAS_v1_Basins_level04.json",
+      "rel": "child",
+      "title": "WWF_HydroATLAS_v1_Basins_level04",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/WWF_HydroATLAS_v1_Basins_level05.json",
+      "rel": "child",
+      "title": "WWF_HydroATLAS_v1_Basins_level05",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/WWF_HydroATLAS_v1_Basins_level06.json",
+      "rel": "child",
+      "title": "WWF_HydroATLAS_v1_Basins_level06",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/WWF_HydroATLAS_v1_Basins_level07.json",
+      "rel": "child",
+      "title": "WWF_HydroATLAS_v1_Basins_level07",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/WWF_HydroATLAS_v1_Basins_level08.json",
+      "rel": "child",
+      "title": "WWF_HydroATLAS_v1_Basins_level08",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/WWF_HydroATLAS_v1_Basins_level09.json",
+      "rel": "child",
+      "title": "WWF_HydroATLAS_v1_Basins_level09",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/WWF_HydroATLAS_v1_Basins_level10.json",
+      "rel": "child",
+      "title": "WWF_HydroATLAS_v1_Basins_level10",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/WWF_HydroATLAS_v1_Basins_level11.json",
+      "rel": "child",
+      "title": "WWF_HydroATLAS_v1_Basins_level11",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/WWF_HydroATLAS_v1_Basins_level12.json",
+      "rel": "child",
+      "title": "WWF_HydroATLAS_v1_Basins_level12",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/WWF_HydroSHEDS_03CONDEM.json",
+      "rel": "child",
+      "title": "WWF_HydroSHEDS_03CONDEM",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/WWF_HydroSHEDS_03DIR.json",
+      "rel": "child",
+      "title": "WWF_HydroSHEDS_03DIR",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/WWF_HydroSHEDS_03VFDEM.json",
+      "rel": "child",
+      "title": "WWF_HydroSHEDS_03VFDEM",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/WWF_HydroSHEDS_15ACC.json",
+      "rel": "child",
+      "title": "WWF_HydroSHEDS_15ACC",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/WWF_HydroSHEDS_15CONDEM.json",
+      "rel": "child",
+      "title": "WWF_HydroSHEDS_15CONDEM",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/WWF_HydroSHEDS_15DIR.json",
+      "rel": "child",
+      "title": "WWF_HydroSHEDS_15DIR",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/WWF_HydroSHEDS_30ACC.json",
+      "rel": "child",
+      "title": "WWF_HydroSHEDS_30ACC",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/WWF_HydroSHEDS_30CONDEM.json",
+      "rel": "child",
+      "title": "WWF_HydroSHEDS_30CONDEM",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/WWF_HydroSHEDS_30DIR.json",
+      "rel": "child",
+      "title": "WWF_HydroSHEDS_30DIR",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/WWF_HydroSHEDS_v1_Basins_hybas_1.json",
+      "rel": "child",
+      "title": "WWF_HydroSHEDS_v1_Basins_hybas_1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/WWF_HydroSHEDS_v1_Basins_hybas_10.json",
+      "rel": "child",
+      "title": "WWF_HydroSHEDS_v1_Basins_hybas_10",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/WWF_HydroSHEDS_v1_Basins_hybas_11.json",
+      "rel": "child",
+      "title": "WWF_HydroSHEDS_v1_Basins_hybas_11",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/WWF_HydroSHEDS_v1_Basins_hybas_12.json",
+      "rel": "child",
+      "title": "WWF_HydroSHEDS_v1_Basins_hybas_12",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/WWF_HydroSHEDS_v1_Basins_hybas_2.json",
+      "rel": "child",
+      "title": "WWF_HydroSHEDS_v1_Basins_hybas_2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/WWF_HydroSHEDS_v1_Basins_hybas_3.json",
+      "rel": "child",
+      "title": "WWF_HydroSHEDS_v1_Basins_hybas_3",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/WWF_HydroSHEDS_v1_Basins_hybas_4.json",
+      "rel": "child",
+      "title": "WWF_HydroSHEDS_v1_Basins_hybas_4",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/WWF_HydroSHEDS_v1_Basins_hybas_5.json",
+      "rel": "child",
+      "title": "WWF_HydroSHEDS_v1_Basins_hybas_5",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/WWF_HydroSHEDS_v1_Basins_hybas_6.json",
+      "rel": "child",
+      "title": "WWF_HydroSHEDS_v1_Basins_hybas_6",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/WWF_HydroSHEDS_v1_Basins_hybas_7.json",
+      "rel": "child",
+      "title": "WWF_HydroSHEDS_v1_Basins_hybas_7",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/WWF_HydroSHEDS_v1_Basins_hybas_8.json",
+      "rel": "child",
+      "title": "WWF_HydroSHEDS_v1_Basins_hybas_8",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/WWF_HydroSHEDS_v1_Basins_hybas_9.json",
+      "rel": "child",
+      "title": "WWF_HydroSHEDS_v1_Basins_hybas_9",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/WWF_HydroSHEDS_v1_FreeFlowingRivers.json",
+      "rel": "child",
+      "title": "WWF_HydroSHEDS_v1_FreeFlowingRivers",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "WWF",
+  "type": "Catalog"
+}

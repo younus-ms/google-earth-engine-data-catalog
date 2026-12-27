@@ -1,0 +1,30 @@
+{
+  "description": "Assessment Inventory and Monitoring (AIM) dataset from the [Bureau of Land Management (BLM)](https://blm.gov/).\n",
+  "id": "BLM",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/BLM/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/BLM/BLM_AIM_v1_TerrADat_TerrestrialAIM.json",
+      "rel": "child",
+      "title": "BLM_AIM_v1_TerrADat_TerrestrialAIM",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "BLM",
+  "type": "Catalog"
+}

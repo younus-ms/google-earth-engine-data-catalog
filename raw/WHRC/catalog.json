@@ -1,0 +1,30 @@
+{
+  "description": "Pantropical National Level Carbon Stock Dataset dataset from\n[Woodwell Climate Research Center](https://www.woodwellclimate.org/).\n",
+  "id": "WHRC",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WHRC/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WHRC/WHRC_biomass_tropical.json",
+      "rel": "child",
+      "title": "WHRC_biomass_tropical",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "WHRC",
+  "type": "Catalog"
+}

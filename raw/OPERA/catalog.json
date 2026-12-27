@@ -1,0 +1,54 @@
+{
+  "description": "Started in April 2021, the\n[Observational Products for End-Users from Remote Sensing Analysis (OPERA) project](https://www.jpl.nasa.gov/go/opera/)\nat the Jet Propulsion Laboratory collects data from satellite radar and optical\ninstruments to generate various products.\n",
+  "id": "OPERA",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OPERA/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OPERA/OPERA_DIST_L3_DIST-ANN-HLS_V1.json",
+      "rel": "child",
+      "title": "OPERA_DIST_L3_DIST-ANN-HLS_V1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OPERA/OPERA_DSWX_L3_V1_HLS.json",
+      "rel": "child",
+      "title": "OPERA_DSWX_L3_V1_HLS",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OPERA/OPERA_DSWX_L3_V1_S1.json",
+      "rel": "child",
+      "title": "OPERA_DSWX_L3_V1_S1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OPERA/OPERA_RTC_L2_V1_S1.json",
+      "rel": "child",
+      "title": "OPERA_RTC_L2_V1_S1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OPERA/OPERA_RTC_L2_V1_S1_STATIC.json",
+      "rel": "child",
+      "title": "OPERA_RTC_L2_V1_S1_STATIC",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "OPERA",
+  "type": "Catalog"
+}

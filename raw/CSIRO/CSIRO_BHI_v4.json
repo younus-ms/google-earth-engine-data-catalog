@@ -1,0 +1,184 @@
+{
+  "description": "The CSIRO biodiversity indicators v4 dataset, produced by CSIRO using the BILBI\n(Biogeographic Infrastructure for Large-scale Biodiversity Indicators) framework,\nmodels global terrestrial biodiversity indicators at 30 arcsecond (~1 km) resolution\nannually from 2000 to 2024. These indicators provide a system-level view of change\nin biodiversity protection, expected persistence, and resilience in the face of\nclimate change.\n\nA complementary static global weighting surface is available as a standalone image\nat CSIRO/BHI/v4_weights. It represents summed compositional similarity across\nterrestrial pixels, which is used for calculating regional and global geometric\naggregations of the biodiversity indicators.\n\nFor more detailed explanations of the indicators and how they are derived, see\n[CSIRO Biodiversity Modelling](https://research.csiro.au/biodiversitymodelling/indicators-tracking-progress-for-biodiversity/).\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -90,
+          180,
+          90
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2000-01-01T00:00:00Z",
+          "2025-01-01T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "ecosystems"
+  ],
+  "gee:interval": {
+    "interval": 1,
+    "type": "cadence",
+    "unit": "year"
+  },
+  "gee:terms_of_use": "[CC-BY-NC-SA-4.0](https://spdx.org/licenses/CC-BY-NC-SA-4.0.html)",
+  "gee:type": "image_collection",
+  "gee:unusual_terms_of_use": true,
+  "id": "CSIRO/BHI/v4",
+  "keywords": [
+    "bhi",
+    "biodiversity",
+    "csiro",
+    "ecosystems",
+    "habitat",
+    "species"
+  ],
+  "license": "CC-BY-NC-SA-4.0",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CSIRO/CSIRO_BHI_v4.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CSIRO/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/CSIRO/CSIRO_BHI_v4",
+      "rel": "related",
+      "title": "Run the example for CSIRO/BHI/v4 in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/CSIRO/CSIRO_BHI_v4_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/CSIRO_BHI_v4#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "href": "https://doi.org/10.25919/3aka-y730",
+      "rel": "cite-as"
+    }
+  ],
+  "providers": [
+    {
+      "name": "CSIRO",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://www.csiro.au/"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/CSIRO_BHI_v4"
+    }
+  ],
+  "sci:citation": "Ware, C., Valavi, R., Vickers, M., Giljohann, K., Mokany, K., Purvis, A.,\nWalkden, P., De Palma, A., Duffin, C., Contu, S., Harwood, T., Hoskins, A.,\nFerrier, S. (2024). Global biodiversity indicator data for BHI, BERI,\nPARC-representativeness, PARC-connectedness and ecosystem condition\n(2000-2024). CSIRO. [doi:10.25919/3aka-y730](https://doi.org/10.25919/3aka-y730)\n",
+  "sci:doi": "10.25919/3aka-y730",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "eo:bands": [
+      {
+        "description": "Biodiversity Habitat Index: Estimates the proportion of species diversity\nretained within each pixel as a function of the area, condition, and\nconnectivity of natural ecosystems.\n",
+        "name": "bhi",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Bioclimatic Ecosystem Resilience Index: Estimates the capacity of landscapes to\nretain species diversity in the face of climate change as a function of the area,\ncondition, and connectivity of natural ecosystems across those landscapes.\n",
+        "name": "beri",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Protected Area Representativeness: Estimates the extent to which a system of\nterrestrial protected areas is ecologically representative of the full range of\nenvironmental and biological diversity in any region.\n",
+        "name": "parc_rep",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Protected Area Connectedness: Estimates the extent to which protected areas are\nfunctionally connected to one another and to other areas of intact natural ecosystems.\n",
+        "name": "parc_con",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Ecosystem Condition: Estimates the biological integrity of any location compared\nto undisturbed reference states (0-100%).\n",
+        "gee:units": "%",
+        "name": "ecosystem_condition",
+        "gsd": [
+          1000
+        ]
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "Biodiversity Habitat Index (BHI)",
+        "image_visualization": {
+          "band_vis": {
+            "bands": [
+              "bhi"
+            ],
+            "max": [
+              1
+            ],
+            "min": [
+              0
+            ],
+            "palette": [
+              "440154",
+              "3b528b",
+              "21918c",
+              "5ec962",
+              "fde725"
+            ]
+          }
+        },
+        "lookat": {
+          "lat": -25.27,
+          "lon": 133.78,
+          "zoom": 4
+        }
+      }
+    ],
+    "gsd": [
+      1000
+    ]
+  },
+  "title": "CSIRO Global Biodiversity Indicators",
+  "type": "Collection",
+  "version": "v4",
+  "gee:status": "ready"
+}

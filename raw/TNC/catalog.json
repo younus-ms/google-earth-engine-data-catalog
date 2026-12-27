@@ -1,0 +1,36 @@
+{
+  "description": "Datasets from [The Nature Conservancy (TNC)](https://www.nature.org/).\n\nMain contact: David Theobald ([dmt@davidmtheobald.com](mailto:dmt@davidmtheobald.com))\n",
+  "id": "TNC",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TNC/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TNC/TNC_HM_v3_300m_c.json",
+      "rel": "child",
+      "title": "TNC_HM_v3_300m_c",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TNC/TNC_HM_v3_90m_s.json",
+      "rel": "child",
+      "title": "TNC_HM_v3_90m_s",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "TNC",
+  "type": "Catalog"
+}

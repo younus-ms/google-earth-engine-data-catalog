@@ -1,0 +1,54 @@
+{
+  "description": "[Land and Carbon Lab](https://landcarbonlab.org/), founded by World Resources Institute and the Bezos Earth Fund in 2021, develops breakthroughs in geospatial monitoring to help governments, businesses and communities power solutions for sustainable landscapes. [Global Forest Watch](https://www.globalforestwatch.org/), established in 2014 by a consortium of partners led by the World Resources Institute, is a forest monitoring initiative that provides open access to data about the current status of forests and recent forest change.",
+  "gee:publisher": {
+    "contactDisplay": "Land & Carbon Lab",
+    "contactLink": "https://landcarbonlab.org/contact/",
+    "link": "https://landcarbonlab.org/",
+    "type": "PUBLISHER"
+  },
+  "id": "landandcarbon",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/landandcarbon/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/landandcarbon/projects_landandcarbon_assets_wri_gdm_drivers_forest_loss_1km_v1_2001_2022.json",
+      "rel": "child",
+      "title": "projects_landandcarbon_assets_wri_gdm_drivers_forest_loss_1km_v1_2001_2022",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/landandcarbon/projects_landandcarbon_assets_wri_gdm_drivers_forest_loss_1km_v1_1_2001_2023.json",
+      "rel": "child",
+      "title": "projects_landandcarbon_assets_wri_gdm_drivers_forest_loss_1km_v1_1_2001_2023",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/landandcarbon/projects_landandcarbon_assets_wri_gdm_drivers_forest_loss_1km_v1_2_2001_2024.json",
+      "rel": "child",
+      "title": "projects_landandcarbon_assets_wri_gdm_drivers_forest_loss_1km_v1_2_2001_2024",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/landandcarbon/projects_landandcarbon_assets_wri_gdm_drivers_forest_loss_1km_v1_3_2001_2025.json",
+      "rel": "child",
+      "title": "projects_landandcarbon_assets_wri_gdm_drivers_forest_loss_1km_v1_3_2001_2025",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "Land & Carbon Lab",
+  "type": "Catalog"
+}

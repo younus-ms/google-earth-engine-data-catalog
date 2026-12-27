@@ -1,0 +1,30 @@
+{
+  "description": "[Breathing Earth System Simulator (BESS)](https://www.environment.snu.ac.kr/bess-rad)\ndataset from [Seoul National University (SNU)](https://en.snu.ac.kr/).\n",
+  "id": "SNU",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/SNU/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/SNU/SNU_ESL_BESS_Rad_v1.json",
+      "rel": "child",
+      "title": "SNU_ESL_BESS_Rad_v1",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "SNU",
+  "type": "Catalog"
+}

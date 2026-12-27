@@ -1,0 +1,48 @@
+{
+  "description": "The [Earth Engine](https://earthengine.google.com/) Public Data Catalog.\n\nSee also:\n\n- [HTML version of the catalog](https://developers.google.com/earth-engine/datasets/catalog)\n- [STAC Browser version](https://radiantearth.github.io/stac-browser/#/external/storage.googleapis.com/earthengine-stac/catalog/catalog.json)\n",
+  "id": "CSIC",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CSIC/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CSIC/CSIC_SPEI_2_8.json",
+      "rel": "child",
+      "title": "CSIC_SPEI_2_8",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CSIC/CSIC_SPEI_2_9.json",
+      "rel": "child",
+      "title": "CSIC_SPEI_2_9",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CSIC/CSIC_SPEI_2_10.json",
+      "rel": "child",
+      "title": "CSIC_SPEI_2_10",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CSIC/CSIC_SPEI_2_11.json",
+      "rel": "child",
+      "title": "CSIC_SPEI_2_11",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "CSIC",
+  "type": "Catalog"
+}

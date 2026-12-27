@@ -1,0 +1,638 @@
+{
+  "description": "M2T1NXRAD (or tavg1_2d_rad_Nx) is an hourly time-averaged data\ncollection in Modern-Era Retrospective analysis for Research and\nApplications version 2 (MERRA-2). This collection consists of radiation\ndiagnostics, such as surface albedo, cloud area fraction, in cloud\noptical thickness, surface incoming shortwave flux (i.e. solar\nradiation), surface net downward shortwave flux, and upwelling longwave\nflux at TOA (top of atmosphere) (i.e. outgoing longwave radiation (OLR)\nat TOA). The data field is time-stamped with the central time of an hour\nstarting from 00:30 UTC, e.g.: 00:30, 01:30, ... , 23:30 UTC.\n\nMERRA-2 is the latest version of global atmospheric reanalysis for the\nsatellite era produced by NASA Global Modeling and Assimilation Office\n(GMAO) using the Goddard Earth Observing System Model (GEOS) version\n5.12.4. The dataset covers the period of 1980-present with the latency\nof ~3 weeks after the end of a month.\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -90,
+          180,
+          90
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "1980-01-01T00:00:00Z",
+          "2026-12-01T23:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "atmosphere",
+    "weather-and-climate"
+  ],
+  "gee:interval": {
+    "interval": 1,
+    "type": "cadence",
+    "unit": "hour"
+  },
+  "gee:terms_of_use": "NASA promotes the full and open sharing of all data with research and\napplications communities, private industry, academia, and the general\npublic.\n",
+  "gee:type": "image_collection",
+  "id": "NASA/GSFC/MERRA/rad/2",
+  "keywords": [
+    "albedo",
+    "atmosphere",
+    "climate",
+    "emissivity",
+    "merra",
+    "shortwave",
+    "temperature",
+    "weather-and-climate"
+  ],
+  "license": "proprietary",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NASA/NASA_GSFC_MERRA_rad_2.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NASA/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/NASA/NASA_GSFC_MERRA_rad_2",
+      "rel": "related",
+      "title": "Run the example for NASA/GSFC/MERRA/rad/2 in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/NASA/NASA_GSFC_MERRA_rad_2_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/NASA_GSFC_MERRA_rad_2#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "href": "https://earthdata.nasa.gov/collaborate/open-data-services-and-software/data-information-policy",
+      "rel": "license",
+      "type": "text/html"
+    }
+  ],
+  "providers": [
+    {
+      "name": "NASA/MERRA",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://gmao.gsfc.nasa.gov/reanalysis/MERRA-2/"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_GSFC_MERRA_rad_2"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "ALBEDO": {
+      "gee:estimated_range": true,
+      "maximum": 0.898471,
+      "minimum": 0.01
+    },
+    "ALBNIRDF": {
+      "gee:estimated_range": true,
+      "maximum": 0.820016,
+      "minimum": 0.017455
+    },
+    "ALBNIRDR": {
+      "gee:estimated_range": true,
+      "maximum": 0.82001,
+      "minimum": 0.018709
+    },
+    "ALBVISDF": {
+      "gee:estimated_range": true,
+      "maximum": 0.959771,
+      "minimum": 0.016788
+    },
+    "ALBVISDR": {
+      "gee:estimated_range": true,
+      "maximum": 0.959762,
+      "minimum": 0.01853
+    },
+    "CLDHGH": {
+      "gee:estimated_range": true,
+      "maximum": 0.999236,
+      "minimum": 0
+    },
+    "CLDLOW": {
+      "gee:estimated_range": true,
+      "maximum": 0.999997,
+      "minimum": 0
+    },
+    "CLDMID": {
+      "gee:estimated_range": true,
+      "maximum": 0.998779,
+      "minimum": 0
+    },
+    "CLDTOT": {
+      "gee:estimated_range": true,
+      "maximum": 1,
+      "minimum": 0
+    },
+    "EMIS": {
+      "gee:estimated_range": true,
+      "maximum": 0.999993,
+      "minimum": 0.943074
+    },
+    "LWGAB": {
+      "gee:estimated_range": true,
+      "maximum": 482.397766,
+      "minimum": 41.144592
+    },
+    "LWGABCLR": {
+      "gee:estimated_range": true,
+      "maximum": 465.928528,
+      "minimum": 41.141357
+    },
+    "LWGABCLRCLN": {
+      "gee:estimated_range": true,
+      "maximum": 458.522949,
+      "minimum": 41.140797
+    },
+    "LWGEM": {
+      "gee:estimated_range": true,
+      "maximum": 630.289917,
+      "minimum": 67.529724
+    },
+    "LWGNT": {
+      "gee:estimated_range": true,
+      "maximum": 77.254967,
+      "minimum": -268.861694
+    },
+    "LWGNTCLR": {
+      "gee:estimated_range": true,
+      "maximum": 62.279442,
+      "minimum": -248.65271
+    },
+    "LWGNTCLRCLN": {
+      "gee:estimated_range": true,
+      "maximum": 61.073635,
+      "minimum": -248.74791
+    },
+    "LWTUP": {
+      "gee:estimated_range": true,
+      "maximum": 370.868256,
+      "minimum": 80.650604
+    },
+    "LWTUPCLR": {
+      "gee:estimated_range": true,
+      "maximum": 372.229187,
+      "minimum": 80.676796
+    },
+    "LWTUPCLRCLN": {
+      "gee:estimated_range": true,
+      "maximum": 372.229187,
+      "minimum": 80.676796
+    },
+    "SWGDN": {
+      "gee:estimated_range": true,
+      "maximum": 1127.491943,
+      "minimum": 0
+    },
+    "SWGDNCLR": {
+      "gee:estimated_range": true,
+      "maximum": 1155.5,
+      "minimum": -0.008217
+    },
+    "SWGNT": {
+      "gee:estimated_range": true,
+      "maximum": 1083.949097,
+      "minimum": 0
+    },
+    "SWGNTCLN": {
+      "gee:estimated_range": true,
+      "maximum": 1088.418091,
+      "minimum": 0
+    },
+    "SWGNTCLR": {
+      "gee:estimated_range": true,
+      "maximum": 1083.949097,
+      "minimum": -0.001333
+    },
+    "SWGNTCLRCLN": {
+      "gee:estimated_range": true,
+      "maximum": 1088.418091,
+      "minimum": -3.2e-05
+    },
+    "SWTDN": {
+      "gee:estimated_range": true,
+      "maximum": 1404.283936,
+      "minimum": 0
+    },
+    "SWTNT": {
+      "gee:estimated_range": true,
+      "maximum": 1313.333008,
+      "minimum": 0
+    },
+    "SWTNTCLN": {
+      "gee:estimated_range": true,
+      "maximum": 1315.887085,
+      "minimum": 0
+    },
+    "SWTNTCLR": {
+      "gee:estimated_range": true,
+      "maximum": 1316.5,
+      "minimum": 0
+    },
+    "SWTNTCLRCLN": {
+      "gee:estimated_range": true,
+      "maximum": 1317.5,
+      "minimum": 0
+    },
+    "TAUHGH": {
+      "gee:estimated_range": true,
+      "maximum": 142.1875,
+      "minimum": 0
+    },
+    "TAULOW": {
+      "gee:estimated_range": true,
+      "maximum": 318.21756,
+      "minimum": 0
+    },
+    "TAUMID": {
+      "gee:estimated_range": true,
+      "maximum": 252.995132,
+      "minimum": 0
+    },
+    "TAUTOT": {
+      "gee:estimated_range": true,
+      "maximum": 348.125,
+      "minimum": 0
+    },
+    "TS": {
+      "gee:estimated_range": true,
+      "maximum": 328.863831,
+      "minimum": 185.729706
+    },
+    "eo:bands": [
+      {
+        "description": "Surface albedo",
+        "name": "ALBEDO",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Surface albedo for near infrared diffuse",
+        "name": "ALBNIRDF",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Surface albedo for near infrared beam",
+        "name": "ALBNIRDR",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Surface albedo for visible diffuse",
+        "name": "ALBVISDF",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Surface albedo for visible beam",
+        "name": "ALBVISDR",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Cloud area fraction for high clouds",
+        "name": "CLDHGH",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Cloud area fraction for low clouds",
+        "name": "CLDLOW",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Cloud area fraction for middle clouds",
+        "name": "CLDMID",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Total cloud area fraction",
+        "name": "CLDTOT",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Surface emissivity",
+        "name": "EMIS",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Surface absorbed longwave radiation assuming clear sky and no aerosol",
+        "gee:units": "W/m^2",
+        "name": "LWGABCLRCLN",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Surface absorbed longwave radiation assuming clear sky",
+        "gee:units": "W/m^2",
+        "name": "LWGABCLR",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Surface absorbed longwave radiation",
+        "gee:units": "W/m^2",
+        "name": "LWGAB",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Longwave flux emitted from surface",
+        "gee:units": "W/m^2",
+        "name": "LWGEM",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Surface net downward longwave flux assuming clear sky and no aerosol",
+        "gee:units": "W/m^2",
+        "name": "LWGNTCLRCLN",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Surface net downward longwave flux assuming clear sky",
+        "gee:units": "W/m^2",
+        "name": "LWGNTCLR",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Surface net downward longwave flux",
+        "gee:units": "W/m^2",
+        "name": "LWGNT",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Upwelling longwave flux at TOA assuming clear sky and no aerosol",
+        "gee:units": "W/m^2",
+        "name": "LWTUPCLRCLN",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Upwelling longwave flux at TOA assuming clear sky",
+        "gee:units": "W/m^2",
+        "name": "LWTUPCLR",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Upwelling longwave flux at TOA",
+        "gee:units": "W/m^2",
+        "name": "LWTUP",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Surface incoming shortwave flux assuming clear sky",
+        "gee:units": "W/m^2",
+        "name": "SWGDNCLR",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Surface incoming shortwave flux",
+        "gee:units": "W/m^2",
+        "name": "SWGDN",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Surface net downward shortwave flux assuming no aerosol",
+        "gee:units": "W/m^2",
+        "name": "SWGNTCLN",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Surface net downward shortwave flux assuming clear sky and no aerosol",
+        "gee:units": "W/m^2",
+        "name": "SWGNTCLRCLN",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Surface net downward shortwave flux assuming clear sky",
+        "gee:units": "W/m^2",
+        "name": "SWGNTCLR",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Surface net downward shortwave flux",
+        "gee:units": "W/m^2",
+        "name": "SWGNT",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "TOA incoming shortwave flux",
+        "gee:units": "W/m^2",
+        "name": "SWTDN",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "TOA net downward shortwave flux assuming no aerosol",
+        "gee:units": "W/m^2",
+        "name": "SWTNTCLN",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "TOA net downward shortwave flux assuming clear sky and no aerosol",
+        "gee:units": "W/m^2",
+        "name": "SWTNTCLRCLN",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "TOA net downward shortwave flux assuming clear sky",
+        "gee:units": "W/m^2",
+        "name": "SWTNTCLR",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "TOA net downward shortwave flux",
+        "gee:units": "W/m^2",
+        "name": "SWTNT",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "In cloud optical thickness of high clouds(export)",
+        "name": "TAUHGH",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "In cloud optical thickness of low clouds",
+        "name": "TAULOW",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "In cloud optical thickness of middle clouds",
+        "name": "TAUMID",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "In cloud optical thickness of all clouds",
+        "name": "TAUTOT",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Surface skin temperature",
+        "gee:units": "K",
+        "name": "TS",
+        "gsd": [
+          69375,
+          55000
+        ]
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "Surface albedo",
+        "image_visualization": {
+          "band_vis": {
+            "bands": [
+              "ALBEDO"
+            ],
+            "max": [
+              0.83335
+            ],
+            "min": [
+              -0.428147
+            ],
+            "palette": [
+              "001137",
+              "01abab",
+              "e7eb05",
+              "620500"
+            ]
+          }
+        },
+        "lookat": {
+          "lat": 39.91,
+          "lon": -95.62,
+          "zoom": 2
+        }
+      }
+    ],
+    "gsd": [
+      69375,
+      55000
+    ]
+  },
+  "title": "MERRA-2 M2T1NXRAD: Radiation Diagnostics V5.12.4",
+  "type": "Collection",
+  "version": "5.12.4",
+  "gee:status": "ready"
+}

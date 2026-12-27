@@ -1,0 +1,48 @@
+{
+  "description": "The Earth Big Data catalog contains datasets that are spatial\nrepresentations of multi-seasonal, global C-band Synthetic Aperture\nRadar (SAR) interferometric repeat-pass coherence and backscatter\nsignatures.\n",
+  "id": "Earth_Big_Data",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Earth_Big_Data/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Earth_Big_Data/Earth_Big_Data_GLOBAL_SEASONAL_S1_V2019_BACKSCATTER.json",
+      "rel": "child",
+      "title": "Earth_Big_Data_GLOBAL_SEASONAL_S1_V2019_BACKSCATTER",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Earth_Big_Data/Earth_Big_Data_GLOBAL_SEASONAL_S1_V2019_COHERENCE.json",
+      "rel": "child",
+      "title": "Earth_Big_Data_GLOBAL_SEASONAL_S1_V2019_COHERENCE",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Earth_Big_Data/Earth_Big_Data_GLOBAL_SEASONAL_S1_V2019_DECAY_MODEL_PARAMETERS.json",
+      "rel": "child",
+      "title": "Earth_Big_Data_GLOBAL_SEASONAL_S1_V2019_DECAY_MODEL_PARAMETERS",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Earth_Big_Data/Earth_Big_Data_GLOBAL_SEASONAL_S1_V2019_INCIDENCE_LAYOVER_SHADOW.json",
+      "rel": "child",
+      "title": "Earth_Big_Data_GLOBAL_SEASONAL_S1_V2019_INCIDENCE_LAYOVER_SHADOW",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "Earth_Big_Data",
+  "type": "Catalog"
+}

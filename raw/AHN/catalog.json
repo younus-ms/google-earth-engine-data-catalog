@@ -1,0 +1,54 @@
+{
+  "description": "[Actueel Hoogtebestand Nederland (AHN)](https://www.ahn.nl/) digital height map\nfor the Netherlands.\n",
+  "id": "AHN",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/AHN/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/AHN/AHN_AHN2_05M_INT.json",
+      "rel": "child",
+      "title": "AHN_AHN2_05M_INT",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/AHN/AHN_AHN2_05M_NON.json",
+      "rel": "child",
+      "title": "AHN_AHN2_05M_NON",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/AHN/AHN_AHN2_05M_RUW.json",
+      "rel": "child",
+      "title": "AHN_AHN2_05M_RUW",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/AHN/AHN_AHN3.json",
+      "rel": "child",
+      "title": "AHN_AHN3",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/AHN/AHN_AHN4.json",
+      "rel": "child",
+      "title": "AHN_AHN4",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "AHN",
+  "type": "Catalog"
+}

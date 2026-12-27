@@ -1,0 +1,183 @@
+{
+  "description": "The Instituto Brasileiro de Geografia e Estat\u00edstica (IBGE) provides official\ncartographic representations of the Brazilian territorial structure. This\ndataset contains the boundaries of the 133 Intermediate Geographic Regions\n(Regi\u00f5es Geogr\u00e1ficas Intermedi\u00e1rias) of Brazil for the\nreference year 2025 (Malha Territorial 2025).\n\nIntermediate Geographic Regions group Immediate Geographic Regions to\narticulate the territorial mesh around regional urban centers and\nmacro-economic flows.\n\nFor more information on the methodology and technical specifications, visit\nthe [IBGE Municipal Mesh Documentation](https://www.ibge.gov.br/en/geosciences/territorial-organization/territorial-meshes/2786-np-municipal-mesh/18890-municipal-mesh.html).\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -73.99,
+          -33.75,
+          -28.85,
+          5.27
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2025-01-01T00:00:00Z",
+          "2026-01-01T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "infrastructure-boundaries"
+  ],
+  "gee:terms_of_use": "This dataset is made available by the Instituto Brasileiro de Geografia e\nEstat\u00edstica (IBGE) as open public data in accordance with Brazilian\nFederal Law No. 12.527/2011 (Access to Information Law). Users are free to\nuse, modify, and distribute the data for personal, educational, research,\nand commercial applications, with appropriate attribution to IBGE.\n",
+  "gee:type": "table",
+  "id": "IBGE/INTERMEDIARIAS/V2025",
+  "keywords": [
+    "borders",
+    "boundaries",
+    "brazil",
+    "ibge",
+    "infrastructure-boundaries",
+    "table"
+  ],
+  "license": "proprietary",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/IBGE/IBGE_INTERMEDIARIAS_V2025.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/IBGE/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/IBGE/IBGE_INTERMEDIARIAS_V2025",
+      "rel": "related",
+      "title": "Run the example for IBGE/INTERMEDIARIAS/V2025 in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/IBGE/IBGE_INTERMEDIARIAS_V2025_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/IBGE_INTERMEDIARIAS_V2025#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/IBGE/IBGE_INTERMEDIARIAS_V2025_FeatureView",
+      "rel": "related",
+      "title": "Run the example for IBGE/INTERMEDIARIAS/V2025 in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_municipais/municipio_2025/Brasil/BR_RG_Intermediarias_2025.zip",
+      "rel": "source"
+    }
+  ],
+  "providers": [
+    {
+      "name": "IBGE",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://www.ibge.gov.br/en/home-eng.html"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/IBGE_INTERMEDIARIAS_V2025"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "gee:feature_view_ingestion_params": {
+      "max_features_per_tile": 250,
+      "thinning_ranking": [
+        "AREA_KM2 DESC"
+      ],
+      "thinning_strategy": "HIGHER_DENSITY"
+    },
+    "gee:schema": [
+      {
+        "description": "4-digit Intermediate Geographic Region Code",
+        "name": "CD_RGINT",
+        "type": "STRING"
+      },
+      {
+        "description": "Intermediate Geographic Region Name",
+        "name": "NM_RGINT",
+        "type": "STRING"
+      },
+      {
+        "description": "2-digit State Code",
+        "name": "CD_UF",
+        "type": "STRING"
+      },
+      {
+        "description": "State Name",
+        "name": "NM_UF",
+        "type": "STRING"
+      },
+      {
+        "description": "2-letter State Abbreviation",
+        "name": "SIGLA_UF",
+        "type": "STRING"
+      },
+      {
+        "description": "1-digit Macro Region Code (1=Norte, 2=Nordeste, 3=Sudeste, 4=Sul, 5=Centro-Oeste)",
+        "name": "CD_REGIAO",
+        "type": "STRING"
+      },
+      {
+        "description": "Macro Region Name",
+        "name": "NM_REGIAO",
+        "type": "STRING"
+      },
+      {
+        "description": "Macro Region Abbreviation (N, NE, SE, S, CO)",
+        "name": "SIGLA_RG",
+        "type": "STRING"
+      },
+      {
+        "description": "Area in square kilometers",
+        "name": "AREA_KM2",
+        "type": "DOUBLE"
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "Intermediate Regions",
+        "lookat": {
+          "lat": -14.235,
+          "lon": -51.9253,
+          "zoom": 4
+        },
+        "table_visualization": {
+          "color": "1b9e77",
+          "fill_color": "b5ffb4",
+          "width": 1
+        }
+      },
+      {
+        "display_name": "Intermediate Regions",
+        "visualize_as": "FeatureView"
+      }
+    ]
+  },
+  "title": "IBGE: Brazil Intermediate Geographic Regions 2025",
+  "type": "Collection",
+  "version": "2025",
+  "gee:status": "ready"
+}

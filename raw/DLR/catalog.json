@@ -1,0 +1,30 @@
+{
+  "description": "World Settlement Footprint dataset from\n[Deutsches Zentrum f\u00fcr Luft- und Raumfahrt (DLR)](https://www.dlr.de/)\n",
+  "id": "DLR",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/DLR/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/DLR/DLR_WSF_WSF2015_v1.json",
+      "rel": "child",
+      "title": "DLR_WSF_WSF2015_v1",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "DLR",
+  "type": "Catalog"
+}

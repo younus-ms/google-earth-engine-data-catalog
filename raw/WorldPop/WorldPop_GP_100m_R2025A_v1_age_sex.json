@@ -1,0 +1,591 @@
+{
+  "description": "The WorldPop project aims to provide detailed and open-access population\ndistribution datasets, built using transparent and peer-reviewed approaches,\nto facilitate the accurate measurement of the impacts of population growth,\nfor monitoring changes, and for planning interventions.\n\nFull details on the methods and datasets used in constructing the\ndata, along with open access publications, are provided on the\n[WorldPop website](https://www.worldpop.org/). In brief, recent census-based\npopulation counts matched to their associated administrative units are\ndisaggregated to ~100x100m grid cells through machine learning approaches\nthat exploit the relationships between population densities and a range of\ngeospatial covariate layers using Random Forest-based dasymetric\nredistribution.\n\nThis dataset depicts the estimated number of people residing in each grid\ncell broken down by age and sex groups for annual epochs from 2015 through\n2030 (Release R2025A, v1). Individual country rasters are constrained to\nsettlement areas and adjusted to match national population estimates.\n\n**Upstream missing bands:** Where source GeoTIFFs for specific bands were\nnot provided by WorldPop in Release R2025A v1, those bands are completely\nmasked (contain no valid pixels) so the 62-band schema remains uniform\nacross the collection:\n\n* `T_F` and `T_M` (total female and total male bands) across all years\n  (`2015-2030`): `FJI` (Fiji), `GBR` (United Kingdom), `GRL` (Greenland),\n  and `RUS` (Russia)\n* `T_85` (total population aged 85-89): `NRU` (Nauru) in `2025`\n  (`NRU_2025`)\n* `F_10` (female population aged 10-14): `SMR` (San Marino) in `2028`\n  (`SMR_2028`)\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -90,
+          180,
+          90
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2015-01-01T00:00:00Z",
+          "2031-01-01T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "population"
+  ],
+  "gee:terms_of_use": "WorldPop datasets are licensed under the Creative Commons Attribution 4.0\nInternational License. Users are free to use, copy, distribute, transmit,\nand adapt the work for commercial and non-commercial purposes, without\nrestriction, as long as clear attribution of the source is provided.\n",
+  "gee:type": "image_collection",
+  "id": "WorldPop/GP/100m/R2025A/v1/age_sex",
+  "keywords": [
+    "demography",
+    "population",
+    "worldpop"
+  ],
+  "license": "CC-BY-4.0",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WorldPop/WorldPop_GP_100m_R2025A_v1_age_sex.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WorldPop/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/WorldPop/WorldPop_GP_100m_R2025A_v1_age_sex",
+      "rel": "related",
+      "title": "Run the example for WorldPop/GP/100m/R2025A/v1/age_sex in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/WorldPop/WorldPop_GP_100m_R2025A_v1_age_sex_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/WorldPop_GP_100m_R2025A_v1_age_sex#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WorldPop/WorldPop_GP_100m_R2025A_v1_age_sex.json",
+      "rel": "latest-version",
+      "title": "WorldPop/GP/100m/R2025A/v1/age_sex",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WorldPop/WorldPop_GP_100m_pop_age_sex_cons_unadj.json",
+      "rel": "predecessor-version",
+      "title": "WorldPop/GP/100m/pop_age_sex_cons_unadj",
+      "type": "application/json"
+    }
+  ],
+  "providers": [
+    {
+      "name": "WorldPop",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://www.worldpop.org"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/WorldPop_GP_100m_R2025A_v1_age_sex"
+    }
+  ],
+  "sci:citation": "Bondarenko M., Priyatikanto R., Tejedor-Garavito N., Zhang W., McKeen T., Cunningham A.,\nWoods T., Hilton J., Cihan D., Nosatiuk B., Brinkhoff T., Tatem A., Sorichetta A. 2025.\nEstimates of 2015-2030 total number of people per grid square broken down by gender and age\ngroupings at a resolution of 3 arc (approximately 100m at the equator) R2025A version v1.\nGlobal Demographic Data Project - Funded by The Bill and Melinda Gates Foundation (INV-045237).\nWorldPop - School of Geography and Environmental Science, University of Southampton.\n[doi:10.5258/SOTON/WP00841](https://doi.org/10.5258/SOTON/WP00841)\n",
+  "sci:doi": "10.5258/SOTON/WP00841",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "eo:bands": [
+      {
+        "description": "Estimated number of females under 1 year old residing in each grid cell",
+        "name": "F_00",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of females between 1 and 4 years old residing in each grid cell",
+        "name": "F_01",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of females between 5 and 9 years old residing in each grid cell",
+        "name": "F_05",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of females between 10 and 14 years old residing in each grid cell",
+        "name": "F_10",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of females between 15 and 19 years old residing in each grid cell",
+        "name": "F_15",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of females between 20 and 24 years old residing in each grid cell",
+        "name": "F_20",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of females between 25 and 29 years old residing in each grid cell",
+        "name": "F_25",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of females between 30 and 34 years old residing in each grid cell",
+        "name": "F_30",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of females between 35 and 39 years old residing in each grid cell",
+        "name": "F_35",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of females between 40 and 44 years old residing in each grid cell",
+        "name": "F_40",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of females between 45 and 49 years old residing in each grid cell",
+        "name": "F_45",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of females between 50 and 54 years old residing in each grid cell",
+        "name": "F_50",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of females between 55 and 59 years old residing in each grid cell",
+        "name": "F_55",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of females between 60 and 64 years old residing in each grid cell",
+        "name": "F_60",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of females between 65 and 69 years old residing in each grid cell",
+        "name": "F_65",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of females between 70 and 74 years old residing in each grid cell",
+        "name": "F_70",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of females between 75 and 79 years old residing in each grid cell",
+        "name": "F_75",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of females between 80 and 84 years old residing in each grid cell",
+        "name": "F_80",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of females between 85 and 89 years old residing in each grid cell",
+        "name": "F_85",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of females 90 years old or above residing in each grid cell",
+        "name": "F_90",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of males under 1 year old residing in each grid cell",
+        "name": "M_00",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of males between 1 and 4 years old residing in each grid cell",
+        "name": "M_01",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of males between 5 and 9 years old residing in each grid cell",
+        "name": "M_05",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of males between 10 and 14 years old residing in each grid cell",
+        "name": "M_10",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of males between 15 and 19 years old residing in each grid cell",
+        "name": "M_15",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of males between 20 and 24 years old residing in each grid cell",
+        "name": "M_20",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of males between 25 and 29 years old residing in each grid cell",
+        "name": "M_25",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of males between 30 and 34 years old residing in each grid cell",
+        "name": "M_30",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of males between 35 and 39 years old residing in each grid cell",
+        "name": "M_35",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of males between 40 and 44 years old residing in each grid cell",
+        "name": "M_40",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of males between 45 and 49 years old residing in each grid cell",
+        "name": "M_45",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of males between 50 and 54 years old residing in each grid cell",
+        "name": "M_50",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of males between 55 and 59 years old residing in each grid cell",
+        "name": "M_55",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of males between 60 and 64 years old residing in each grid cell",
+        "name": "M_60",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of males between 65 and 69 years old residing in each grid cell",
+        "name": "M_65",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of males between 70 and 74 years old residing in each grid cell",
+        "name": "M_70",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of males between 75 and 79 years old residing in each grid cell",
+        "name": "M_75",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of males between 80 and 84 years old residing in each grid cell",
+        "name": "M_80",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of males between 85 and 89 years old residing in each grid cell",
+        "name": "M_85",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of males 90 years old or above residing in each grid cell",
+        "name": "M_90",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of people under 1 year old residing in each grid cell",
+        "name": "T_00",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of people between 1 and 4 years old residing in each grid cell",
+        "name": "T_01",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of people between 5 and 9 years old residing in each grid cell",
+        "name": "T_05",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of people between 10 and 14 years old residing in each grid cell",
+        "name": "T_10",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of people between 15 and 19 years old residing in each grid cell",
+        "name": "T_15",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of people between 20 and 24 years old residing in each grid cell",
+        "name": "T_20",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of people between 25 and 29 years old residing in each grid cell",
+        "name": "T_25",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of people between 30 and 34 years old residing in each grid cell",
+        "name": "T_30",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of people between 35 and 39 years old residing in each grid cell",
+        "name": "T_35",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of people between 40 and 44 years old residing in each grid cell",
+        "name": "T_40",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of people between 45 and 49 years old residing in each grid cell",
+        "name": "T_45",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of people between 50 and 54 years old residing in each grid cell",
+        "name": "T_50",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of people between 55 and 59 years old residing in each grid cell",
+        "name": "T_55",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of people between 60 and 64 years old residing in each grid cell",
+        "name": "T_60",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of people between 65 and 69 years old residing in each grid cell",
+        "name": "T_65",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of people between 70 and 74 years old residing in each grid cell",
+        "name": "T_70",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of people between 75 and 79 years old residing in each grid cell",
+        "name": "T_75",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of people between 80 and 84 years old residing in each grid cell",
+        "name": "T_80",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of people between 85 and 89 years old residing in each grid cell",
+        "name": "T_85",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated number of people 90 years old or above residing in each grid cell",
+        "name": "T_90",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated total number of females residing in each grid cell",
+        "name": "T_F",
+        "gsd": [
+          92.77
+        ]
+      },
+      {
+        "description": "Estimated total number of males residing in each grid cell",
+        "name": "T_M",
+        "gsd": [
+          92.77
+        ]
+      }
+    ],
+    "gee:schema": [
+      {
+        "description": "ISO 3166-1 alpha-3 country code",
+        "name": "country",
+        "type": "STRING"
+      },
+      {
+        "description": "Year of the population estimate (2015-2030)",
+        "name": "year",
+        "type": "DOUBLE"
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "Population Aged 25-29",
+        "image_visualization": {
+          "band_vis": {
+            "bands": [
+              "T_25"
+            ],
+            "max": [
+              5
+            ],
+            "min": [
+              0
+            ],
+            "palette": [
+              "24126c",
+              "1fff4f",
+              "d4ff50"
+            ]
+          }
+        },
+        "lookat": {
+          "lat": 34.769,
+          "lon": 113.643,
+          "zoom": 7
+        }
+      }
+    ],
+    "gsd": [
+      92.77
+    ]
+  },
+  "title": "WorldPop Global Project Population Data (R2025A): Estimated Age and Sex Structures per 100x100m Grid Square",
+  "type": "Collection",
+  "version": "R2025A_v1",
+  "gee:status": "ready"
+}

@@ -1,0 +1,36 @@
+{
+  "description": "Oya is a quasi-global, high-resolution precipitation estimation dataset derived from geostationary (GEO) satellite observations.",
+  "gee:publisher": {
+    "contactDisplay": "oya-team@google.com",
+    "contactLink": "mailto:oya-team@google.com",
+    "link": "https://research.google",
+    "type": "PUBLISHER"
+  },
+  "id": "global-precipitation-nowcast",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/global-precipitation-nowcast/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/global-precipitation-nowcast/projects_global-precipitation-nowcast_assets_global_estimation.json",
+      "rel": "child",
+      "title": "projects_global-precipitation-nowcast_assets_global_estimation",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "Oya",
+  "type": "Catalog"
+}

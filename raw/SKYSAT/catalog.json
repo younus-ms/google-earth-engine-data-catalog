@@ -1,0 +1,36 @@
+{
+  "description": "[Planet Labs Inc.](https://www.planet.com/) SkySat Public Ortho Imagery.\n",
+  "id": "SKYSAT",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/SKYSAT/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/SKYSAT/SKYSAT_GEN-A_PUBLIC_ORTHO_MULTISPECTRAL.json",
+      "rel": "child",
+      "title": "SKYSAT_GEN-A_PUBLIC_ORTHO_MULTISPECTRAL",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/SKYSAT/SKYSAT_GEN-A_PUBLIC_ORTHO_RGB.json",
+      "rel": "child",
+      "title": "SKYSAT_GEN-A_PUBLIC_ORTHO_RGB",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "SKYSAT",
+  "type": "Catalog"
+}

@@ -1,0 +1,36 @@
+{
+  "description": "BirdLife International is a global partnership of non-governmental organizations that strives to conserve birds and their habitats. BirdLife International's priorities include preventing extinction of bird species, identifying and safeguarding important sites for birds, maintaining and restoring key bird habitats, and empowering conservationists worldwide.",
+  "gee:publisher": {
+    "contactDisplay": "BirdLife International",
+    "contactLink": "https://www.birdlife.org/",
+    "link": "https://www.keybiodiversityareas.org/",
+    "type": "PUBLISHER"
+  },
+  "id": "ee-kbas-in-gee",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ee-kbas-in-gee/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ee-kbas-in-gee/projects_ee-kbas-in-gee_assets_current.json",
+      "rel": "child",
+      "title": "projects_ee-kbas-in-gee_assets_current",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "BirdLife International",
+  "type": "Catalog"
+}

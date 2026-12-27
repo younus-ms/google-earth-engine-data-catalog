@@ -1,0 +1,36 @@
+{
+  "description": "Overture Maps Foundation is a collaborative effort to develop\ninteroperable open map data. The foundation produces open map data\ncontaining nearly 4.2 billion features organized into six themes:\nAddresses, Base, Buildings, Divisions, Places, and Transportation.\n\nThe data is released monthly and is available as cloud-native GeoParquet\nfiles. Overture data is accessible in Google BigQuery as part of the\nGoogle Cloud Public Dataset Program, with the data being listed and\nmaintained by CARTO.\n",
+  "gee:publisher": {
+    "contactDisplay": "CARTO",
+    "contactLink": "mailto:support@carto.com",
+    "link": "https://overturemaps.org/",
+    "type": "PUBLISHER"
+  },
+  "id": "overture-maps",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/overture-maps/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/overture-maps/overture-maps_places_place.json",
+      "rel": "child",
+      "title": "overture-maps_places_place",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "Overture Maps",
+  "type": "Catalog"
+}

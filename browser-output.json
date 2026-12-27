@@ -1,0 +1,842 @@
+{
+  "ar": {
+    "overview": [
+      "1,209",
+      "208",
+      "777",
+      "152"
+    ],
+    "comparison": [
+      [
+        "985",
+        "208",
+        "173"
+      ],
+      [
+        "985",
+        "208",
+        "173"
+      ],
+      [
+        "994",
+        "217",
+        "178"
+      ],
+      [
+        "984",
+        "207",
+        "172"
+      ],
+      [
+        "984",
+        "207",
+        "172"
+      ]
+    ],
+    "starts": [
+      [
+        "2000",
+        "202"
+      ],
+      [
+        "2001",
+        "71"
+      ],
+      [
+        "2002",
+        "72"
+      ],
+      [
+        "2003",
+        "12"
+      ],
+      [
+        "2004",
+        "1"
+      ],
+      [
+        "2005",
+        "1"
+      ],
+      [
+        "2006",
+        "25"
+      ],
+      [
+        "2007",
+        "14"
+      ],
+      [
+        "2008",
+        "2"
+      ],
+      [
+        "2009",
+        "17"
+      ],
+      [
+        "2010",
+        "30"
+      ],
+      [
+        "2011",
+        "3"
+      ],
+      [
+        "2012",
+        "41"
+      ],
+      [
+        "2013",
+        "22"
+      ],
+      [
+        "2014",
+        "25"
+      ],
+      [
+        "2015",
+        "38"
+      ],
+      [
+        "2016",
+        "14"
+      ],
+      [
+        "2017",
+        "31"
+      ],
+      [
+        "2018",
+        "69"
+      ],
+      [
+        "2019",
+        "37"
+      ],
+      [
+        "2020",
+        "44"
+      ],
+      [
+        "2021",
+        "26"
+      ],
+      [
+        "2022",
+        "33"
+      ],
+      [
+        "2023",
+        "37"
+      ],
+      [
+        "2024",
+        "20"
+      ],
+      [
+        "2025",
+        "37"
+      ],
+      [
+        "2026",
+        "9"
+      ]
+    ],
+    "overlap": [
+      [
+        "2000",
+        "451"
+      ],
+      [
+        "2001",
+        "485"
+      ],
+      [
+        "2002",
+        "554"
+      ],
+      [
+        "2003",
+        "554"
+      ],
+      [
+        "2004",
+        "555"
+      ],
+      [
+        "2005",
+        "556"
+      ],
+      [
+        "2006",
+        "580"
+      ],
+      [
+        "2007",
+        "594"
+      ],
+      [
+        "2008",
+        "596"
+      ],
+      [
+        "2009",
+        "608"
+      ],
+      [
+        "2010",
+        "632"
+      ],
+      [
+        "2011",
+        "612"
+      ],
+      [
+        "2012",
+        "626"
+      ],
+      [
+        "2013",
+        "639"
+      ],
+      [
+        "2014",
+        "652"
+      ],
+      [
+        "2015",
+        "666"
+      ],
+      [
+        "2016",
+        "660"
+      ],
+      [
+        "2017",
+        "665"
+      ],
+      [
+        "2018",
+        "642"
+      ],
+      [
+        "2019",
+        "630"
+      ],
+      [
+        "2020",
+        "634"
+      ],
+      [
+        "2021",
+        "581"
+      ],
+      [
+        "2022",
+        "556"
+      ],
+      [
+        "2023",
+        "560"
+      ],
+      [
+        "2024",
+        "462"
+      ],
+      [
+        "2025",
+        "408"
+      ],
+      [
+        "2026",
+        "342"
+      ]
+    ],
+    "time_projection": [
+      "208",
+      "41.6",
+      "40"
+    ],
+    "readiness_projection": [
+      "907",
+      "1,209",
+      "77.09%",
+      "182"
+    ],
+    "analyses": {
+      "geo:eg": "21.12%",
+      "readygeo:eg": "173",
+      "geo:ly": "21.12%",
+      "readygeo:ly": "173",
+      "overlap:ly": "99.04%",
+      "geo:sd": "21.83%",
+      "readygeo:sd": "178",
+      "overlap:sd": "95.85%",
+      "geo:ps": "21.04%",
+      "readygeo:ps": "172",
+      "overlap:ps": "99.52%",
+      "geo:il": "21.04%",
+      "readygeo:il": "172",
+      "overlap:il": "99.52%",
+      "cairo:agriculture": "0%",
+      "cairo:atmosphere": "27.27%",
+      "cairo:cryosphere": "33.33%",
+      "cairo:ecosystems": "36.36%",
+      "cairo:elevation-topography": "32.56%",
+      "cairo:fire": "31.58%",
+      "cairo:forest-biomass": "64.1%",
+      "cairo:infrastructure-boundaries": "28.57%",
+      "cairo:landuse-landcover": "15.63%",
+      "cairo:oceans": "100%",
+      "cairo:orthophotos": "0%",
+      "cairo:plant-productivity": "54.55%",
+      "cairo:population": "94.74%",
+      "cairo:precipitation": "77.78%",
+      "cairo:satellite-imagery": "50%",
+      "cairo:soil": "90.91%",
+      "cairo:surface-ground-water": "97.3%",
+      "cairo:vegetation-indices": "—",
+      "cairo:water-vapor": "29.79%",
+      "cairo:weather-and-climate": "44%",
+      "share:agriculture": "2.4%",
+      "dep:agriculture": "28.08 نقطة مئوية",
+      "share:atmosphere": "6.04%",
+      "dep:atmosphere": "-11.3 نقطة مئوية",
+      "share:cryosphere": "1.65%",
+      "dep:cryosphere": "10.86 نقطة مئوية",
+      "share:ecosystems": "1.99%",
+      "dep:ecosystems": "-24.81 نقطة مئوية",
+      "share:elevation-topography": "5.05%",
+      "dep:elevation-topography": "-4.89 نقطة مئوية",
+      "share:fire": "3.72%",
+      "dep:fire": "-6.79 نقطة مئوية",
+      "share:forest-biomass": "6.87%",
+      "dep:forest-biomass": "8.82 نقطة مئوية",
+      "share:infrastructure-boundaries": "4.3%",
+      "dep:infrastructure-boundaries": "12.77 نقطة مئوية",
+      "share:landuse-landcover": "4.88%",
+      "dep:landuse-landcover": "8.29 نقطة مئوية",
+      "share:oceans": "5.46%",
+      "dep:oceans": "-14.5 نقطة مئوية",
+      "share:orthophotos": "1.32%",
+      "dep:orthophotos": "-24.64 نقطة مئوية",
+      "share:plant-productivity": "3.23%",
+      "dep:plant-productivity": "11.97 نقطة مئوية",
+      "share:population": "5.21%",
+      "dep:population": "6.16 نقطة مئوية",
+      "share:precipitation": "2.73%",
+      "dep:precipitation": "-18.77 نقطة مئوية",
+      "share:satellite-imagery": "15.8%",
+      "dep:satellite-imagery": "-6.5 نقطة مئوية",
+      "share:soil": "3.97%",
+      "dep:soil": "-16.65 نقطة مئوية",
+      "share:surface-ground-water": "8.44%",
+      "dep:surface-ground-water": "1.28 نقطة مئوية",
+      "share:vegetation-indices": "7.44%",
+      "dep:vegetation-indices": "12.14 نقطة مئوية",
+      "share:water-vapor": "5.46%",
+      "dep:water-vapor": "-0.08 نقطة مئوية",
+      "share:weather-and-climate": "9.93%",
+      "dep:weather-and-climate": "-3.87 نقطة مئوية",
+      "time:agriculture": "6",
+      "time:atmosphere": "31",
+      "time:cryosphere": "-8",
+      "time:ecosystems": "5",
+      "time:elevation-topography": "-14",
+      "time:fire": "3",
+      "time:forest-biomass": "11",
+      "time:infrastructure-boundaries": "23",
+      "time:landuse-landcover": "-8",
+      "time:oceans": "7",
+      "time:orthophotos": "2",
+      "time:plant-productivity": "-16",
+      "time:population": "11",
+      "time:precipitation": "-7",
+      "time:satellite-imagery": "-5",
+      "time:soil": "-16",
+      "time:surface-ground-water": "-30",
+      "time:vegetation-indices": "-55",
+      "time:water-vapor": "-7",
+      "time:weather-and-climate": "-36",
+      "nc:agriculture": "0%",
+      "bands:agriculture": "1",
+      "nc:atmosphere": "1.37%",
+      "bands:atmosphere": "10",
+      "nc:cryosphere": "0%",
+      "bands:cryosphere": "9",
+      "nc:ecosystems": "16.67%",
+      "bands:ecosystems": "2",
+      "nc:elevation-topography": "24.59%",
+      "bands:elevation-topography": "1",
+      "nc:fire": "0%",
+      "bands:fire": "4",
+      "nc:forest-biomass": "1.2%",
+      "bands:forest-biomass": "4",
+      "nc:infrastructure-boundaries": "1.92%",
+      "bands:infrastructure-boundaries": "—",
+      "nc:landuse-landcover": "3.39%",
+      "bands:landuse-landcover": "9",
+      "nc:oceans": "3.03%",
+      "bands:oceans": "5",
+      "nc:orthophotos": "0%",
+      "bands:orthophotos": "3",
+      "nc:plant-productivity": "0%",
+      "bands:plant-productivity": "3",
+      "nc:population": "1.59%",
+      "bands:population": "1",
+      "nc:precipitation": "3.03%",
+      "bands:precipitation": "5",
+      "nc:satellite-imagery": "1.57%",
+      "bands:satellite-imagery": "13.5",
+      "nc:soil": "0%",
+      "bands:soil": "5",
+      "nc:surface-ground-water": "0.98%",
+      "bands:surface-ground-water": "2",
+      "nc:vegetation-indices": "13.33%",
+      "bands:vegetation-indices": "1",
+      "nc:water-vapor": "0%",
+      "bands:water-vapor": "2",
+      "nc:weather-and-climate": "6.67%",
+      "bands:weather-and-climate": "10",
+      "global:world": "64.27%",
+      "global:open": "0.5%",
+      "global:bad": "0.08%",
+      "global:future": "2.56%",
+      "global:noBands": "11.58%",
+      "global:shareAlike": "5.38%",
+      "global:ncAll": "4.05%",
+      "pub:MODIS": "14.31%",
+      "pub:NASA": "8.6%",
+      "pub:NOAA": "5.96%",
+      "pub:LANDSAT": "5.62%",
+      "pub:COPERNICUS": "4.71%",
+      "pub:JRC": "4.22%",
+      "pub:USGS": "3.14%",
+      "pub:WWF": "2.65%",
+      "status:deprecated": "24.32%",
+      "status:ready": "75.02%",
+      "status:beta": "0.66%"
+    }
+  },
+  "en": {
+    "overview": [
+      "1,209",
+      "208",
+      "777",
+      "152"
+    ],
+    "comparison": [
+      [
+        "985",
+        "208",
+        "173"
+      ],
+      [
+        "985",
+        "208",
+        "173"
+      ],
+      [
+        "994",
+        "217",
+        "178"
+      ],
+      [
+        "984",
+        "207",
+        "172"
+      ],
+      [
+        "984",
+        "207",
+        "172"
+      ]
+    ],
+    "starts": [
+      [
+        "2000",
+        "202"
+      ],
+      [
+        "2001",
+        "71"
+      ],
+      [
+        "2002",
+        "72"
+      ],
+      [
+        "2003",
+        "12"
+      ],
+      [
+        "2004",
+        "1"
+      ],
+      [
+        "2005",
+        "1"
+      ],
+      [
+        "2006",
+        "25"
+      ],
+      [
+        "2007",
+        "14"
+      ],
+      [
+        "2008",
+        "2"
+      ],
+      [
+        "2009",
+        "17"
+      ],
+      [
+        "2010",
+        "30"
+      ],
+      [
+        "2011",
+        "3"
+      ],
+      [
+        "2012",
+        "41"
+      ],
+      [
+        "2013",
+        "22"
+      ],
+      [
+        "2014",
+        "25"
+      ],
+      [
+        "2015",
+        "38"
+      ],
+      [
+        "2016",
+        "14"
+      ],
+      [
+        "2017",
+        "31"
+      ],
+      [
+        "2018",
+        "69"
+      ],
+      [
+        "2019",
+        "37"
+      ],
+      [
+        "2020",
+        "44"
+      ],
+      [
+        "2021",
+        "26"
+      ],
+      [
+        "2022",
+        "33"
+      ],
+      [
+        "2023",
+        "37"
+      ],
+      [
+        "2024",
+        "20"
+      ],
+      [
+        "2025",
+        "37"
+      ],
+      [
+        "2026",
+        "9"
+      ]
+    ],
+    "overlap": [
+      [
+        "2000",
+        "451"
+      ],
+      [
+        "2001",
+        "485"
+      ],
+      [
+        "2002",
+        "554"
+      ],
+      [
+        "2003",
+        "554"
+      ],
+      [
+        "2004",
+        "555"
+      ],
+      [
+        "2005",
+        "556"
+      ],
+      [
+        "2006",
+        "580"
+      ],
+      [
+        "2007",
+        "594"
+      ],
+      [
+        "2008",
+        "596"
+      ],
+      [
+        "2009",
+        "608"
+      ],
+      [
+        "2010",
+        "632"
+      ],
+      [
+        "2011",
+        "612"
+      ],
+      [
+        "2012",
+        "626"
+      ],
+      [
+        "2013",
+        "639"
+      ],
+      [
+        "2014",
+        "652"
+      ],
+      [
+        "2015",
+        "666"
+      ],
+      [
+        "2016",
+        "660"
+      ],
+      [
+        "2017",
+        "665"
+      ],
+      [
+        "2018",
+        "642"
+      ],
+      [
+        "2019",
+        "630"
+      ],
+      [
+        "2020",
+        "634"
+      ],
+      [
+        "2021",
+        "581"
+      ],
+      [
+        "2022",
+        "556"
+      ],
+      [
+        "2023",
+        "560"
+      ],
+      [
+        "2024",
+        "462"
+      ],
+      [
+        "2025",
+        "408"
+      ],
+      [
+        "2026",
+        "342"
+      ]
+    ],
+    "time_projection": [
+      "208",
+      "41.6",
+      "40"
+    ],
+    "readiness_projection": [
+      "907",
+      "1,209",
+      "77.09%",
+      "182"
+    ],
+    "analyses": {
+      "geo:eg": "21.12%",
+      "readygeo:eg": "173",
+      "geo:ly": "21.12%",
+      "readygeo:ly": "173",
+      "overlap:ly": "99.04%",
+      "geo:sd": "21.83%",
+      "readygeo:sd": "178",
+      "overlap:sd": "95.85%",
+      "geo:ps": "21.04%",
+      "readygeo:ps": "172",
+      "overlap:ps": "99.52%",
+      "geo:il": "21.04%",
+      "readygeo:il": "172",
+      "overlap:il": "99.52%",
+      "cairo:agriculture": "0%",
+      "cairo:atmosphere": "27.27%",
+      "cairo:cryosphere": "33.33%",
+      "cairo:ecosystems": "36.36%",
+      "cairo:elevation-topography": "32.56%",
+      "cairo:fire": "31.58%",
+      "cairo:forest-biomass": "64.1%",
+      "cairo:infrastructure-boundaries": "28.57%",
+      "cairo:landuse-landcover": "15.63%",
+      "cairo:oceans": "100%",
+      "cairo:orthophotos": "0%",
+      "cairo:plant-productivity": "54.55%",
+      "cairo:population": "94.74%",
+      "cairo:precipitation": "77.78%",
+      "cairo:satellite-imagery": "50%",
+      "cairo:soil": "90.91%",
+      "cairo:surface-ground-water": "97.3%",
+      "cairo:vegetation-indices": "—",
+      "cairo:water-vapor": "29.79%",
+      "cairo:weather-and-climate": "44%",
+      "share:agriculture": "2.4%",
+      "dep:agriculture": "28.08 percentage points",
+      "share:atmosphere": "6.04%",
+      "dep:atmosphere": "-11.3 percentage points",
+      "share:cryosphere": "1.65%",
+      "dep:cryosphere": "10.86 percentage points",
+      "share:ecosystems": "1.99%",
+      "dep:ecosystems": "-24.81 percentage points",
+      "share:elevation-topography": "5.05%",
+      "dep:elevation-topography": "-4.89 percentage points",
+      "share:fire": "3.72%",
+      "dep:fire": "-6.79 percentage points",
+      "share:forest-biomass": "6.87%",
+      "dep:forest-biomass": "8.82 percentage points",
+      "share:infrastructure-boundaries": "4.3%",
+      "dep:infrastructure-boundaries": "12.77 percentage points",
+      "share:landuse-landcover": "4.88%",
+      "dep:landuse-landcover": "8.29 percentage points",
+      "share:oceans": "5.46%",
+      "dep:oceans": "-14.5 percentage points",
+      "share:orthophotos": "1.32%",
+      "dep:orthophotos": "-24.64 percentage points",
+      "share:plant-productivity": "3.23%",
+      "dep:plant-productivity": "11.97 percentage points",
+      "share:population": "5.21%",
+      "dep:population": "6.16 percentage points",
+      "share:precipitation": "2.73%",
+      "dep:precipitation": "-18.77 percentage points",
+      "share:satellite-imagery": "15.8%",
+      "dep:satellite-imagery": "-6.5 percentage points",
+      "share:soil": "3.97%",
+      "dep:soil": "-16.65 percentage points",
+      "share:surface-ground-water": "8.44%",
+      "dep:surface-ground-water": "1.28 percentage points",
+      "share:vegetation-indices": "7.44%",
+      "dep:vegetation-indices": "12.14 percentage points",
+      "share:water-vapor": "5.46%",
+      "dep:water-vapor": "-0.08 percentage points",
+      "share:weather-and-climate": "9.93%",
+      "dep:weather-and-climate": "-3.87 percentage points",
+      "time:agriculture": "6",
+      "time:atmosphere": "31",
+      "time:cryosphere": "-8",
+      "time:ecosystems": "5",
+      "time:elevation-topography": "-14",
+      "time:fire": "3",
+      "time:forest-biomass": "11",
+      "time:infrastructure-boundaries": "23",
+      "time:landuse-landcover": "-8",
+      "time:oceans": "7",
+      "time:orthophotos": "2",
+      "time:plant-productivity": "-16",
+      "time:population": "11",
+      "time:precipitation": "-7",
+      "time:satellite-imagery": "-5",
+      "time:soil": "-16",
+      "time:surface-ground-water": "-30",
+      "time:vegetation-indices": "-55",
+      "time:water-vapor": "-7",
+      "time:weather-and-climate": "-36",
+      "nc:agriculture": "0%",
+      "bands:agriculture": "1",
+      "nc:atmosphere": "1.37%",
+      "bands:atmosphere": "10",
+      "nc:cryosphere": "0%",
+      "bands:cryosphere": "9",
+      "nc:ecosystems": "16.67%",
+      "bands:ecosystems": "2",
+      "nc:elevation-topography": "24.59%",
+      "bands:elevation-topography": "1",
+      "nc:fire": "0%",
+      "bands:fire": "4",
+      "nc:forest-biomass": "1.2%",
+      "bands:forest-biomass": "4",
+      "nc:infrastructure-boundaries": "1.92%",
+      "bands:infrastructure-boundaries": "—",
+      "nc:landuse-landcover": "3.39%",
+      "bands:landuse-landcover": "9",
+      "nc:oceans": "3.03%",
+      "bands:oceans": "5",
+      "nc:orthophotos": "0%",
+      "bands:orthophotos": "3",
+      "nc:plant-productivity": "0%",
+      "bands:plant-productivity": "3",
+      "nc:population": "1.59%",
+      "bands:population": "1",
+      "nc:precipitation": "3.03%",
+      "bands:precipitation": "5",
+      "nc:satellite-imagery": "1.57%",
+      "bands:satellite-imagery": "13.5",
+      "nc:soil": "0%",
+      "bands:soil": "5",
+      "nc:surface-ground-water": "0.98%",
+      "bands:surface-ground-water": "2",
+      "nc:vegetation-indices": "13.33%",
+      "bands:vegetation-indices": "1",
+      "nc:water-vapor": "0%",
+      "bands:water-vapor": "2",
+      "nc:weather-and-climate": "6.67%",
+      "bands:weather-and-climate": "10",
+      "global:world": "64.27%",
+      "global:open": "0.5%",
+      "global:bad": "0.08%",
+      "global:future": "2.56%",
+      "global:noBands": "11.58%",
+      "global:shareAlike": "5.38%",
+      "global:ncAll": "4.05%",
+      "pub:MODIS": "14.31%",
+      "pub:NASA": "8.6%",
+      "pub:NOAA": "5.96%",
+      "pub:LANDSAT": "5.62%",
+      "pub:COPERNICUS": "4.71%",
+      "pub:JRC": "4.22%",
+      "pub:USGS": "3.14%",
+      "pub:WWF": "2.65%",
+      "status:deprecated": "24.32%",
+      "status:ready": "75.02%",
+      "status:beta": "0.66%"
+    }
+  }
+}

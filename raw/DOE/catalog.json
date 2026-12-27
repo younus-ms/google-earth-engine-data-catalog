@@ -1,0 +1,30 @@
+{
+  "description": "[LandScan High Definition (HD)](https://landscan.ornl.gov) dataset from\nthe [Department of Energy (DOE)](https://www.energy.gov/)\n[Oak Ridge National Laboratory (ORNL)](https://www.ornl.gov/).\n",
+  "id": "DOE",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/DOE/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/DOE/DOE_ORNL_LandScan_HD_Ukraine_202201.json",
+      "rel": "child",
+      "title": "DOE_ORNL_LandScan_HD_Ukraine_202201",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "DOE",
+  "type": "Catalog"
+}

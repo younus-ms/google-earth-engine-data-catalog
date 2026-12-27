@@ -1,0 +1,120 @@
+{
+  "description": "Gridded Population of World (GPW) datasets from [International Earth Science Information Network (CIESIN)](https://ciesin.columbia.edu).\n",
+  "id": "CIESIN",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CIESIN/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CIESIN/CIESIN_GPWv411_GPW_Basic_Demographic_Characteristics.json",
+      "rel": "child",
+      "title": "CIESIN_GPWv411_GPW_Basic_Demographic_Characteristics",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CIESIN/CIESIN_GPWv411_GPW_Data_Context.json",
+      "rel": "child",
+      "title": "CIESIN_GPWv411_GPW_Data_Context",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CIESIN/CIESIN_GPWv411_GPW_Land_Area.json",
+      "rel": "child",
+      "title": "CIESIN_GPWv411_GPW_Land_Area",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CIESIN/CIESIN_GPWv411_GPW_Mean_Administrative_Unit_Area.json",
+      "rel": "child",
+      "title": "CIESIN_GPWv411_GPW_Mean_Administrative_Unit_Area",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CIESIN/CIESIN_GPWv411_GPW_National_Identifier_Grid.json",
+      "rel": "child",
+      "title": "CIESIN_GPWv411_GPW_National_Identifier_Grid",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CIESIN/CIESIN_GPWv411_GPW_Population_Count.json",
+      "rel": "child",
+      "title": "CIESIN_GPWv411_GPW_Population_Count",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CIESIN/CIESIN_GPWv411_GPW_Population_Density.json",
+      "rel": "child",
+      "title": "CIESIN_GPWv411_GPW_Population_Density",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CIESIN/CIESIN_GPWv411_GPW_UNWPP-Adjusted_Population_Count.json",
+      "rel": "child",
+      "title": "CIESIN_GPWv411_GPW_UNWPP-Adjusted_Population_Count",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CIESIN/CIESIN_GPWv411_GPW_UNWPP-Adjusted_Population_Density.json",
+      "rel": "child",
+      "title": "CIESIN_GPWv411_GPW_UNWPP-Adjusted_Population_Density",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CIESIN/CIESIN_GPWv411_GPW_Water_Area.json",
+      "rel": "child",
+      "title": "CIESIN_GPWv411_GPW_Water_Area",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CIESIN/CIESIN_GPWv411_GPW_Water_Mask.json",
+      "rel": "child",
+      "title": "CIESIN_GPWv411_GPW_Water_Mask",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CIESIN/CIESIN_GPWv4_ancillary-data-grids.json",
+      "rel": "child",
+      "title": "CIESIN_GPWv4_ancillary-data-grids",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CIESIN/CIESIN_GPWv4_population-count.json",
+      "rel": "child",
+      "title": "CIESIN_GPWv4_population-count",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CIESIN/CIESIN_GPWv4_population-density.json",
+      "rel": "child",
+      "title": "CIESIN_GPWv4_population-density",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CIESIN/CIESIN_GPWv4_unwpp-adjusted-population-count.json",
+      "rel": "child",
+      "title": "CIESIN_GPWv4_unwpp-adjusted-population-count",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CIESIN/CIESIN_GPWv4_unwpp-adjusted-population-density.json",
+      "rel": "child",
+      "title": "CIESIN_GPWv4_unwpp-adjusted-population-density",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "CIESIN",
+  "type": "Catalog"
+}

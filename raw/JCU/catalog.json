@@ -1,0 +1,30 @@
+{
+  "description": "Dataset from [James Cook University (JCU)](https://www.jcu.edu.au/).",
+  "id": "JCU",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JCU/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JCU/JCU_Murray_GIC_global_tidal_wetland_change_2019.json",
+      "rel": "child",
+      "title": "JCU_Murray_GIC_global_tidal_wetland_change_2019",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "JCU",
+  "type": "Catalog"
+}

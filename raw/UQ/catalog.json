@@ -1,0 +1,42 @@
+{
+  "description": "The [Murray Global Intertidal Change](https://doi.org/10.1038/s41586-018-0805-8)\ndatasets from [University of Queensland (UQ)](https://www.uq.edu.au/).\n\nSee also the [Murray Global Tidal Wetland Change Dataset](JCU_Murray_GIC_global_tidal_wetland_change_2019)\nfor maps of the global extent of tidal wetlands and their change.\n",
+  "id": "UQ",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UQ/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UQ/UQ_murray_Intertidal_v1_1_data_mask.json",
+      "rel": "child",
+      "title": "UQ_murray_Intertidal_v1_1_data_mask",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UQ/UQ_murray_Intertidal_v1_1_global_intertidal.json",
+      "rel": "child",
+      "title": "UQ_murray_Intertidal_v1_1_global_intertidal",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UQ/UQ_murray_Intertidal_v1_1_qa_pixel_count.json",
+      "rel": "child",
+      "title": "UQ_murray_Intertidal_v1_1_qa_pixel_count",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "UQ",
+  "type": "Catalog"
+}

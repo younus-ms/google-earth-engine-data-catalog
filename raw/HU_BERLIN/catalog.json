@@ -1,0 +1,36 @@
+{
+  "description": "Datasets created by Humboldt University of Berlin.",
+  "id": "HU_BERLIN",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/HU_BERLIN/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/HU_BERLIN/HU_BERLIN_EPFD_V2_points.json",
+      "rel": "child",
+      "title": "HU_BERLIN_EPFD_V2_points",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/HU_BERLIN/HU_BERLIN_EPFD_V2_polygons.json",
+      "rel": "child",
+      "title": "HU_BERLIN_EPFD_V2_polygons",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "HU_BERLIN",
+  "type": "Catalog"
+}

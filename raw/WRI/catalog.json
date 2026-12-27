@@ -1,0 +1,96 @@
+{
+  "description": "Datasets from the [World Resources Institute (WRI)](https://www.wri.org).\n",
+  "id": "WRI",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WRI/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WRI/WRI_Aqueduct_Flood_Hazard_Maps_V2.json",
+      "rel": "child",
+      "title": "WRI_Aqueduct_Flood_Hazard_Maps_V2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WRI/WRI_Aqueduct_Water_Risk_V4_baseline_annual.json",
+      "rel": "child",
+      "title": "WRI_Aqueduct_Water_Risk_V4_baseline_annual",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WRI/WRI_Aqueduct_Water_Risk_V4_baseline_monthly.json",
+      "rel": "child",
+      "title": "WRI_Aqueduct_Water_Risk_V4_baseline_monthly",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WRI/WRI_Aqueduct_Water_Risk_V4_future_annual.json",
+      "rel": "child",
+      "title": "WRI_Aqueduct_Water_Risk_V4_future_annual",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WRI/WRI_GFW_FORMA_alerts.json",
+      "rel": "child",
+      "title": "WRI_GFW_FORMA_alerts",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WRI/WRI_GFW_FORMA_raw_output_firms.json",
+      "rel": "child",
+      "title": "WRI_GFW_FORMA_raw_output_firms",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WRI/WRI_GFW_FORMA_raw_output_ndvi.json",
+      "rel": "child",
+      "title": "WRI_GFW_FORMA_raw_output_ndvi",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WRI/WRI_GFW_FORMA_thresholds.json",
+      "rel": "child",
+      "title": "WRI_GFW_FORMA_thresholds",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WRI/WRI_GFW_FORMA_vegetation_tstats.json",
+      "rel": "child",
+      "title": "WRI_GFW_FORMA_vegetation_tstats",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WRI/WRI_GPPD_power_plants.json",
+      "rel": "child",
+      "title": "WRI_GPPD_power_plants",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WRI/WRI_SBTN_naturalLands_v1_2020.json",
+      "rel": "child",
+      "title": "WRI_SBTN_naturalLands_v1_2020",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WRI/WRI_SBTN_naturalLands_v1_1_2020.json",
+      "rel": "child",
+      "title": "WRI_SBTN_naturalLands_v1_1_2020",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "WRI",
+  "type": "Catalog"
+}

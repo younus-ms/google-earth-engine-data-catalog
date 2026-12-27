@@ -1,0 +1,36 @@
+{
+  "description": "[Total Ozone Mapping Spectrometer (TOMS)](https://ozoneaq.gsfc.nasa.gov/missions/)\ndataset.\n",
+  "id": "TOMS",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TOMS/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TOMS/TOMS_MERGED.json",
+      "rel": "child",
+      "title": "TOMS_MERGED",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TOMS/TOMS_MERGED_V4.json",
+      "rel": "child",
+      "title": "TOMS_MERGED_V4",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "TOMS",
+  "type": "Catalog"
+}

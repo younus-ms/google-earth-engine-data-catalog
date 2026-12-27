@@ -1,0 +1,48 @@
+{
+  "description": "Orthophotos of Estonia.\nAn orthophoto is an aerial photograph or satellite imagery geometrically\ncorrected such that the scale is uniform.\n\nThis catalog is dedicated to Estonia Orthophotos from a variety of sources.\n",
+  "id": "Estonia",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Estonia/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Estonia/Estonia_Maamet_orthos_rgb.json",
+      "rel": "child",
+      "title": "Estonia_Maamet_orthos_rgb",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Estonia/Estonia_Maamet_orthos_mono.json",
+      "rel": "child",
+      "title": "Estonia_Maamet_orthos_mono",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Estonia/Estonia_Maamet_orthos_rgb_low_flying.json",
+      "rel": "child",
+      "title": "Estonia_Maamet_orthos_rgb_low_flying",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Estonia/Estonia_Maamet_orthos_mono_low_flying.json",
+      "rel": "child",
+      "title": "Estonia_Maamet_orthos_mono_low_flying",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "Estonia",
+  "type": "Catalog"
+}

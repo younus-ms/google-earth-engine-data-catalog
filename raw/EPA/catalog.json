@@ -1,0 +1,36 @@
+{
+  "description": "[Ecoregions](https://www.epa.gov/eco-research/ecoregions) datasets from the\n[U.S. Environmental Protection Agency (USEPA)](https://www.epa.gov/).\n",
+  "id": "EPA",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/EPA/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/EPA/EPA_Ecoregions_2013_L3.json",
+      "rel": "child",
+      "title": "EPA_Ecoregions_2013_L3",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/EPA/EPA_Ecoregions_2013_L4.json",
+      "rel": "child",
+      "title": "EPA_Ecoregions_2013_L4",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "EPA",
+  "type": "Catalog"
+}

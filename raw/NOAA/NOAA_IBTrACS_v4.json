@@ -1,0 +1,1032 @@
+{
+  "description": "The International Best Track Archive for Climate Stewardship (IBTrACS)\nprovides location and intensity for global tropical cyclones. The data span\nfrom the 1840s to present, generally providing data at 3-hour intervals.\nWhile the best track data is focused on position and intensity\n(maximum sustained wind speed or minimum central pressure), other parameters\nare provided by some agencies (e.g., radius of maximum winds, environmental\npressure, radius of hurricane force winds, etc.) and are likewise provided\nin IBTrACS. Files are available subset by Basin or time period, where basins\ninclude: East Pacific, North Atlantic, North Indian, South Atlantic,\nSouth Indian, South Pacific, and the West Pacific.\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          0.4,
+          180,
+          63.1
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "1842-10-25T00:00:00Z",
+          "2024-05-19T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "weather-and-climate"
+  ],
+  "gee:terms_of_use": "NOAA data, information, and products, regardless of the method of delivery,\nare not subject to copyright and carry no restrictions on their subsequent\nuse by the public. Once obtained, they may be put to any lawful use.\n",
+  "gee:type": "table",
+  "id": "NOAA/IBTrACS/v4",
+  "keywords": [
+    "climate",
+    "hurricane",
+    "noaa",
+    "table",
+    "weather",
+    "weather-and-climate"
+  ],
+  "license": "proprietary",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_IBTrACS_v4.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/NOAA/NOAA_IBTrACS_v4",
+      "rel": "related",
+      "title": "Run the example for NOAA/IBTrACS/v4 in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/NOAA/NOAA_IBTrACS_v4_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_IBTrACS_v4#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/NOAA/NOAA_IBTrACS_v4_FeatureView",
+      "rel": "related",
+      "title": "Run the example for NOAA/IBTrACS/v4 in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r00/access/csv/ibtracs.ALL.list.v04r00.csv",
+      "rel": "source"
+    }
+  ],
+  "providers": [
+    {
+      "name": "NOAA NCEI",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://www.ncei.noaa.gov/products/international-best-track-archive"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_IBTrACS_v4"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "gee:feature_view_ingestion_params": {
+      "max_features_per_tile": 6000,
+      "prerender_tiles": true,
+      "thinning_ranking": [
+        ".minZoomLevel DESC"
+      ],
+      "thinning_strategy": "GLOBALLY_CONSISTENT",
+      "z_order_ranking": [
+        "SID ASC"
+      ]
+    },
+    "gee:schema": [
+      {
+        "description": "Storm Identifier",
+        "name": "SID",
+        "type": "STRING"
+      },
+      {
+        "description": "Year in which the storm occurred",
+        "name": "SEASON",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "The cardinal number of the system for that season.\nThe count includes all basins, so this will not be continuous for\nbasin files.\n",
+        "name": "NUMBER",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Basins include:\n\n* NA: North Atlantic\n* EP: Eastern North Pacific\n* WP: Western North Pacific\n* NI: North Indian\n* SI: South Indian\n* SP: Southern Pacific\n* SA: South Atlantic\n* MM: Missing - should not appear in final IBTrACS product\n",
+        "name": "BASIN",
+        "type": "STRING"
+      },
+      {
+        "description": "Subbasins include:\n\n* MM: missing - no sub basin for this basin\n  (no subbasins provided for WP, SI)\n* CS: Caribbean Sea\n* GM: Gulf of Mexico\n* CP: Central Pacific\n* BB: Bay of Bengal\n* AS: Arabian Sea\n* WA: Western Australia\n* EA: Eastern Australia\n",
+        "name": "SUBBASIN",
+        "type": "STRING"
+      },
+      {
+        "description": "Name provided by the agency",
+        "name": "NAME",
+        "type": "STRING"
+      },
+      {
+        "description": "ISO Time provided in Universal Time Coordinates (UTC).\nFormat is YYYY-MM-DD HH:mm:ss\nMost points are provided at 6 hour intervals.\nSome agencies provided 3 hour points (e.g., New Delhi) or times at\nimportant observations (e.g.,landfall times in the North Atlantic,etc)\n",
+        "name": "ISO_TIME",
+        "type": "STRING"
+      },
+      {
+        "description": "Combined storm type.\nThis is assigned based on all available storm types.\nValues:\n\n* DS: Disturbance\n* TS: Tropical\n* ET: Extratropical\n* SS: Subtropical\n* NR: Not reported\n* MX: Mixture (contradicting nature reports from different agencies)\n",
+        "name": "NATURE",
+        "type": "STRING"
+      },
+      {
+        "description": "Maximum sustained wind speed from the WMO agency for the current\nlocation.\nNO adjustment is made for differences in wind speed averaging periods.\nhurdat/atcf = North Atlantic - U.S. Miami (NOAA NHC) - 1-minute winds\ntokyo = RSMC Tokyo (JMA) - 10-minute\nnewdelhi = RSMC New Delhi (IMD) - 3-minute\nreunion = RSMC La Reunion (MFLR) - 10 minute\nbom = Australian TCWCs (TCWC Perth, Darwin, Brisbane) - 10-minute\nnadi = RSMC Nadi (FMS) - 10 minute\nwellington = TCWC Wellington (NZMS) - 10-minute\n",
+        "name": "WMO_WIND",
+        "type": "DOUBLE",
+        "units": "kt"
+      },
+      {
+        "description": "Minimum central pressure assigned by the responsible WMO agnecy\n",
+        "name": "WMO_PRES",
+        "type": "DOUBLE",
+        "units": "mbar"
+      },
+      {
+        "description": "This is the reporting agency responsible for the basin as currently\nlisted.It should be noted that many of the agencies did not accept\nofficial WMO responsibility until relatively recently,\ne.g., La Reunion in 1993 or IMD in 1990. Therefore the WMO agency is\nused loosely to describe the currently responsible agency.\n",
+        "name": "WMO_AGENCY",
+        "type": "STRING"
+      },
+      {
+        "description": "Track type\nTropical storms can interact.\nValues:\n\n* PROVISIONAL: Real time data used to populate the position and other\n  parameters of this system.This is a provisional track that will be\n  replaced when reanalysis of the storm is performed. (Usually within\n  2 years of the storm's occurrence)\n* PROVISIONAL_spur: Real time data (see provisional description above)\n  but due to differences in positions between various inputs,\n  algorithm can not identify accurate position. When counting storms,\n  these should not likely be counted. These should be rare for\n  PROVISIONAL data.\n* MAIN: primary track associated with a storm system.\n  This is a track that has had some reanalysis and is higher quality\n  than provisional data.\n* spur: usually short lived tracks associated with a main track and\n  often represents alternate positions at the beginning of a system.\n  Can also represent actual system interactions (e.g., Fujiwhara\n  interactions).\n",
+        "name": "TRACK_TYPE",
+        "type": "STRING"
+      },
+      {
+        "description": "Distance to land from the current position.\nThe land dataset includes all continents and any islands larger than\n1400 km^2. The distance is the nearest at the present time in any\ndirection.\n",
+        "name": "DIST2LAND",
+        "type": "DOUBLE",
+        "units": "km"
+      },
+      {
+        "description": "Nearest location to land within next 6 hours.\nThis can be thought of a landfall flag:\n=0 -- Landfall within 6 hours.\n>0 -- No landfall within next 6 hours.\nCalculations are based on storm center (columns 9,10).\nValues less than 60 nmile likely are impacted by the system even\nthough the center of the system is not over land.\nThe uses the same land mask as DIST2LAND.\n",
+        "name": "LANDFALL",
+        "type": "DOUBLE",
+        "units": "km"
+      },
+      {
+        "description": "Interpolation Flag\nA 14 character flag string which denotes the source of each agency's\nreport.\nValues:\n\n* _: missing reports. No information provided.\n* O: original report as provided by the agency.\n* P: position was interpolated (all variables were\n  interpolated/filled, including intensity)\n* I: Position was provided, but Intensity variables\n  (and likely other variables) were interpolated/filled\n* V: Position and intensity variables are original but\n  some variables were interpolated/filled.\n\nThe order of the 14 characters refers to the following 14 datasets:\n\n* 1: USA Agency (see column 18)\n* 2: Tokyo\n* 3: CMA\n* 4: HKO\n* 5: NewDelhi\n* 6: Reunion\n* 7: BoM\n* 8: Nadi\n* 9: Wellington\n* 10: ds824\n* 11: TD9636\n* 12: TD9635\n* 13: Neumann Southern Hemisphere data set\n* 14: M.L. Chenoweth N Atlantic Historic dataset\n",
+        "name": "IFLAG",
+        "type": "STRING"
+      },
+      {
+        "description": "The agency file providing the information:\nThe representative US agency data is derived from a hierarchical\nselection: the first dataset in the following list to provide\ninformation at the given time is used as the USA_agency.\nValues:\n\n* HURDAT_ATL\n* HURSAT_EPA\n* ATCF (for NA and EP basins only)\n* JTWC_WP\n* JTWC_IO\n* JTWC_EP\n* JTWC_CP\n* JTWC_SH\n* CPHC [separate file provided by CPHC for years 1966-2003, 2008]\n* tcvitals - THIS INDICATES THAT THE DATA ARE PRELIMINARY\n\nWhile these agencies are generally orthogonal, there are cases where\na system is provided in more than one source.\nIn this case, the report from the highest source is used.\nATCF format info from: https://www.nrlmry.navy.mil/atcf_web/docs/database/new/abdeck.txt\nHURDAT2 info from:\nhttp://www.nhc.noaa.gov/data/hurdat/hurdat2-format-atlantic.pdf\n",
+        "name": "USA_AGENCY",
+        "type": "STRING"
+      },
+      {
+        "description": "The ATCF ID is assigned by US agencies and can be used to comparethe\nstorm with other US cyclone-related datasets.\nIf two (or more) ATCF tracks make up one storm, then the IDs are\nseparated by a colon.\nThe format of the ATCF ID is B<bb><nn><yyyy> where bb is the basin ID,\nnn is the number of the\nstorm in that basin and yyyy is the year.\nPossible basin values are:\n\n* AL: North Atlantic\n* SL: South Atlantic\n* EP: East Pacific\n* WP: West Pacific\n* SH: Southern Hemisphere\n* IO: North Indian\n\nFor the provisional data, other basin identifiers were provided that\ninclude:\n\n* CP: Central Pacific\n* SP: South Pacific\n* SI: South Indian\n* AS: Arabian Sea (North Indian)\n* BB: Bay of Bengal (North Indian)\n",
+        "name": "USA_ATCF_ID",
+        "type": "STRING"
+      },
+      {
+        "description": "USA Latitude\n",
+        "name": "USA_LAT",
+        "type": "DOUBLE",
+        "units": "deg"
+      },
+      {
+        "description": "USA Longitude\n",
+        "name": "USA_LON",
+        "type": "DOUBLE",
+        "units": "deg"
+      },
+      {
+        "description": "Record identifier.\nValues:\n\n* C: Closest approach to a coast, not followed by a landfall\n* G: Genesis\n* I: An intensity peak in terms of both pressure and wind\n* L: Landfall (center of system crossing a coastline)\n* P: Minimum in central pressure\n* R: Provides additional detail on the intensity of the cyclone when\n     rapid changes are underway\n* S: Change of status of the system\n* T: Provides additional detail on the track (position) of the cyclone\n* W: Maximum sustained wind speed\n",
+        "name": "USA_RECORD",
+        "type": "STRING"
+      },
+      {
+        "description": "Status of system.\nValues:\n\n* DB: disturbance\n* TD: tropical depression\n* TS: tropical storm\n* TY: typhoon\n* ST: super typhoon\n* TC: tropical cyclone\n* HU,HR: hurricane\n* SD: subtropical depression\n* SS: subtropical storm\n* EX: extratropical systems\n* PT: post tropical\n* IN: inland\n* DS: dissipating\n* LO: low\n* WV: tropical wave\n* ET: extrapolated\n* MD: monsoon depression\n* XX: unknown\n",
+        "name": "USA_STATUS",
+        "type": "STRING"
+      },
+      {
+        "description": "Maximum sustained wind speed in knots: 0 - 300 kts\n",
+        "name": "USA_WIND",
+        "type": "DOUBLE",
+        "units": "kt"
+      },
+      {
+        "description": "Minimum sea level pressure, 850 - 1050 mb.\n",
+        "name": "USA_PRES",
+        "type": "DOUBLE",
+        "units": "mbar"
+      },
+      {
+        "description": "Saffir-Simpson Hurricane Scale information based on the wind speed\nprovided by the US agency wind speed (US agencies provide\n1-minute wind speeds)\nValues:\n\n* -5: Unknown [XX]\n* -4: Post-tropical [EX, ET, PT]\n* -3: Miscellaneous disturbances [WV, LO, DB, DS, IN, MD]\n* -2: Subtropical [SS, SD]\n\nTropical systems classified based on wind speeds\n[TD, TS, HU, TY,, TC, ST, HR]\nValues:\n\n* -1: Tropical depression (W<34)\n* 0: Tropical storm [34<W<64]\n* 1: Category 1 [64<=W<83]\n* 2: Category 2 [83<=W<96]\n* 3: Category 3 [96<=W<113]\n* 4: Category 4 [113<=W<137]\n* 5: Category 5 [W >= 137]\n",
+        "name": "USA_SSHS",
+        "type": "STRING"
+      },
+      {
+        "description": "34 kt wind radii maximum extent in northeastern quadrant\n",
+        "name": "USA_R34_NE",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "34 kt wind radii maximum extent in southeastern quadrant\n",
+        "name": "USA_R34_SE",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "34 kt wind radii maximum extent in southwestern quadrant\n",
+        "name": "USA_R34_SW",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "34 kt wind radii maximum extent in northwestern quadrant\n",
+        "name": "USA_R34_NW",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "50 kt wind radii maximum extent in northeastern quadrant\n",
+        "name": "USA_R50_NE",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "50 kt wind radii maximum extent in southeastern quadrant\n",
+        "name": "USA_R50_SE",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "50 kt wind radii maximum extent in southwestern quadrant\n",
+        "name": "USA_R50_SW",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "50 kt wind radii maximum extent in northwestern quadrant\n",
+        "name": "USA_R50_NW",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "64 kt wind radii maximum extent in northeastern quadrant\n",
+        "name": "USA_R64_NE",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "64 kt wind radii maximum extent in southeastern quadrant\n",
+        "name": "USA_R64_SE",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "64 kt wind radii maximum extent in southwestern quadrant\n",
+        "name": "USA_R64_SW",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "64 kt wind radii maximum extent in northwestern quadrant\n",
+        "name": "USA_R64_NW",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "pressure in millibars of the last closed isobar, 900 - 1050 mb\nNOT BEST-TRACKED (not reanalyzed)\n",
+        "name": "USA_POCI",
+        "type": "DOUBLE",
+        "units": "mbar"
+      },
+      {
+        "description": "radius of the last closed isobar, 0 - 999 n mi.\nNOT BEST TRACKED (not reanalyzed)\n",
+        "name": "USA_ROCI",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "radius of max winds, 0 - 999 n mi.\nNOT BEST TRACKED (not reanalyzed)\n",
+        "name": "USA_RMW",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "eye diameter, 0 - 120 n mi.\nNOT BEST TRACKED (not reanalyzed)\n",
+        "name": "USA_EYE",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "Tokyo Latitude\n",
+        "name": "TOKYO_LAT",
+        "type": "DOUBLE",
+        "units": "deg"
+      },
+      {
+        "description": "Tokyo Longitude\n",
+        "name": "TOKYO_LON",
+        "type": "DOUBLE",
+        "units": "deg"
+      },
+      {
+        "description": "Grade\nValues:\n\n* 1: Not used\n* 2: Tropical Depression (TD)\n* 3: Tropical Storm (TS)\n* 4: Severe Tropical Storm (STS)\n* 5: Typhoon (TY)\n* 6: Extratropical Cyclone (L)\n* 7: Just entering into the responsible area of\n  Japan Meteorological Agency (JMA)\n* 8: Not used\n* 9 : Tropical Cyclone of TS intensity or higher\n\n",
+        "name": "TOKYO_GRADE",
+        "type": "STRING"
+      },
+      {
+        "description": "Maximum sustained wind speed [10-min averaging period]\n",
+        "name": "TOKYO_WIND",
+        "type": "DOUBLE",
+        "units": "kt"
+      },
+      {
+        "description": "Central pressure\n",
+        "name": "TOKYO_PRES",
+        "type": "DOUBLE",
+        "units": "mbar"
+      },
+      {
+        "description": "Values:\n\n* 1: Northeast (NE)\n* 2: East (E)\n* 3: Southeast (SE)\n* 4: South (S)\n* 5: Southwest (SW)\n* 6: West (W)\n* 7: Northwest (NW)\n* 8: North (N)\n* 9: (symmetric circle)\n\n",
+        "name": "TOKYO_R50_DIR",
+        "type": "STRING"
+      },
+      {
+        "description": "The longest radius of 50kt winds or greater\n",
+        "name": "TOKYO_R50_LONG",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "The shortest radius of 50kt winds or greater\n",
+        "name": "TOKYO_R50_SHORT",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "Values:\n\n* 1: Northeast (NE)\n* 2: East (E)\n* 3: Southeast (SE)\n* 4: South (S)\n* 5: Southwest (SW)\n* 6: West (W)\n* 7: Northwest (NW)\n* 8: North (N)\n* 9: (symmetric circle)\n\n",
+        "name": "TOKYO_R30_DIR",
+        "type": "STRING"
+      },
+      {
+        "description": "The longest radius of 30kt winds or greater\n",
+        "name": "TOKYO_R30_LONG",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "The shortest radius of 30kt winds or greater\n",
+        "name": "TOKYO_R30_SHORT",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "Landfall or passage over the Japanese islands occurred within\none hour after the time of the analysis with this indicator.\n",
+        "name": "TOKYO_LAND",
+        "type": "STRING"
+      },
+      {
+        "description": "CMA Latitude\n",
+        "name": "CMA_LAT",
+        "type": "DOUBLE",
+        "units": "deg"
+      },
+      {
+        "description": "CMA Longitude\n",
+        "name": "CMA_LON",
+        "type": "DOUBLE",
+        "units": "deg"
+      },
+      {
+        "description": "Intensity category according to the Chinese National Standard for\nGrade of Tropical Cyclones (which has been used since 15 June 2006).\nValues:\n\n* 0: Weaker than Tropical Depression or unknown intensity\n* 1: Tropical Depression (TD: 10.8-17.1 m/s)\n* 2: Tropical Storm (TS:17.2-24.4 m/s)\n* 3: Severe Tropical Storm (STS: 24.5-32.6 m/s)\n* 4: Typhoon (TY: 32.7-41.4 m/s)\n* 5: Severe Typhoon (STY: 41.5-50.9 m/s)\n* 6: Super Typhoon (SuperTY: \u226551.0 m/s)\n* 9: Extratropical Cyclone (ET) stage\n",
+        "name": "CMA_CAT",
+        "type": "STRING"
+      },
+      {
+        "description": "Two-minute mean maximum sustained wind (MSW; m/s) near the TC center.\nWND = 9 indicates MSW < 10 m/s, WND = 0 indicates unknown intensity.\n",
+        "name": "CMA_WIND",
+        "type": "DOUBLE",
+        "units": "kt"
+      },
+      {
+        "description": "HKO Latitude\n",
+        "name": "HKO_LAT",
+        "type": "DOUBLE",
+        "units": "deg"
+      },
+      {
+        "description": "USA Longitude\n",
+        "name": "HKO_LON",
+        "type": "DOUBLE",
+        "units": "deg"
+      },
+      {
+        "description": "After 2009, we further classified two more storm types above typhoon,\nso there are in total 7 storm types\nLW (Low) <22 kt\nTD (Tropical Depression) 22 - 33 kt\nTS (Tropical Storm) 34 - 47 kt\nSTS (Severe Tropical Storm) 48 - 63 kt\nT (Typhoon) 64 - 80 kt\nST (Severe Typhoon) 81 - 99 kt\nSuperT (Super Typhoon) >= 100 kt\n",
+        "name": "HKO_CAT",
+        "type": "DOUBLE",
+        "units": "kt"
+      },
+      {
+        "description": "Maximum sustained wind speed\n",
+        "name": "HKO_WIND",
+        "type": "DOUBLE",
+        "units": "kt"
+      },
+      {
+        "description": "Minimum sea level pressure\n",
+        "name": "HKO_PRES",
+        "type": "DOUBLE",
+        "units": "mbar"
+      },
+      {
+        "description": "NewDelhi Latitude\n",
+        "name": "NEWDELHI_LAT",
+        "type": "DOUBLE",
+        "units": "deg"
+      },
+      {
+        "description": "NewDelhi Longitude\n",
+        "name": "NEWDELHI_LON",
+        "type": "DOUBLE",
+        "units": "deg"
+      },
+      {
+        "description": "Types of disturbances:\n\n* Low pressure area: W<17 knots\n* D: Depression 17<=W<28\n* DD: Deep Depression 28<=W<34\n* CS: Cyclonic Storm 34<=W<48\n* SCS: Severe Cyclonic Storm 48<=W<64\n* VSCS: Very Severe Cyclonic Storm 64<=W<120\n* SCS: Super Cyclonic Storm W>=120 knots\n",
+        "name": "NEWDELHI_GRADE",
+        "type": "STRING"
+      },
+      {
+        "description": "Maximum sustained wind speed\n",
+        "name": "NEWDELHI_WIND",
+        "type": "DOUBLE",
+        "units": "kt"
+      },
+      {
+        "description": "Minimum sea level pressure\n",
+        "name": "NEWDELHI_PRES",
+        "type": "DOUBLE",
+        "units": "mbar"
+      },
+      {
+        "description": "Dvorak CI-number\n",
+        "name": "NEWDELHI_CI",
+        "type": "STRING"
+      },
+      {
+        "description": "New Delhi DP\n",
+        "name": "NEWDELHI_DP",
+        "type": "DOUBLE",
+        "units": "mbar"
+      },
+      {
+        "description": "Environmental pressure in which the cyclone is embedded\n",
+        "name": "NEWDELHI_POCI",
+        "type": "DOUBLE",
+        "units": "mbar"
+      },
+      {
+        "description": "Reunion Latitude\n",
+        "name": "REUNION_LAT",
+        "type": "DOUBLE",
+        "units": "deg"
+      },
+      {
+        "description": "Reunion Longitude\n",
+        "name": "REUNION_LON",
+        "type": "DOUBLE",
+        "units": "deg"
+      },
+      {
+        "description": "Values:\n\n* 01: tropics; disturbance ( no closed isobars)\n* 02: <34 knot winds, <17m/s winds and at least one closed isobar\n* 03: 34-63 knots, 17-32m/s\n* 04: >63 knots, >32m/s\n* 05: extratropical\n* 06: dissipating\n* 07: subtropical cyclone (nonfrontal, low pressure system that\n      comprises initially baroclinic circulation developing over\n      subtropical water)\n* 08: overland\n* 09: unknown\n",
+        "name": "REUNION_TYPE",
+        "type": "STRING"
+      },
+      {
+        "description": "Maximum average wind speed\n",
+        "name": "REUNION_WIND",
+        "type": "DOUBLE",
+        "units": "kt"
+      },
+      {
+        "description": "Central pressure\n",
+        "name": "REUNION_PRES",
+        "type": "DOUBLE",
+        "units": "mbar"
+      },
+      {
+        "description": "Dvorak T-number\n",
+        "name": "REUNION_TNUM",
+        "type": "STRING"
+      },
+      {
+        "description": "Dvorak CI-number\n",
+        "name": "REUINION_CI",
+        "type": "STRING"
+      },
+      {
+        "description": "Radius of maximum winds\n",
+        "name": "REUNION_RMW",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "34 kt wind radii maximum extent in northeastern quadrant\n",
+        "name": "REUNION_R34_NE",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "34 kt wind radii maximum extent in southeastern quadrant\n",
+        "name": "REUNION_R34_SE",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "34 kt wind radii maximum extent in southwestern quadrant\n",
+        "name": "REUNION_R34_SW",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "34 kt wind radii maximum extent in northwestern quadrant\n",
+        "name": "REUNION_R34_NW",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "50 kt wind radii maximum extent in northeastern quadrant\n",
+        "name": "REUNION_R50_NE",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "50 kt wind radii maximum extent in southeastern quadrant\n",
+        "name": "REUNION_R50_SE",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "50 kt wind radii maximum extent in southwestern quadrant\n",
+        "name": "REUNION_R50_SW",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "50 kt wind radii maximum extent in northwestern quadrant\n",
+        "name": "REUNION_R50_NW",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "64 kt wind radii maximum extent in northeastern quadrant\n",
+        "name": "REUNION_R64_NE",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "64 kt wind radii maximum extent in southeastern quadrant\n",
+        "name": "REUNION_R64_SE",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "64 kt wind radii maximum extent in southwestern quadrant\n",
+        "name": "REUNION_R64_SW",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "64 kt wind radii maximum extent in northwestern quadrant\n",
+        "name": "REUNION_R64_NW",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "BOM Latitude\n",
+        "name": "BOM_LAT",
+        "type": "DOUBLE",
+        "units": "deg"
+      },
+      {
+        "description": "BOM Longitude\n",
+        "name": "BOM_LON",
+        "type": "DOUBLE",
+        "units": "deg"
+      },
+      {
+        "description": "This indicates the type of system that this cyclone was at the time of\nthe observation. Note that cyclones can evolve during their lifetimes\nand hence change type mid-stream (e.g. Extratropical transition (ETT))\n\n| ADAM Code | Type of Cyclone                                                                                                                                             | WMO Code |\n| --------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |\n| NULL      | Default - unknown                                                                                                                                           | 09       |\n| 10        | Tropics; disturbance ( no closed isobars)                                                                                                                   | 01       |\n| 20        | <34 knot (17m/s) winds, and at least one closed isobar                                                                                                      | 02       |\n| 21        | 34-63 knots (17-32m/s) two or less quadrants                                                                                                                | 02       |\n| 30        | 34-63 knots (17-32m/s) more than two quadrants                                                                                                              | 03       |\n| 40        | >63 knots (>32m/s)                                                                                                                                          | 04       |\n| 50        | Extra-tropical (no gales)                                                                                                                                   | 05       |\n| 51        | Extra-tropical (with gales)                                                                                                                                 | 05       |\n| 52        | Extra-tropical (max wind unknown)                                                                                                                           | 05       |\n| 60        | Dissipating (no gales)                                                                                                                                      | 06       |\n| 70        | Subtropical cyclone (non-frontal, low pressure system that comprises initially baroclinic circulation developing over subtropical water) (no gales)         | 07       |\n| 71        | Subtropical cyclone (non-frontal, low pressure system that comprises initially baroclinic circulation developing over subtropical water) (with gales)       | 07       |\n| 72        | Subtropical cyclone (non-frontal, low pressure system that comprises initially baroclinic circulation developing over subtropical water) (max wind unknown) | 07       |\n| 80        | Overland (no gales)                                                                                                                                         | 08       |\n| 81        | Overland (gales)                                                                                                                                            | 08       |\n| 91        | Tropical Cold-cored - Monsoon Low (with surrounding gales away from centre)                                                                                 | 09       |\n\n",
+        "name": "BOM_TYPE",
+        "type": "STRING"
+      },
+      {
+        "description": "This is the estimated maximum mean wind around the cyclone - that is\nin the vicinity of the centre\n",
+        "name": "BOM_WIND",
+        "type": "DOUBLE",
+        "units": "kt"
+      },
+      {
+        "description": "Central pressure of the cyclone\n",
+        "name": "BOM_PRES",
+        "type": "DOUBLE",
+        "units": "mbar"
+      },
+      {
+        "description": "Dvorak T-number\n",
+        "name": "BOM_TNUM",
+        "type": "STRING"
+      },
+      {
+        "description": "Dvorak CI-number\n",
+        "name": "BOM_CI",
+        "type": "STRING"
+      },
+      {
+        "description": "This is the mean radius (from the system centre) of the maximum mean\nwind\n",
+        "name": "BOM_RMW",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "This is the mean radius (from the system centre) of the extent of\nwinds; gale-force (17m/s) or above. The four sectors show the mean\nextent in the respective quadrant centred on the cardinal point.\nNortheast quadrant\n",
+        "name": "BOM_R34_NE",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "This is the mean radius (from the system centre) of the extent of\nwinds; gale-force (17m/s) or above. The four sectors show the mean\nextent in the respective quadrant centred on the cardinal point.\nSoutheast quadrant\n",
+        "name": "BOM_R34_SE",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "This is the mean radius (from the system centre) of the extent of\nwinds; gale-force (17m/s) or above. The four sectors show the mean\nextent in the respective quadrant centred on the cardinal point.\nSouthwest quadrant\n",
+        "name": "BOM_R34_SW",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "This is the mean radius (from the system centre) of the extent of\nwinds; gale-force (17m/s) or above. The four sectors show the mean\nextent in the respective quadrant centred on the cardinal point.\nNorthwest quadrant\n",
+        "name": "BOM_R34_NW",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "This is the mean radius (from the system centre) of the extent of\nwinds; gale-force (25m/s) or above. The four sectors show the mean\nextent in the respective quadrant centred on the cardinal point.\nNortheast quadrant\n",
+        "name": "BOM_R50_NE",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "This is the mean radius (from the system centre) of the extent of\nwinds; gale-force (25m/s) or above. The four sectors show the mean\nextent in the respective quadrant centred on the cardinal point.\nSoutheast quadrant\n",
+        "name": "BOM_R50_SE",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "This is the mean radius (from the system centre) of the extent of\nwinds; gale-force (25m/s) or above. The four sectors show the mean\nextent in the respective quadrant centred on the cardinal point.\nSouthwest quadrant\n",
+        "name": "BOM_R50_SW",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "This is the mean radius (from the system centre) of the extent of\nwinds; gale-force (25m/s) or above. The four sectors show the mean\nextent in the respective quadrant centred on the cardinal point.\nNorthwest quadrant\n",
+        "name": "BOM_R50_NW",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "This is the mean radius (from the system centre) of the extent of\nwinds; gale-force (33m/s) or above. The four sectors show the mean\nextent in the respective quadrant centred on the cardinal point.\nNortheast quadrant\n",
+        "name": "BOM_R64_NE",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "This is the mean radius (from the system centre) of the extent of\nwinds; gale-force (33m/s) or above. The four sectors show the mean\nextent in the respective quadrant centred on the cardinal point.\nSoutheast quadrant\n",
+        "name": "BOM_R64_SE",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "This is the mean radius (from the system centre) of the extent of\nwinds; gale-force (33m/s) or above. The four sectors show the mean\nextent in the respective quadrant centred on the cardinal point.\nSouthwest quadrant\n",
+        "name": "BOM_R64_SW",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "This is the mean radius (from the system centre) of the extent of\nwinds; gale-force (33m/s) or above. The four sectors show the mean\nextent in the respective quadrant centred on the cardinal point.\nNorthwest quadrant\n",
+        "name": "BOM_R64_NW",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "The estimated mean radius of the outermost closed isobar\n(1-hPa spacing).\n",
+        "name": "BOM_ROCI",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "Environmental pressure in which the cyclone is embedded\n",
+        "name": "BOM_POCI",
+        "type": "DOUBLE",
+        "units": "mbar"
+      },
+      {
+        "description": "Mean radius of the cyclone eye.\n",
+        "name": "BOM_EYE",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "This indicates the tools that were used to derive the centre location\nof the system.\nValues:\n\n* NULL: Default - unknown\n* 1: no sat, no rad, no obs\n* 2: no sat, no rad, obs only\n* 3: Sat IR/Vis; no clear eye\n* 4: Sat IR/Vis; clearly defined eye\n* 5: aircraft radar report\n* 6: land-based radar report\n* 7: Sat IR/Vis & rad & obs\n* 8: report inside eye\n* 10: Sat- Scatterometer\n* 11: Sat- Microwave\n* 12: Manned Aircraft Reconnaissance\n* 13: UAV Aircraft Reconnaissance\n",
+        "name": "BOM_POS_METHOD",
+        "type": "STRING"
+      },
+      {
+        "description": "This code may need to be expanded to handle new systems in the future,\nand also to differentiate between pressure-wind relationships used to\nderive the central pressure.\n\n| ADAM Code | Method                               | WMO Code |\n| --------- | ------------------------------------ | -------- |\n| NULL      | Unknown or N/A                       |          |\n| 1         | Aircraft or Dropsonde observation    | 1        |\n| 2         | Over water observation (e.g. buoy)   | 2        |\n| 3         | Over land observation                | 3        |\n| 4         | Instrument - unknown type            | 5        |\n| 5         | Derived Directly from DVORAK         | 4        |\n| 6         | Derived from wind via a P-W equation | 5        |\n| 7         | Estimate from surrounding obs        | 5        |\n| 8         | Extrapolation from radar             | 5        |\n| 9         | Other                                | 5        |\n",
+        "name": "BOM_PRES_METHOD",
+        "type": "STRING"
+      },
+      {
+        "description": "Cyclone latitude from RSMC Nadi, Fiji\n",
+        "name": "NADI_LAT",
+        "type": "DOUBLE",
+        "units": "deg"
+      },
+      {
+        "description": "Cyclone longitude from RSMC Nadi, Fiji\n",
+        "name": "NADI_LON",
+        "type": "DOUBLE",
+        "units": "deg"
+      },
+      {
+        "description": "Nadi assigned category\n",
+        "name": "NADI_CAT",
+        "type": "STRING"
+      },
+      {
+        "description": "Cyclone latitude from TCWC Wellington\n",
+        "name": "WELLINGTON_LAT",
+        "type": "DOUBLE",
+        "units": "deg"
+      },
+      {
+        "description": "Cyclone longitude from TCWC Wellington\n",
+        "name": "WELLINGTON_LON",
+        "type": "DOUBLE",
+        "units": "deg"
+      },
+      {
+        "description": "Wellington assigned wind speed\n",
+        "name": "WELLINGTON_WIND",
+        "type": "DOUBLE",
+        "units": "kt"
+      },
+      {
+        "description": "Wellington assigned central pressure\n",
+        "name": "WELLINGTON_PRES",
+        "type": "DOUBLE",
+        "units": "mbar"
+      },
+      {
+        "description": "Cyclone latitude from dataset 824\n",
+        "name": "DS824_LAT",
+        "type": "DOUBLE",
+        "units": "deg"
+      },
+      {
+        "description": "Cyclone longitude from dataset 824\n",
+        "name": "DS824_LON",
+        "type": "DOUBLE",
+        "units": "deg"
+      },
+      {
+        "description": "TC - Tropical cyclone\n",
+        "name": "DS824_STAGE",
+        "type": "STRING"
+      },
+      {
+        "description": "Maximum wind speed\n",
+        "name": "DS824_WIND",
+        "type": "DOUBLE",
+        "units": "kt"
+      },
+      {
+        "description": "Central pressure\n",
+        "name": "DS824_PRES",
+        "type": "DOUBLE",
+        "units": "mbar"
+      },
+      {
+        "description": "Cyclone latitude from NCEI dataset TD9636\n",
+        "name": "TD9636_LAT",
+        "type": "DOUBLE",
+        "units": "deg"
+      },
+      {
+        "description": "Cyclone longitude from NCEI dataset TD9636\n",
+        "name": "TD9636_LON",
+        "type": "DOUBLE",
+        "units": "deg"
+      },
+      {
+        "description": "This field gives an estimate of the highest winds occurring in the\nstorm at the time and location\nindicated. The entire storm was coded as to the highest stage reached\nfor some of the earlier years.\nValues:\n\n* 0: Tropical disturbance (1969 onward)\n* 1: depression < 34 [some variation in definition for S Indian]\n* 2: Storm 34-63 [with some variation in definition for S Indian]\n* 3: point where wind reached 64 knots [except N Indian where it is\n    wind 43-47 knots]\n* 4: Hurricane > 64 [except in N Indian, Wind > 48]\n* 5: Extratropical\n* 6: Dissipating\n* 7: Unknown Intensity or doubtful track\n",
+        "name": "TD9636_STAGE",
+        "type": "STRING"
+      },
+      {
+        "description": "Estimated highest wind speed at the time indicated. These estimates\nare subjective and must be interpreted with caution.\n",
+        "name": "TD9636_WIND",
+        "type": "DOUBLE",
+        "units": "kt"
+      },
+      {
+        "description": "Minimum sea level pressure\n",
+        "name": "TD9636_PRES",
+        "type": "DOUBLE",
+        "units": "mbar"
+      },
+      {
+        "description": "Size. (Radius of system)\n",
+        "name": "TD9635_ROCI",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "Cyclone latitude from C. Neumann Souther Hemisphere dataset\n",
+        "name": "NEUMANN_LAT",
+        "type": "DOUBLE",
+        "units": "deg"
+      },
+      {
+        "description": "Cyclone longitude from C. Neumann Souther Hemisphere dataset\n",
+        "name": "NEUMANN_LON",
+        "type": "DOUBLE",
+        "units": "deg"
+      },
+      {
+        "description": "Values:\n\n* EX: Extratropical\n* TC: Tropical\n* MM: Missing\n",
+        "name": "NEUMANN_CLASS",
+        "type": "STRING"
+      },
+      {
+        "description": "Maximum wind speed\n",
+        "name": "NEUMANN_WIND",
+        "type": "DOUBLE",
+        "units": "kt"
+      },
+      {
+        "description": "Central pressure\n",
+        "name": "NEUMANN_PRES",
+        "type": "DOUBLE",
+        "units": "mbar"
+      },
+      {
+        "description": "Cyclone latitude from M. Chenoweth dataset\n",
+        "name": "MLC_LAT",
+        "type": "DOUBLE",
+        "units": "deg"
+      },
+      {
+        "description": "Cyclone longitude from M. Chenoweth dataset\n",
+        "name": "MLC_LON",
+        "type": "DOUBLE",
+        "units": "deg"
+      },
+      {
+        "description": "Storm classification\nValues:\n\n* EX: Extratropical\n* HU: Hurricane\n* LO: Low\n* MH:\n* SD: Subtropical depression\n* SS: Subtropical storm\n* TD: Tropical Depression\n* TS: Tropical Storm\n* TW:\n* WV: Open Wave\n",
+        "name": "MLC_CLASS",
+        "type": "STRING"
+      },
+      {
+        "description": "Maximum wind speed\n",
+        "name": "MLC_WIND",
+        "type": "DOUBLE",
+        "units": "kt"
+      },
+      {
+        "description": "Central pressure\n",
+        "name": "MLC_PRES",
+        "type": "DOUBLE",
+        "units": "mbar"
+      },
+      {
+        "description": "Gust reportd by the USA_AGENCY.\n",
+        "name": "USA_GUST",
+        "type": "DOUBLE",
+        "units": "kt"
+      },
+      {
+        "description": "This is the estimated maximum wind gust around the cyclone - that is\nin the vicinity of the centre based on open terrain estimate\n",
+        "name": "BOM_GUST",
+        "type": "DOUBLE",
+        "units": "kt"
+      },
+      {
+        "description": "This is the period of the gust used when measuring max wind gusts.\nThis parameter will only be used when receiving data in WMO format\nthat is not based on 3-sec gusts. All Australian based data should be\nbased on 3-sec gusts.\n",
+        "name": "BOM_GUST_PER",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Maximum Wind Gust\n",
+        "name": "REUNION_GUST",
+        "type": "DOUBLE",
+        "units": "kt"
+      },
+      {
+        "description": "Gust Period\n",
+        "name": "REUNION_GUST_PER",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Wave height for radii defined in SEARAD\n",
+        "name": "USA_SEAHGT",
+        "type": "DOUBLE",
+        "units": "ft"
+      },
+      {
+        "description": "Radial extent of seas (as defined in SEAHGT) extending from storm\ncenter to the Northeast.\n",
+        "name": "USA_SEARAD_NE",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "Radial extent of seas (as defined in SEAHGT) extending from storm\ncenter to the Southeast.\n",
+        "name": "USA_SEARAD_SE",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "Radial extent of seas (as defined in SEAHGT) extending from storm\ncenter to the Southwest.\n",
+        "name": "USA_SEARAD_SW",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "Radial extent of seas (as defined in SEAHGT) extending from storm\ncenter to the Northwest.\n",
+        "name": "USA_SEARAD_NW",
+        "type": "DOUBLE",
+        "units": "nmi"
+      },
+      {
+        "description": "Translation speed of the system as calculated from the positions in\nLAT and LON\n",
+        "name": "STORM_SPEED",
+        "type": "DOUBLE",
+        "units": "kt"
+      },
+      {
+        "description": "Translation direction of the system as calculated from the positions\nin LAT and LON. Direction is moving toward the vector pointing in\ndegrees east of north [range = 0-360 deg]\n",
+        "name": "STORM_DIR",
+        "type": "DOUBLE",
+        "units": "deg"
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "Hurricane locations",
+        "lookat": {
+          "lat": 30,
+          "lon": -150,
+          "zoom": 3
+        },
+        "table_visualization": {
+          "color": "black",
+          "point_size": 1
+        }
+      },
+      {
+        "display_name": "Hurricane locations",
+        "lookat": {
+          "lat": 30,
+          "lon": -150,
+          "zoom": 3
+        },
+        "visualize_as": "FeatureView"
+      }
+    ]
+  },
+  "title": "International Best Track Archive for Climate Stewardship Project",
+  "type": "Collection",
+  "version": "4.0",
+  "gee:status": "ready"
+}

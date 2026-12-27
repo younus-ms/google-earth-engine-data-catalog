@@ -1,0 +1,36 @@
+{
+  "description": "Suite of nationally consistent, rigorously validated datasets describing multiple Canadian forest attributes. These high-quality datasets were developed by the remote sensing team at the [Laurentian Forestry Centre](https://natural-resources.canada.ca/science-data/science-research/research-centres/laurentian-forestry-centre) of the [Canadian Forest Service](https://natural-resources.canada.ca/corporate/corporate-overview/canadian-forest-service), [Natural Resources Canada](https://www.nrcan.gc.ca/home).\n",
+  "gee:publisher": {
+    "contactDisplay": "Laurentian Forestry Center, Remote Sensing Lab",
+    "contactLink": "https://cfs.nrcan.gc.ca/employees/read/966",
+    "link": "https://natural-resources.canada.ca/science-data/science-research/research-centres/laurentian-forestry-centre",
+    "type": "PUBLISHER"
+  },
+  "id": "gcpm041u-lemur",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/gcpm041u-lemur/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/gcpm041u-lemur/projects_gcpm041u-lemur_assets_scanfi_v12_SCANFI_v1_2.json",
+      "rel": "child",
+      "title": "projects_gcpm041u-lemur_assets_scanfi_v12_SCANFI_v1_2",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "Canadian Forest Earth Observation Products",
+  "type": "Catalog"
+}

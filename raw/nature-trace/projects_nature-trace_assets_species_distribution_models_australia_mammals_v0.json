@@ -1,0 +1,448 @@
+{
+  "description": "\nThese species distribution model outputs, developed by Google in\ncollaboration with [QCIF](https://www.qcif.edu.au/) and\n[EcoCommons](https://www.ecocommons.org.au/), represent estimates of\nspecies\u2019 relative occurrence likelihoods (i.e., higher values indicate a\nhigher likelihood that the species would be detected at a location, for a\ngiven survey methodology and given survey effort, compared to lower values).\n\nThey were generated using a multi-species\nheterogenous graph neural network model\ntrained jointly on species observation data from the\n[Global Biodiversity Information Facility](https://www.gbif.org/) for 174\nAustralian mammals from 2017 - 2024 (inclusive), combined with species\n[trait](https://figshare.com/articles/dataset/COMBINE_a_Coalesced_Mammal_Database_of_Intrinsic_and_extrinsic_traits/13028255/4) and taxonomy data for the same species from COMBINE,\nand satellite and environmental as embedded by\n[AlphaEarth Foundations](https://deepmind.google/discover/blog/alphaearth-foundations-helps-map-our-planet-in-unprecedented-detail/).\n[A previous phase of this work and the model architecture are described here](https://ar5iv.labs.arxiv.org/html/2503.11900).\nEstimates of species\u2019 geographical distributions are made at c. 1km resolution (S2 cells level 13).\n\nThese distributions are intended to support conservation initiatives like\nthe [Global Biodiversity Framework](https://www.cbd.int/gbf/targets), which\nincludes [30x30](https://en.wikipedia.org/wiki/30_by_30). It is likely that\ndistributions could be significantly improved via fine tuning with\nadditional species observation data, where this is available.\n\nLimitations:\n\n* Experimental Status: These results are intended as demonstrations of early\n  research and have not yet been peer-reviewed.\n* Aggregate vs. Specific Validation: Model outputs for an earlier run described in the paper have been evaluated\n  collectively against expert-produced Area of Habitation maps (mean [ROC AUC](https://bookdown.org/pjhanly/fw840hanly/week-4-species-distribution-models.html#area-under-the-curve-auc)\n  = 0.89 over all species,  AUC ROC > 0.9 for each of the released\n  species), but have not been vetted by species experts on a\n  species-by-species basis.\n* Presence-Only Data Constraints: These models are trained primarily on\n  presence-only data. Outputs represent a relative likelihood of detection\n  given current survey efforts, rather than true probability of occupancy.\n* Input Data Bias: The accuracy of these maps is intrinsically linked to the\n  input datasets. Biodiversity observation data is known to contain spatial,\n  temporal, and taxonomic biases (often reflecting accessibility near roads\n  or population centers rather than true biological distribution). The\n  availability of species observation data has also been found to [reflect\n  social and political inequities](https://www.science.org/doi/abs/10.1126/science.adh8874).\n  These biases may be propagated into the final model outputs.\n\nThis experimental preview was released November 5, 2025.\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          112.9,
+          -43.7,
+          153.7,
+          -10.4
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2017-01-01T00:00:00Z",
+          "2025-01-01T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "ecosystems"
+  ],
+  "gee:terms_of_use": "All materials are licensed under the [Creative Commons Attribution 4.0 International\nLicense (CC-BY 4.0)](https://creativecommons.org/licenses/by/4.0/).\n\nAttribution: \"Dataset developed by Google in collaboration with QCIF and\nEcoCommons.\"\n\nUnless required by applicable law or agreed to in writing, all materials distributed here\nunder the CC-BY license are distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR\nCONDITIONS OF ANY KIND, either express or implied.\nSee the [license](https://creativecommons.org/licenses/by/4.0/legalcode)\nfor the specific language governing permissions and limitations under those licenses.\n\nThis is not an official Google product.\n",
+  "gee:type": "image",
+  "id": "projects/nature-trace/assets/species_distribution_models/australia_mammals/v0",
+  "keywords": [
+    "alphaearth-derived",
+    "biodiversity",
+    "conservation",
+    "ecosystems",
+    "species"
+  ],
+  "license": "CC-BY-4.0",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/nature-trace/projects_nature-trace_assets_species_distribution_models_australia_mammals_v0.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/nature-trace/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/nature-trace/projects_nature-trace_assets_species_distribution_models_australia_mammals_v0",
+      "rel": "related",
+      "title": "Run the example for projects/nature-trace/assets/species_distribution_models/australia_mammals/v0 in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/nature-trace/projects_nature-trace_assets_species_distribution_models_australia_mammals_v0_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/projects_nature-trace_assets_species_distribution_models_australia_mammals_v0#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "href": "https://spdx.org/licenses/CC-BY-4.0.html",
+      "rel": "license",
+      "type": "text/html"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Google",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://deepmind.google/"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/projects_nature-trace_assets_species_distribution_models_australia_mammals_v0"
+    }
+  ],
+  "sci:citation": "Google LLC, \"Australian mammal species distributions\" (2025). Available online at https://developers.google.com/earth-engine/datasets/catalog/projects_nature-trace_assets_species_distribution_models_australia_mammals_v0.\n",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "AgileAntechinus": {
+      "gee:estimated_range": false,
+      "maximum": 254.48,
+      "minimum": 0
+    },
+    "AustralianSwampRat": {
+      "gee:estimated_range": false,
+      "maximum": 253.85,
+      "minimum": 0
+    },
+    "BlackFlyingFox": {
+      "gee:estimated_range": false,
+      "maximum": 254.94,
+      "minimum": 0
+    },
+    "BrownAntechinus": {
+      "gee:estimated_range": false,
+      "maximum": 254.79,
+      "minimum": 0
+    },
+    "Brush-TailedPhascogale": {
+      "gee:estimated_range": false,
+      "maximum": 242.99,
+      "minimum": 0
+    },
+    "Brush-TailedRock-Wallaby": {
+      "gee:estimated_range": false,
+      "maximum": 252.78,
+      "minimum": 0
+    },
+    "BushRat": {
+      "gee:estimated_range": false,
+      "maximum": 254.55,
+      "minimum": 0
+    },
+    "CommonRingtailPossum": {
+      "gee:estimated_range": false,
+      "maximum": 254.98,
+      "minimum": 0
+    },
+    "CommonWombat": {
+      "gee:estimated_range": false,
+      "maximum": 253.88,
+      "minimum": 0
+    },
+    "EasternGreyKangaroo": {
+      "gee:estimated_range": false,
+      "maximum": 253.93,
+      "minimum": 0
+    },
+    "GreaterGlider": {
+      "gee:estimated_range": false,
+      "maximum": 254.84,
+      "minimum": 0
+    },
+    "HastingsRiverMouse": {
+      "gee:estimated_range": false,
+      "maximum": 243.4,
+      "minimum": 0
+    },
+    "LeadbeatersPossum": {
+      "gee:estimated_range": false,
+      "maximum": 254.99,
+      "minimum": 0
+    },
+    "Long-NosedBandicoot": {
+      "gee:estimated_range": false,
+      "maximum": 254.13,
+      "minimum": 0
+    },
+    "Long-NosedPotoroo": {
+      "gee:estimated_range": false,
+      "maximum": 252.91,
+      "minimum": 0
+    },
+    "LumholtzsTree-Kangaroo": {
+      "gee:estimated_range": false,
+      "maximum": 253.14,
+      "minimum": 0
+    },
+    "MountainBrushtailPossum": {
+      "gee:estimated_range": false,
+      "maximum": 254.95,
+      "minimum": 0
+    },
+    "NorthernBrownBandicoot": {
+      "gee:estimated_range": false,
+      "maximum": 247.76,
+      "minimum": 0
+    },
+    "Platypus": {
+      "gee:estimated_range": false,
+      "maximum": 254.59,
+      "minimum": 0
+    },
+    "Short-EaredPossum": {
+      "gee:estimated_range": false,
+      "maximum": 254.36,
+      "minimum": 0
+    },
+    "SouthernBrownBandicoot": {
+      "gee:estimated_range": false,
+      "maximum": 254.41,
+      "minimum": 0
+    },
+    "SquirrelGlider": {
+      "gee:estimated_range": false,
+      "maximum": 234.98,
+      "minimum": 0
+    },
+    "SwampWallaby": {
+      "gee:estimated_range": false,
+      "maximum": 253.3,
+      "minimum": 0
+    },
+    "WesternGreyKangaroo": {
+      "gee:estimated_range": false,
+      "maximum": 254.99,
+      "minimum": 0
+    },
+    "Yellow-FootedAntechinus": {
+      "gee:estimated_range": false,
+      "maximum": 254.58,
+      "minimum": 0
+    },
+    "eo:bands": [
+      {
+        "description": "Likelihood of Agile Antechinus occurrence (scaled to [0-250])",
+        "name": "AgileAntechinus",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Likelihood of Australian Swamp Rat occurrence (scaled to [0-250])",
+        "name": "AustralianSwampRat",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Likelihood of Black flying fox occurrence (scaled to [0-250])",
+        "name": "BlackFlyingFox",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Likelihood of Brown Antechinus occurrence (scaled to [0-250])",
+        "name": "BrownAntechinus",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Likelihood of Brush-tailed Phascogale occurrence (scaled to [0-250])",
+        "name": "Brush-TailedPhascogale",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Likelihood of Brush-tailed Rock-wallaby occurrence (scaled to [0-250])",
+        "name": "Brush-TailedRock-Wallaby",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Likelihood of Bush Rat occurrence (scaled to [0-250])",
+        "name": "BushRat",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Likelihood of Common Ringtail Possum occurrence (scaled to [0-250])",
+        "name": "CommonRingtailPossum",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Likelihood of Common Wombat occurrence (scaled to [0-250])",
+        "name": "CommonWombat",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Likelihood of Eastern Grey Kangaroo occurrence (scaled to [0-250])",
+        "name": "EasternGreyKangaroo",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Likelihood of Greater Glider occurrence (scaled to [0-250])",
+        "name": "GreaterGlider",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Likelihood of Hastings River Mouse occurrence (scaled to [0-250])",
+        "name": "HastingsRiverMouse",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Likelihood of Leadbeater's Possum occurrence (scaled to [0-250])",
+        "name": "LeadbeatersPossum",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Likelihood of Long-nosed Bandicoot occurrence (scaled to [0-250])",
+        "name": "Long-NosedBandicoot",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Likelihood of Long-nosed Potoroo occurrence (scaled to [0-250])",
+        "name": "Long-NosedPotoroo",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Likelihood of Lumholtz's Tree-kangaroo occurrence (scaled to [0-250])",
+        "name": "LumholtzsTree-Kangaroo",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Likelihood of Mountain Brushtail Possum occurrence (scaled to [0-250])",
+        "name": "MountainBrushtailPossum",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Likelihood of Northern Brown Bandicoot occurrence (scaled to [0-250])",
+        "name": "NorthernBrownBandicoot",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Likelihood of Platypus occurrence (scaled to [0-250])",
+        "name": "Platypus",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Likelihood of Short-eared Possum occurrence (scaled to [0-250])",
+        "name": "Short-EaredPossum",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Likelihood of Southern Brown Bandicoot occurrence (scaled to [0-250])",
+        "name": "SouthernBrownBandicoot",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Likelihood of Squirrel Glider occurrence (scaled to [0-250])",
+        "name": "SquirrelGlider",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Likelihood of Swamp Wallaby occurrence (scaled to [0-250])",
+        "name": "SwampWallaby",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Likelihood of Western Grey Kangaroo occurrence (scaled to [0-250])",
+        "name": "WesternGreyKangaroo",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Likelihood of Yellow-footed Antechinus occurrence (scaled to [0-250])",
+        "name": "Yellow-FootedAntechinus",
+        "gsd": [
+          1000
+        ]
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "Greater Glider Occurrence",
+        "image_visualization": {
+          "band_vis": {
+            "bands": [
+              "GreaterGlider"
+            ],
+            "max": [
+              250
+            ],
+            "min": [
+              0
+            ],
+            "palette": [
+              "0000FF",
+              "004FFF",
+              "009DFF",
+              "00ECFF",
+              "00FFC4",
+              "00FF75",
+              "00FF27",
+              "28FF00",
+              "76FF00",
+              "C5FF00",
+              "FFEB00",
+              "FF9C00",
+              "FF4E00",
+              "FF0000"
+            ]
+          }
+        },
+        "lookat": {
+          "lat": -26.6,
+          "lon": 133.4,
+          "zoom": 4
+        }
+      }
+    ],
+    "gsd": [
+      1000
+    ]
+  },
+  "title": "Species Distribution, Australia Mammals",
+  "type": "Collection",
+  "gee:status": "ready"
+}

@@ -1,0 +1,114 @@
+{
+  "description": "[LANDFIRE](https://landfire.gov/) datasets from\n[U.S. Department of Agriculture (USDA)](https://www.usda.gov/),\n[U.S. Forest Service (USFS)](https://www.fs.usda.gov/),\n[U.S. Department of the Interior (DOI)](https://www.doi.gov/),\n[Geological Survey (USGS)](https://www.usgs.gov/),\nand [The Nature Conservancy](https://www.nature.org/).\n",
+  "id": "LANDFIRE",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LANDFIRE/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LANDFIRE/LANDFIRE_Fire_FRG_v1_2_0.json",
+      "rel": "child",
+      "title": "LANDFIRE_Fire_FRG_v1_2_0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LANDFIRE/LANDFIRE_Fire_MFRI_v1_2_0.json",
+      "rel": "child",
+      "title": "LANDFIRE_Fire_MFRI_v1_2_0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LANDFIRE/LANDFIRE_Fire_PLS_v1_2_0.json",
+      "rel": "child",
+      "title": "LANDFIRE_Fire_PLS_v1_2_0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LANDFIRE/LANDFIRE_Fire_PMS_v1_2_0.json",
+      "rel": "child",
+      "title": "LANDFIRE_Fire_PMS_v1_2_0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LANDFIRE/LANDFIRE_Fire_PRS_v1_2_0.json",
+      "rel": "child",
+      "title": "LANDFIRE_Fire_PRS_v1_2_0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LANDFIRE/LANDFIRE_Fire_SClass_v1_4_0.json",
+      "rel": "child",
+      "title": "LANDFIRE_Fire_SClass_v1_4_0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LANDFIRE/LANDFIRE_Fire_VCC_v1_4_0.json",
+      "rel": "child",
+      "title": "LANDFIRE_Fire_VCC_v1_4_0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LANDFIRE/LANDFIRE_Fire_VDep_v1_4_0.json",
+      "rel": "child",
+      "title": "LANDFIRE_Fire_VDep_v1_4_0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LANDFIRE/LANDFIRE_Vegetation_BPS_v1_4_0.json",
+      "rel": "child",
+      "title": "LANDFIRE_Vegetation_BPS_v1_4_0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LANDFIRE/LANDFIRE_Vegetation_ESP_v1_2_0_AK.json",
+      "rel": "child",
+      "title": "LANDFIRE_Vegetation_ESP_v1_2_0_AK",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LANDFIRE/LANDFIRE_Vegetation_ESP_v1_2_0_CONUS.json",
+      "rel": "child",
+      "title": "LANDFIRE_Vegetation_ESP_v1_2_0_CONUS",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LANDFIRE/LANDFIRE_Vegetation_ESP_v1_2_0_HI.json",
+      "rel": "child",
+      "title": "LANDFIRE_Vegetation_ESP_v1_2_0_HI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LANDFIRE/LANDFIRE_Vegetation_EVC_v1_4_0.json",
+      "rel": "child",
+      "title": "LANDFIRE_Vegetation_EVC_v1_4_0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LANDFIRE/LANDFIRE_Vegetation_EVH_v1_4_0.json",
+      "rel": "child",
+      "title": "LANDFIRE_Vegetation_EVH_v1_4_0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LANDFIRE/LANDFIRE_Vegetation_EVT_v1_4_0.json",
+      "rel": "child",
+      "title": "LANDFIRE_Vegetation_EVT_v1_4_0",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "LANDFIRE",
+  "type": "Catalog"
+}

@@ -1,0 +1,168 @@
+{
+  "description": "The Landsat Image Mosaic of Antarctica (LIMA) is a seamless\nand virtually cloudless mosaic created from processed\nLandsat 7 ETM+ scenes.\n\nThis LIMA dataset is the 16-bit Intermediate LIMA.\nThe mosaic consists of pan-sharpened normalized surface reflectance\nscenes (Landsat ETM+ bands 1, 2, 3, and 4). The mosaic was\nconstructed by ordering cloud free images on top and trimming\nimage boundaries when tile discontinuities occurred.\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -90,
+          180,
+          -55
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "1999-06-30T00:00:00Z",
+          "2002-09-04T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "satellite-imagery"
+  ],
+  "gee:terms_of_use": "These images are in the public domain and can be used freely\nand without acknowledgement. However, credit to the Landsat\nImage Mosaic of Antarctica (LIMA) Project is greatly appreciated.\n",
+  "gee:type": "image",
+  "id": "USGS/LIMA/MOSAIC",
+  "keywords": [
+    "antarctica",
+    "ice",
+    "landsat-derived",
+    "lima",
+    "mosaic",
+    "satellite-imagery",
+    "sr",
+    "usgs"
+  ],
+  "license": "proprietary",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/USGS_LIMA_MOSAIC.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/USGS/USGS_LIMA_MOSAIC",
+      "rel": "related",
+      "title": "Run the example for USGS/LIMA/MOSAIC in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/USGS/USGS_LIMA_MOSAIC_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/USGS_LIMA_MOSAIC#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    }
+  ],
+  "providers": [
+    {
+      "name": "USGS",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://lima.usgs.gov/index.php"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/USGS_LIMA_MOSAIC"
+    }
+  ],
+  "sci:citation": "Bindschadler, R., Vornberger, P., Fleming, A., Fox, A., Mullins, J.,\nBinnie, D., Paulson, S., Granneman, B., and Gorodetzky, D., 2008,\nThe Landsat Image Mosaic of Antarctica, Remote Sensing of\nEnvironment, 112, pp. 4214-4226.\n[PDF](https://lima.usgs.gov/LIMA_paper.pdf)\n",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "eo:bands": [
+      {
+        "center_wavelength": 0.485,
+        "description": "Blue",
+        "gee:wavelength": "0.45 - 0.52 \u00b5m",
+        "name": "B1",
+        "gsd": [
+          15
+        ]
+      },
+      {
+        "center_wavelength": 0.56,
+        "description": "Green",
+        "gee:wavelength": "0.52 - 0.60 \u00b5m",
+        "name": "B2",
+        "gsd": [
+          15
+        ]
+      },
+      {
+        "center_wavelength": 0.66,
+        "description": "Red",
+        "gee:wavelength": "0.63 - 0.69 \u00b5m",
+        "name": "B3",
+        "gsd": [
+          15
+        ]
+      },
+      {
+        "center_wavelength": 0.835,
+        "description": "Near infrared",
+        "gee:wavelength": "0.77 - 0.90 \u00b5m",
+        "name": "B4",
+        "gsd": [
+          15
+        ]
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "Antarctica",
+        "image_visualization": {
+          "band_vis": {
+            "bands": [
+              "B3",
+              "B2",
+              "B1"
+            ],
+            "max": [
+              10000
+            ],
+            "min": [
+              0
+            ]
+          }
+        },
+        "lookat": {
+          "lat": -77.99,
+          "lon": 164.619,
+          "zoom": 7
+        }
+      }
+    ],
+    "gsd": [
+      15
+    ]
+  },
+  "title": "Landsat Image Mosaic of Antarctica (LIMA) 16-Bit Pan-Sharpened Mosaic",
+  "type": "Collection",
+  "gee:status": "ready"
+}

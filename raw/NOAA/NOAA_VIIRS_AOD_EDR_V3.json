@@ -1,0 +1,1160 @@
+{
+  "description": "The VIIRS Aerosol Optical Depth (AOD) and Aerosol Particle Size (APS)\nEnvironmental Data Records (EDRs) product provides aerosol properties\nretrieved from the Visible Infrared Imaging Radiometer Suite (VIIRS) sensor.\nThe primary product is the AOD at 550 nm, with additional retrievals at\nother sensor channels and Angstrom Exponent over oceans. The spatial\nresolution is 750 meters.\n\nWe project the source rasters into a north-up lat-lon (EPSG:4326) grid using\n[GDAL libraries](https://github.com/google/earthengine-catalog/blob/main/pipelines/viirs_aod.py).\nData beyond 85\u00b0S and 85\u00b0N are excluded to avoid geometric complications\nwhen generating asset footprints for bounds filtering.\n\nFor more details and access to raw data, see:\n\n* [JPSS Aerosols page](https://www.star.nesdis.noaa.gov/jpss/aerosols.php)\n* [Algorithm Theoretical Basis Document](https://www.star.nesdis.noaa.gov/jpss/documents/ATBD/ATBD_EPS_Aerosol_AOD_v3.4.pdf)\n* [Google Cloud JPSS main page](https://console.cloud.google.com/marketplace/product/noaa-public/noaa-jpss)\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -85,
+          180,
+          85
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2022-10-29T00:00:00Z",
+          "2026-12-25T19:21:46.300000Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "atmosphere"
+  ],
+  "gee:interval": {
+    "interval": 1,
+    "type": "cadence",
+    "unit": "day"
+  },
+  "gee:terms_of_use": "There are no restrictions on the use of JPSS data, and it can be used or\nredistributed as desired.\n",
+  "gee:type": "image_collection",
+  "id": "NOAA/VIIRS/AOD_EDR/V3",
+  "keywords": [
+    "aerosol",
+    "aod",
+    "atmosphere",
+    "noaa",
+    "viirs"
+  ],
+  "license": "proprietary",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_VIIRS_AOD_EDR_V3.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/NOAA/NOAA_VIIRS_AOD_EDR_V3",
+      "rel": "related",
+      "title": "Run the example for NOAA/VIIRS/AOD_EDR/V3 in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/NOAA/NOAA_VIIRS_AOD_EDR_V3_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_VIIRS_AOD_EDR_V3#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    }
+  ],
+  "providers": [
+    {
+      "name": "NOAA",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://www.noaa.gov/"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_VIIRS_AOD_EDR_V3"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "eo:bands": [
+      {
+        "description": "Retrieved aerosol optical depth at 550 nm",
+        "gee:units": "Dimensionless",
+        "name": "AOD550",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Retrieved aerosol optical depth in sensor channel M1",
+        "gee:units": "Dimensionless",
+        "gee:wavelength": "0.412 \u00b5m",
+        "name": "AOD_channel_M1",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Retrieved aerosol optical depth in sensor channel M2",
+        "gee:units": "Dimensionless",
+        "gee:wavelength": "0.445 \u00b5m",
+        "name": "AOD_channel_M2",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Retrieved aerosol optical depth in sensor channel M3",
+        "gee:units": "Dimensionless",
+        "gee:wavelength": "0.488 \u00b5m",
+        "name": "AOD_channel_M3",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Retrieved aerosol optical depth in sensor channel M4",
+        "gee:units": "Dimensionless",
+        "gee:wavelength": "0.555 \u00b5m",
+        "name": "AOD_channel_M4",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Retrieved aerosol optical depth in sensor channel M5",
+        "gee:units": "Dimensionless",
+        "gee:wavelength": "0.672 \u00b5m",
+        "name": "AOD_channel_M5",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Retrieved aerosol optical depth in sensor channel M6",
+        "gee:units": "Dimensionless",
+        "gee:wavelength": "0.746 \u00b5m",
+        "name": "AOD_channel_M6",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Retrieved aerosol optical depth in sensor channel M7",
+        "gee:units": "Dimensionless",
+        "gee:wavelength": "0.865 \u00b5m",
+        "name": "AOD_channel_M7",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Retrieved aerosol optical depth in sensor channel M8",
+        "gee:units": "Dimensionless",
+        "gee:wavelength": "1.24 \u00b5m",
+        "name": "AOD_channel_M8",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Retrieved aerosol optical depth in sensor channel M9",
+        "gee:units": "Dimensionless",
+        "gee:wavelength": "1.378 \u00b5m",
+        "name": "AOD_channel_M9",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Retrieved aerosol optical depth in sensor channel M10",
+        "gee:units": "Dimensionless",
+        "gee:wavelength": "1.61 \u00b5m",
+        "name": "AOD_channel_M10",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Retrieved aerosol optical depth in sensor channel M11",
+        "gee:units": "Dimensionless",
+        "gee:wavelength": "2.25 \u00b5m",
+        "name": "AOD_channel_M11",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Angstrom Exponent calculated from AOD at M4 and M7 over ocean (M3 and\nM7 for ABI)\n",
+        "gee:units": "Dimensionless",
+        "name": "AngsExp1",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Angstrom Exponent calculated from AOD at M7 and M10 over ocean\n",
+        "gee:units": "Dimensionless",
+        "name": "AngsExp2",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Surface reflectance of land and ocean for sensor channel M1\n",
+        "gee:units": "Dimensionless",
+        "gee:wavelength": "0.412 \u00b5m",
+        "name": "SfcRefl_M1",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Surface reflectance of land and ocean for sensor channel M2\n",
+        "gee:units": "Dimensionless",
+        "gee:wavelength": "0.445 \u00b5m",
+        "name": "SfcRefl_M2",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Surface reflectance of land and ocean for sensor channel M3\n",
+        "gee:units": "Dimensionless",
+        "gee:wavelength": "0.488 \u00b5m",
+        "name": "SfcRefl_M3",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Surface reflectance of land and ocean for sensor channel M4\n",
+        "gee:units": "Dimensionless",
+        "gee:wavelength": "0.555 \u00b5m",
+        "name": "SfcRefl_M4",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Surface reflectance of land and ocean for sensor channel M5\n",
+        "gee:units": "Dimensionless",
+        "gee:wavelength": "0.672 \u00b5m",
+        "name": "SfcRefl_M5",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Surface reflectance of land and ocean for sensor channel M6\n",
+        "gee:units": "Dimensionless",
+        "gee:wavelength": "0.746 \u00b5m",
+        "name": "SfcRefl_M6",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Surface reflectance of land and ocean for sensor channel M7\n",
+        "gee:units": "Dimensionless",
+        "gee:wavelength": "0.865 \u00b5m",
+        "name": "SfcRefl_M7",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Surface reflectance of land and ocean for sensor channel M8\n",
+        "gee:units": "Dimensionless",
+        "gee:wavelength": "1.24 \u00b5m",
+        "name": "SfcRefl_M8",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Surface reflectance of land and ocean for sensor channel M9\n",
+        "gee:units": "Dimensionless",
+        "gee:wavelength": "1.378 \u00b5m",
+        "name": "SfcRefl_M9",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Surface reflectance of land and ocean for sensor channel M10\n",
+        "gee:units": "Dimensionless",
+        "gee:wavelength": "1.61 \u00b5m",
+        "name": "SfcRefl_M10",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Surface reflectance of land and ocean for sensor channel M11\n",
+        "gee:units": "Dimensionless",
+        "gee:wavelength": "2.25 \u00b5m",
+        "name": "SfcRefl_M11",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "3 by 3 standard deviation of TOAreflectance at M1/M11 (land/ocean)\n",
+        "gee:units": "Dimensionless",
+        "name": "SpaStddev",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Retrieval residual of best solution",
+        "gee:units": "Dimensionless",
+        "name": "Residual",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Retrieved AOD at 550nm for the dust land aerosol model",
+        "gee:units": "Dimensionless",
+        "name": "AOD550LndMdl_Dust",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Retrieved AOD at 550nm for the generic land aerosol model'\n",
+        "gee:units": "Dimensionless",
+        "name": "AOD550LndMdl_Generic",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Retrieved AOD at 550nm for the urban land aerosol model",
+        "gee:units": "Dimensionless",
+        "name": "AOD550LndMdl_Urban",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Retrieved AOD at 550nm for the smoke land aerosol model",
+        "gee:units": "Dimensionless",
+        "name": "AOD550LndMdl_Smoke",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Retrieval residual for the dust land aerosol model",
+        "gee:units": "Dimensionless",
+        "name": "ResLndMdl_Dust",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Retrieval residual for the generic land aerosol model",
+        "gee:units": "Dimensionless",
+        "name": "ResLndMdl_Generic",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Retrieval residual for the urban land aerosol model",
+        "gee:units": "Dimensionless",
+        "name": "ResLndMdl_Urban",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Retrieval residual for the smoke land aerosol model",
+        "gee:units": "Dimensionless",
+        "name": "ResLndMdl_Smoke",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Index of fine mode aerosol model over ocean",
+        "gee:units": "Dimensionless",
+        "name": "FineMdlIdx",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Index of coarse mode aerosol model over ocean",
+        "gee:units": "Dimensionless",
+        "name": "CoarseMdlIdx",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Fine mode weight over ocean",
+        "gee:units": "Dimensionless",
+        "name": "FineModWgt",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Aerosol model selected from prescribed models during the retrieval:\n\n* 0: oceanic aerosol\n* 1: dust over land\n* 2: generic aerosol over land\n* 3: urban aerosol over land\n* 4: smoke over land\n",
+        "gee:units": "Dimensionless",
+        "name": "AerMdl",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Overall quality flag for aerosol optical depth retrieval:\n\n* 0: high quality\n* 1: medium quality\n* 2: low quality\n* 3: no retrieval\n",
+        "gee:units": "Dimensionless",
+        "name": "QCAll",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Overall quality flag for Angstrom Exponent retrieval over ocean:\n\n* 0: high quality\n* 1: medium quality\n* 2: low quality\n* 3: no retrieval\n",
+        "gee:units": "Dimensionless",
+        "name": "QCAE",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Quality flag describing the external (or input) masks. For each\n\"yes/no\" bit, a \"yes\" value indicates the presence of that mask.\n",
+        "gee:bitmask": {
+          "bitmask_parts": [
+            {
+              "bit_count": 2,
+              "description": "Input cloud mask",
+              "first_bit": 0,
+              "values": [
+                {
+                  "description": "confidently clear",
+                  "value": 0
+                },
+                {
+                  "description": "probably clear",
+                  "value": 1
+                },
+                {
+                  "description": "probably cloudy",
+                  "value": 2
+                },
+                {
+                  "description": "confidently cloudy",
+                  "value": 3
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Input snow mask",
+              "first_bit": 2,
+              "values": [
+                {
+                  "description": "no",
+                  "value": 0
+                },
+                {
+                  "description": "yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Input cloud shadow mask",
+              "first_bit": 3,
+              "values": [
+                {
+                  "description": "no",
+                  "value": 0
+                },
+                {
+                  "description": "yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Input fire mask",
+              "first_bit": 4,
+              "values": [
+                {
+                  "description": "no",
+                  "value": 0
+                },
+                {
+                  "description": "yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Input glint mask",
+              "first_bit": 5,
+              "values": [
+                {
+                  "description": "no",
+                  "value": 0
+                },
+                {
+                  "description": "yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Input heavy aerosol mask",
+              "first_bit": 6,
+              "values": [
+                {
+                  "description": "no",
+                  "value": 0
+                },
+                {
+                  "description": "yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Ephemeral water from input land/water mask",
+              "first_bit": 7,
+              "values": [
+                {
+                  "description": "no",
+                  "value": 0
+                },
+                {
+                  "description": "yes",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "total_bit_count": 8
+        },
+        "gee:units": "Dimensionless",
+        "name": "QCExtn",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Quality flag describing internal tests for specific conditions that\nmay impact or hinder AOD computation. For each \"yes/no\" bit, a\n\"yes\" value indicates presence of the feature being tested.\n",
+        "gee:bitmask": {
+          "bitmask_parts": [
+            {
+              "bit_count": 1,
+              "description": "Cloud test",
+              "first_bit": 0,
+              "values": [
+                {
+                  "description": "no",
+                  "value": 0
+                },
+                {
+                  "description": "yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Cirrus test",
+              "first_bit": 1,
+              "values": [
+                {
+                  "description": "no",
+                  "value": 0
+                },
+                {
+                  "description": "yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Thin cirrus test",
+              "first_bit": 2,
+              "values": [
+                {
+                  "description": "no",
+                  "value": 0
+                },
+                {
+                  "description": "yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Inhomogeneity test",
+              "first_bit": 3,
+              "values": [
+                {
+                  "description": "no",
+                  "value": 0
+                },
+                {
+                  "description": "yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Snow/ice test",
+              "first_bit": 4,
+              "values": [
+                {
+                  "description": "no",
+                  "value": 0
+                },
+                {
+                  "description": "yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Ephemeral water test",
+              "first_bit": 5,
+              "values": [
+                {
+                  "description": "no",
+                  "value": 0
+                },
+                {
+                  "description": "yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Shallow water test",
+              "first_bit": 6,
+              "values": [
+                {
+                  "description": "no",
+                  "value": 0
+                },
+                {
+                  "description": "yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Heavy aerosol test",
+              "first_bit": 7,
+              "values": [
+                {
+                  "description": "no",
+                  "value": 0
+                },
+                {
+                  "description": "yes",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "total_bit_count": 8
+        },
+        "gee:units": "Dimensionless",
+        "name": "QCTest",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Quality flag describing the types of bad inputs that impact or hinder\nAOD computation.. For each \"yes/no\" bit, a \"yes\" value indicates that\nthe input has the specified problem.\n",
+        "gee:bitmask": {
+          "bitmask_parts": [
+            {
+              "bit_count": 1,
+              "description": "Input location",
+              "first_bit": 0,
+              "values": [
+                {
+                  "description": "good",
+                  "value": 0
+                },
+                {
+                  "description": "bad, if\n\n1. longitude beyond [-180\u00b0,180\u00b0]\n2. latitude beyond [-90\u00b0,90\u00b0]\n",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Input geometry",
+              "first_bit": 1,
+              "values": [
+                {
+                  "description": "good",
+                  "value": 0
+                },
+                {
+                  "description": "bad, if\n\n1. zenith angle beyond [0\u00b0,90\u00b0]\n2. azimuth angle beyond [-360\u00b0,360\u00b0]\n",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Input ancillary data",
+              "first_bit": 2,
+              "values": [
+                {
+                  "description": "good",
+                  "value": 0
+                },
+                {
+                  "description": "bad, if\n\n1. TPW beyond [0,20] cm\n2. ozone beyond [0,1] atm-cm\n3. surface pressure beyond [500,1500] mb\n4. wind speed beyond [0,100] m/s\n5. wind direction beyond [0\u00b0,360\u00b0]\n",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Input reflectance and brightness temperature",
+              "first_bit": 3,
+              "values": [
+                {
+                  "description": "good",
+                  "value": 0
+                },
+                {
+                  "description": "bad, if\n\n1. M1-M11 reflectance beyond [0,1]\n2. M15 or M16 brightness temperature beyond [200,350] K\n3. M6 reflectance is saturated\n",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Shallow ocean from input land/water mask",
+              "first_bit": 4,
+              "values": [
+                {
+                  "description": "no",
+                  "value": 0
+                },
+                {
+                  "description": "yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Shallow inland water from input land/water mask",
+              "first_bit": 5,
+              "values": [
+                {
+                  "description": "no",
+                  "value": 0
+                },
+                {
+                  "description": "yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Coast line from input land/water mask",
+              "first_bit": 6,
+              "values": [
+                {
+                  "description": "no",
+                  "value": 0
+                },
+                {
+                  "description": "yes",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "total_bit_count": 7
+        },
+        "gee:units": "Dimensionless",
+        "name": "QCInput",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Quality flag describing the retrieval paths/schemes. For each \"yes/no\"\nbit, a \"yes\" value indicates the presence of that feature.\n",
+        "gee:bitmask": {
+          "bitmask_parts": [
+            {
+              "bit_count": 1,
+              "description": "Pixel over water",
+              "first_bit": 0,
+              "values": [
+                {
+                  "description": "no",
+                  "value": 0
+                },
+                {
+                  "description": "yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Bright land surface",
+              "first_bit": 1,
+              "values": [
+                {
+                  "description": "no",
+                  "value": 0
+                },
+                {
+                  "description": "yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Sunglint over water",
+              "first_bit": 2,
+              "values": [
+                {
+                  "description": "no",
+                  "value": 0
+                },
+                {
+                  "description": "yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "SW scheme over dark land",
+              "first_bit": 3,
+              "values": [
+                {
+                  "description": "no",
+                  "value": 0
+                },
+                {
+                  "description": "yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "SWIR scheme over dark land",
+              "first_bit": 4,
+              "values": [
+                {
+                  "description": "no",
+                  "value": 0
+                },
+                {
+                  "description": "yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Retrieval over bright land",
+              "first_bit": 5,
+              "values": [
+                {
+                  "description": "no",
+                  "value": 0
+                },
+                {
+                  "description": "yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Retrieval over bright land with dark land scheme",
+              "first_bit": 6,
+              "values": [
+                {
+                  "description": "no",
+                  "value": 0
+                },
+                {
+                  "description": "yes",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "total_bit_count": 7
+        },
+        "gee:units": "Dimensionless",
+        "name": "QCPath",
+        "gsd": [
+          750
+        ]
+      },
+      {
+        "description": "Quality flag describing problems arising from data retrieval that may\nimpact or hinder AOD computation. For each \"yes/no\" bit, a \"yes\"\nvalue indicates that retrieval failed for that reason.\n",
+        "gee:bitmask": {
+          "bitmask_parts": [
+            {
+              "bit_count": 1,
+              "description": "Retrieval failed",
+              "first_bit": 0,
+              "values": [
+                {
+                  "description": "no",
+                  "value": 0
+                },
+                {
+                  "description": "yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Large airmass",
+              "first_bit": 1,
+              "values": [
+                {
+                  "description": "no",
+                  "value": 0
+                },
+                {
+                  "description": "yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Barren land cover type",
+              "first_bit": 2,
+              "values": [
+                {
+                  "description": "no",
+                  "value": 0
+                },
+                {
+                  "description": "yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Extrapolation",
+              "first_bit": 3,
+              "values": [
+                {
+                  "description": "no",
+                  "value": 0
+                },
+                {
+                  "description": "yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Large residual",
+              "first_bit": 4,
+              "values": [
+                {
+                  "description": "no",
+                  "value": 0
+                },
+                {
+                  "description": "yes (Larger than 0.5 over land; 0.3 over ocean)'\n",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "NDVI_SWIR out-of-range",
+              "first_bit": 5,
+              "values": [
+                {
+                  "description": "no",
+                  "value": 0
+                },
+                {
+                  "description": "yes (Beyond [-0.1,0.8] over land)",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Redness ratio out-of-range",
+              "first_bit": 6,
+              "values": [
+                {
+                  "description": "no",
+                  "value": 0
+                },
+                {
+                  "description": "yes (Beyond [0.4,1.6] over land)",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Adjacent to cloud or snow",
+              "first_bit": 7,
+              "values": [
+                {
+                  "description": "no",
+                  "value": 0
+                },
+                {
+                  "description": "yes",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "total_bit_count": 8
+        },
+        "gee:units": "Dimensionless",
+        "name": "QCRet",
+        "gsd": [
+          750
+        ]
+      }
+    ],
+    "gee:schema": [
+      {
+        "description": "Product version",
+        "name": "version",
+        "type": "INT"
+      },
+      {
+        "description": "Product revision",
+        "name": "revision",
+        "type": "INT"
+      },
+      {
+        "description": "Product creation time (Unix timestamp)",
+        "name": "creation_time",
+        "type": "INT"
+      },
+      {
+        "description": "0 (ascend) or 1 (descend)",
+        "name": "ascend_descend_data_flag",
+        "type": "INT"
+      },
+      {
+        "description": "\"day\" or \"night\"",
+        "name": "day_night_data_flag",
+        "type": "STRING"
+      },
+      {
+        "description": "End orbit number",
+        "name": "end_orbit_number",
+        "type": "INT"
+      },
+      {
+        "description": "Satellite name: \"NOAA-20\", \"NOAA-21\", or \"NPP\"",
+        "name": "satellite_name",
+        "type": "STRING"
+      },
+      {
+        "description": "Start orbit number",
+        "name": "start_orbit_number",
+        "type": "INT"
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "AOD 550nm",
+        "image_visualization": {
+          "band_vis": {
+            "bands": [
+              "AOD550"
+            ],
+            "max": [
+              0.5
+            ],
+            "min": [
+              0
+            ],
+            "palette": [
+              "800080",
+              "0000ff",
+              "00ffff",
+              "008000",
+              "ffff00",
+              "ff0000"
+            ]
+          }
+        },
+        "lookat": {
+          "lat": 0,
+          "lon": 0,
+          "zoom": 2
+        }
+      }
+    ],
+    "gsd": [
+      750
+    ]
+  },
+  "title": "VIIRS Aerosol Optical Depth and Aerosol Particle Size EDRs V3",
+  "type": "Collection",
+  "version": "3",
+  "gee:status": "ready"
+}

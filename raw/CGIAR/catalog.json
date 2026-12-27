@@ -1,0 +1,30 @@
+{
+  "description": "Shuttle Radar Topography Mission (SRTM) digital elevation dataset from\n[Consultative Group on International Agricultural Research (CGIAR)](https://www.cgiar.org/).\n",
+  "id": "CGIAR",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CGIAR/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CGIAR/CGIAR_SRTM90_V4.json",
+      "rel": "child",
+      "title": "CGIAR_SRTM90_V4",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "CGIAR",
+  "type": "Catalog"
+}

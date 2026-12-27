@@ -1,0 +1,36 @@
+{
+  "description": "Datasets from the\n[Department of Earth System Science, Tsinghua University (DESS, THU)](http://data.ess.tsinghua.edu.cn/).\n",
+  "id": "Tsinghua",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Tsinghua/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Tsinghua/Tsinghua_DESS_ChinaTerraceMap_v1.json",
+      "rel": "child",
+      "title": "Tsinghua_DESS_ChinaTerraceMap_v1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Tsinghua/Tsinghua_FROM-GLC_GAIA_v10.json",
+      "rel": "child",
+      "title": "Tsinghua_FROM-GLC_GAIA_v10",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "Tsinghua",
+  "type": "Catalog"
+}

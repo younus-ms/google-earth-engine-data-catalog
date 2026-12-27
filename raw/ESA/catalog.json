@@ -1,0 +1,72 @@
+{
+  "description": "[European Space Agency (ESA)](https://www.esa.int/) datasets.\n",
+  "id": "ESA",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ESA/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ESA/ESA_CCI_Above_Ground_Biomass_V6_0.json",
+      "rel": "child",
+      "title": "ESA_CCI_Above_Ground_Biomass_V6_0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ESA/ESA_CCI_FireCCI_5_1.json",
+      "rel": "child",
+      "title": "ESA_CCI_FireCCI_5_1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ESA/ESA_GLOBCOVER_L4_200901_200912_V2_3.json",
+      "rel": "child",
+      "title": "ESA_GLOBCOVER_L4_200901_200912_V2_3",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ESA/ESA_WorldCover_v100.json",
+      "rel": "child",
+      "title": "ESA_WorldCover_v100",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ESA/ESA_WorldCover_v200.json",
+      "rel": "child",
+      "title": "ESA_WorldCover_v200",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ESA/ESA_WorldCereal_AEZ_v100.json",
+      "rel": "child",
+      "title": "ESA_WorldCereal_AEZ_v100",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ESA/ESA_WorldCereal_2021_MODELS_v100.json",
+      "rel": "child",
+      "title": "ESA_WorldCereal_2021_MODELS_v100",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ESA/ESA_WorldCereal_2021_MARKERS_v100.json",
+      "rel": "child",
+      "title": "ESA_WorldCereal_2021_MARKERS_v100",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "ESA",
+  "type": "Catalog"
+}

@@ -1,0 +1,4797 @@
+{
+  "description": "The EMIT Project is part of the Earth Venture-Instrument (EV-I) Program\ndirected by the Program Director of the NASA Earth Science Division (ESD).\nEMIT is comprised of a VSWIR Infrared Dyson imaging spectrometer adapted for\ninstallation on the International Space Station (ISS). EMIT measures\nradiance between 380 and 2500 nanometers, with an approximate 7 nm bandpass.\nData are collected in a swath that is approximately 75 km wide at the\nequator, with an approximate ground sampling distance of 60 m. See the\nprovider's [NASA EMIT Overview](https://lpdaac.usgs.gov/documents/1695/EMIT_L2B_GHG_User_Guide_V1.pdf)\nfor more details.\n\nEMIT was a particularly useful tool for mapping out greenhouse gases,\nincluding methane, carbon dioxide, and water vapor. This is consistent with\nprevious findings from airborne data, but global nature, revisit frequency\nand wide swath of EMIT provided an unprecedented opportunity to investigate\ngreenhouse gas retrievals.\n\nThe Level 2A data product contains estimated surface reflectance,\nuncertainty, and mask data. In addition, the geolocation of all pixel\ncenters is included as well as the calculation of observation geometry and\nillumination angles on a pixel-by-pixel basis.\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -90,
+          180,
+          90
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2022-08-09T00:00:00Z",
+          "2026-08-31T01:25:20Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "satellite-imagery"
+  ],
+  "gee:interval": {
+    "interval": 1,
+    "type": "cadence",
+    "unit": "day"
+  },
+  "gee:terms_of_use": "NASA EMIT data and products acquired through the LP DAAC\nhave no restrictions on subsequent use, sale, or redistribution.\n",
+  "gee:type": "image_collection",
+  "id": "NASA/EMIT/L2A/RFL",
+  "keywords": [
+    "daily",
+    "emit",
+    "nasa",
+    "reflectance",
+    "satellite-imagery"
+  ],
+  "license": "proprietary",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NASA/NASA_EMIT_L2A_RFL.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NASA/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/NASA/NASA_EMIT_L2A_RFL",
+      "rel": "related",
+      "title": "Run the example for NASA/EMIT/L2A/RFL in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/NASA/NASA_EMIT_L2A_RFL_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/NASA_EMIT_L2A_RFL#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    }
+  ],
+  "providers": [
+    {
+      "name": "NASA Jet Propulsion Laboratory",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://earth.jpl.nasa.gov/emit/data/data-products/"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_EMIT_L2A_RFL"
+    }
+  ],
+  "sci:citation": "Green, R. (2022). EMIT L2A Estimated Surface Reflectance and Uncertainty and\nMasks 60 m V001 [Data set]. NASA EOSDIS Land Processes Distributed Active\nArchive Center. Accessed 2024-06-14 from\n[https://doi.org/10.5067/EMIT/EMITL2ARFL.001](https://doi.org/10.5067/EMIT/EMITL2ARFL.001)\n",
+  "sci:doi": "10.5067/EMIT/EMITL2ARFL.001",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "eo:bands": [
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n0",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_0",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n1",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_1",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n2",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_2",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n3",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_3",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n4",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_4",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n5",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_5",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n6",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_6",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n7",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_7",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n8",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_8",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n9",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_9",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n10",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_10",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n11",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_11",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n12",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_12",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n13",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_13",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n14",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_14",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n15",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_15",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n16",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_16",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n17",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_17",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n18",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_18",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n19",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_19",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n20",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_20",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n21",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_21",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n22",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_22",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n23",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_23",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n24",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_24",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n25",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_25",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n26",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_26",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n27",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_27",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n28",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_28",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n29",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_29",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n30",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_30",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n31",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_31",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n32",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_32",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n33",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_33",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n34",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_34",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n35",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_35",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n36",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_36",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n37",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_37",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n38",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_38",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n39",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_39",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n40",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_40",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n41",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_41",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n42",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_42",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n43",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_43",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n44",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_44",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n45",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_45",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n46",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_46",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n47",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_47",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n48",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_48",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n49",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_49",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n50",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_50",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n51",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_51",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n52",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_52",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n53",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_53",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n54",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_54",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n55",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_55",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n56",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_56",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n57",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_57",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n58",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_58",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n59",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_59",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n60",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_60",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n61",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_61",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n62",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_62",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n63",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_63",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n64",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_64",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n65",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_65",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n66",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_66",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n67",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_67",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n68",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_68",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n69",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_69",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n70",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_70",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n71",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_71",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n72",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_72",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n73",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_73",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n74",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_74",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n75",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_75",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n76",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_76",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n77",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_77",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n78",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_78",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n79",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_79",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n80",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_80",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n81",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_81",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n82",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_82",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n83",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_83",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n84",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_84",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n85",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_85",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n86",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_86",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n87",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_87",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n88",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_88",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n89",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_89",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n90",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_90",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n91",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_91",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n92",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_92",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n93",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_93",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n94",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_94",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n95",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_95",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n96",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_96",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n97",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_97",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n98",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_98",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n99",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_99",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n100",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_100",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n101",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_101",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n102",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_102",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n103",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_103",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n104",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_104",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n105",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_105",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n106",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_106",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n107",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_107",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n108",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_108",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n109",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_109",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n110",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_110",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n111",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_111",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n112",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_112",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n113",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_113",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n114",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_114",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n115",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_115",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n116",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_116",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n117",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_117",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n118",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_118",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n119",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_119",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n120",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_120",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n121",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_121",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n122",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_122",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n123",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_123",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n124",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_124",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n125",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_125",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n126",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_126",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n127",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_127",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n128",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_128",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n129",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_129",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n130",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_130",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n131",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_131",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n132",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_132",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n133",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_133",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n134",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_134",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n135",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_135",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n136",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_136",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n137",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_137",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n138",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_138",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n139",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_139",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n140",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_140",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n141",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_141",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n142",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_142",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n143",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_143",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n144",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_144",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n145",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_145",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n146",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_146",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n147",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_147",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n148",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_148",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n149",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_149",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n150",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_150",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n151",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_151",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n152",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_152",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n153",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_153",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n154",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_154",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n155",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_155",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n156",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_156",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n157",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_157",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n158",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_158",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n159",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_159",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n160",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_160",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n161",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_161",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n162",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_162",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n163",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_163",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n164",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_164",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n165",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_165",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n166",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_166",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n167",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_167",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n168",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_168",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n169",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_169",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n170",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_170",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n171",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_171",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n172",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_172",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n173",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_173",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n174",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_174",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n175",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_175",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n176",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_176",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n177",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_177",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n178",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_178",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n179",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_179",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n180",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_180",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n181",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_181",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n182",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_182",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n183",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_183",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n184",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_184",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n185",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_185",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n186",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_186",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n187",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_187",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n188",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_188",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n189",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_189",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n190",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_190",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n191",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_191",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n192",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_192",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n193",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_193",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n194",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_194",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n195",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_195",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n196",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_196",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n197",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_197",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n198",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_198",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n199",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_199",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n200",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_200",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n201",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_201",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n202",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_202",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n203",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_203",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n204",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_204",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n205",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_205",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n206",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_206",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n207",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_207",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n208",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_208",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n209",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_209",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n210",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_210",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n211",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_211",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n212",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_212",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n213",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_213",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n214",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_214",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n215",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_215",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n216",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_216",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n217",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_217",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n218",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_218",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n219",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_219",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n220",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_220",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n221",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_221",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n222",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_222",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n223",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_223",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n224",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_224",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n225",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_225",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n226",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_226",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n227",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_227",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n228",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_228",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n229",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_229",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n230",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_230",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n231",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_231",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n232",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_232",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n233",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_233",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n234",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_234",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n235",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_235",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n236",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_236",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n237",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_237",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n238",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_238",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n239",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_239",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n240",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_240",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n241",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_241",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n242",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_242",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n243",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_243",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n244",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_244",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n245",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_245",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n246",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_246",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n247",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_247",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n248",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_248",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n249",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_249",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n250",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_250",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n251",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_251",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n252",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_252",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n253",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_253",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n254",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_254",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n255",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_255",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n256",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_256",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n257",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_257",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n258",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_258",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n259",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_259",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n260",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_260",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n261",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_261",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n262",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_262",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n263",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_263",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n264",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_264",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n265",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_265",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n266",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_266",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n267",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_267",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n268",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_268",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n269",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_269",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n270",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_270",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n271",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_271",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n272",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_272",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n273",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_273",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n274",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_274",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n275",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_275",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n276",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_276",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n277",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_277",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n278",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_278",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n279",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_279",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n280",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_280",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n281",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_281",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n282",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_282",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n283",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_283",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance observed for the corresponding reflectance_fwhm and\nreflectance_wavelengths settings at index \n284",
+        "gee:units": "Spectral reflectance",
+        "name": "reflectance_284",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n0",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_0",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n1",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_1",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n2",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_2",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n3",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_3",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n4",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_4",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n5",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_5",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n6",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_6",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n7",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_7",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n8",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_8",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n9",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_9",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n10",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_10",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n11",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_11",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n12",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_12",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n13",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_13",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n14",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_14",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n15",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_15",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n16",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_16",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n17",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_17",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n18",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_18",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n19",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_19",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n20",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_20",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n21",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_21",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n22",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_22",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n23",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_23",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n24",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_24",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n25",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_25",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n26",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_26",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n27",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_27",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n28",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_28",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n29",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_29",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n30",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_30",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n31",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_31",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n32",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_32",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n33",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_33",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n34",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_34",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n35",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_35",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n36",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_36",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n37",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_37",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n38",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_38",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n39",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_39",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n40",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_40",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n41",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_41",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n42",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_42",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n43",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_43",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n44",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_44",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n45",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_45",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n46",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_46",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n47",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_47",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n48",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_48",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n49",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_49",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n50",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_50",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n51",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_51",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n52",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_52",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n53",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_53",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n54",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_54",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n55",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_55",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n56",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_56",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n57",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_57",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n58",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_58",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n59",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_59",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n60",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_60",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n61",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_61",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n62",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_62",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n63",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_63",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n64",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_64",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n65",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_65",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n66",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_66",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n67",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_67",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n68",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_68",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n69",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_69",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n70",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_70",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n71",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_71",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n72",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_72",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n73",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_73",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n74",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_74",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n75",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_75",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n76",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_76",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n77",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_77",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n78",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_78",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n79",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_79",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n80",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_80",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n81",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_81",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n82",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_82",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n83",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_83",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n84",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_84",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n85",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_85",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n86",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_86",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n87",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_87",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n88",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_88",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n89",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_89",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n90",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_90",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n91",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_91",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n92",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_92",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n93",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_93",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n94",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_94",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n95",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_95",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n96",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_96",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n97",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_97",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n98",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_98",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n99",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_99",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n100",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_100",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n101",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_101",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n102",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_102",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n103",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_103",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n104",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_104",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n105",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_105",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n106",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_106",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n107",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_107",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n108",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_108",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n109",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_109",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n110",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_110",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n111",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_111",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n112",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_112",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n113",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_113",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n114",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_114",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n115",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_115",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n116",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_116",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n117",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_117",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n118",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_118",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n119",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_119",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n120",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_120",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n121",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_121",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n122",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_122",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n123",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_123",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n124",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_124",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n125",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_125",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n126",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_126",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n127",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_127",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n128",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_128",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n129",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_129",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n130",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_130",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n131",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_131",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n132",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_132",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n133",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_133",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n134",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_134",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n135",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_135",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n136",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_136",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n137",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_137",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n138",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_138",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n139",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_139",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n140",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_140",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n141",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_141",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n142",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_142",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n143",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_143",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n144",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_144",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n145",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_145",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n146",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_146",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n147",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_147",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n148",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_148",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n149",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_149",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n150",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_150",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n151",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_151",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n152",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_152",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n153",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_153",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n154",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_154",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n155",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_155",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n156",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_156",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n157",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_157",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n158",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_158",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n159",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_159",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n160",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_160",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n161",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_161",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n162",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_162",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n163",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_163",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n164",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_164",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n165",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_165",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n166",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_166",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n167",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_167",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n168",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_168",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n169",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_169",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n170",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_170",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n171",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_171",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n172",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_172",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n173",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_173",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n174",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_174",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n175",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_175",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n176",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_176",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n177",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_177",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n178",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_178",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n179",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_179",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n180",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_180",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n181",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_181",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n182",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_182",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n183",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_183",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n184",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_184",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n185",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_185",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n186",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_186",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n187",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_187",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n188",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_188",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n189",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_189",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n190",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_190",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n191",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_191",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n192",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_192",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n193",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_193",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n194",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_194",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n195",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_195",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n196",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_196",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n197",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_197",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n198",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_198",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n199",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_199",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n200",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_200",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n201",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_201",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n202",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_202",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n203",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_203",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n204",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_204",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n205",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_205",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n206",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_206",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n207",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_207",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n208",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_208",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n209",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_209",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n210",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_210",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n211",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_211",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n212",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_212",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n213",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_213",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n214",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_214",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n215",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_215",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n216",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_216",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n217",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_217",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n218",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_218",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n219",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_219",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n220",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_220",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n221",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_221",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n222",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_222",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n223",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_223",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n224",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_224",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n225",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_225",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n226",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_226",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n227",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_227",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n228",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_228",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n229",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_229",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n230",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_230",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n231",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_231",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n232",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_232",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n233",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_233",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n234",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_234",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n235",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_235",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n236",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_236",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n237",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_237",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n238",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_238",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n239",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_239",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n240",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_240",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n241",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_241",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n242",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_242",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n243",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_243",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n244",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_244",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n245",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_245",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n246",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_246",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n247",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_247",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n248",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_248",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n249",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_249",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n250",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_250",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n251",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_251",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n252",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_252",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n253",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_253",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n254",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_254",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n255",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_255",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n256",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_256",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n257",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_257",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n258",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_258",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n259",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_259",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n260",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_260",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n261",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_261",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n262",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_262",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n263",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_263",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n264",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_264",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n265",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_265",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n266",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_266",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n267",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_267",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n268",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_268",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n269",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_269",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n270",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_270",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n271",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_271",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n272",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_272",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n273",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_273",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n274",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_274",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n275",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_275",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n276",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_276",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n277",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_277",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n278",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_278",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n279",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_279",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n280",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_280",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n281",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_281",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n282",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_282",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n283",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_283",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Reflectance uncertainty observed for the corresponding\nreflectance_fwhm and reflectance_wavelengths settings at index \n284",
+        "gee:units": "Standard deviation",
+        "name": "reflectance_uncertainity_284",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Total elevation",
+        "gee:units": "m",
+        "name": "elev",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Cloud Coverage",
+        "name": "cloud_flag",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Dense Cirrus clouds",
+        "name": "cirrus_flag",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Water bodies",
+        "name": "water_flag",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Spacecraft or space station components that intersect the EMIT field\nof view\n",
+        "name": "spacecraft_flag",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Cloud coverage + buffer",
+        "name": "dilated_cloud_flag",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Aerosol Optical Depth at 550nm estimates\n",
+        "name": "AOD550",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Water Vapor estimates\n",
+        "gee:units": "g/cm^2",
+        "name": "H2O",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Aggregated binary flag of bands, included flags are cloud, cirrus,\nwater, spacecraft, and dilated cloud\n",
+        "name": "aggregate_flag",
+        "gsd": [
+          60
+        ]
+      }
+    ],
+    "gee:schema": [
+      {
+        "description": "Unique Orbit Identification Number",
+        "name": "ORBIT",
+        "type": "STRING"
+      },
+      {
+        "description": "Orbit Segment",
+        "name": "ORBIT_SEGMENT",
+        "type": "STRING"
+      },
+      {
+        "description": "Unique scene identification number",
+        "name": "SCENE",
+        "type": "STRING"
+      },
+      {
+        "description": "Solar Azimuth",
+        "name": "SOLAR_AZIMUTH",
+        "type": "STRING"
+      },
+      {
+        "description": "Solar Zenith",
+        "name": "SOLAR_ZENITH",
+        "type": "STRING"
+      },
+      {
+        "description": "An array of length 285, where the value at index i is the full width\nat half maximum setting for reflectance band i.\n",
+        "name": "reflectance_fwhm",
+        "type": "DOUBLE_LIST"
+      },
+      {
+        "description": "An array of length 285, where the value at index i is the wavelength\ncenter setting for reflectance band i.\n",
+        "name": "reflectance_wavelengths",
+        "type": "DOUBLE_LIST"
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "Emit Reflectance",
+        "image_visualization": {
+          "band_vis": {
+            "bands": [
+              "reflectance_1"
+            ],
+            "max": [
+              0.1
+            ],
+            "min": [
+              0
+            ]
+          }
+        },
+        "lookat": {
+          "lat": 38.334,
+          "lon": -121.4612,
+          "zoom": 10
+        }
+      }
+    ],
+    "gsd": [
+      60
+    ]
+  },
+  "title": "EMIT L2A Estimated Surface Reflectance and Uncertainty and Masks 60 m",
+  "type": "Collection",
+  "version": "1",
+  "gee:status": "ready"
+}

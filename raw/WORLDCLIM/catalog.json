@@ -1,0 +1,36 @@
+{
+  "description": "[WorldClim](https://www.worldclim.org/) datasets from\n[University of California, Berkeley](https://www.berkeley.edu/).\n",
+  "id": "WORLDCLIM",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WORLDCLIM/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WORLDCLIM/WORLDCLIM_V1_BIO.json",
+      "rel": "child",
+      "title": "WORLDCLIM_V1_BIO",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WORLDCLIM/WORLDCLIM_V1_MONTHLY.json",
+      "rel": "child",
+      "title": "WORLDCLIM_V1_MONTHLY",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "WORLDCLIM",
+  "type": "Catalog"
+}

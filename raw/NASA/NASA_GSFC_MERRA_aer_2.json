@@ -1,0 +1,577 @@
+{
+  "description": "M2T1NXAER (or tavg1_2d_aer_Nx) is an hourly time-averaged 2-dimensional data\ncollection in Modern-Era Retrospective analysis for Research and\nApplications version 2 (MERRA-2). This collection consists of assimilated\naerosol diagnostics, such as column mass density of aerosol components\n(black carbon, dust, sea-salt, sulfate, and organic carbon), surface mass\nconcentration of aerosol components, and total extinction (and scattering)\naerosol optical thickness (AOT) at 550 nm. The total PM1.0, PM2.5, and PM10\nmay be derived with the formula described in the\n[in the FAQ] (https://gmao.gsfc.nasa.gov/reanalysis/MERRA-2/FAQ/)\n\nThe data field is time-stamped with the\ncentral time of an hour starting from 00:30 UTC,\ne.g.: 00:30, 01:30, ... , 23:30 UTC.\n\nMERRA-2 is the latest version of global atmospheric reanalysis for the\nsatellite era produced by NASA Global Modeling and Assimilation Office\n(GMAO) using the Goddard Earth Observing System Model (GEOS) version 5.12.4.\nThe dataset covers the period of 1980-present with the latency of ~3 weeks\nafter the end of a month.\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -90,
+          180,
+          90
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "1980-01-01T00:00:00Z",
+          "2026-12-01T23:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "atmosphere"
+  ],
+  "gee:interval": {
+    "interval": 1,
+    "type": "cadence",
+    "unit": "hour"
+  },
+  "gee:terms_of_use": "NASA promotes the full and open sharing of all data with research and\napplications communities, private industry, academia, and the general\npublic.\n",
+  "gee:type": "image_collection",
+  "id": "NASA/GSFC/MERRA/aer/2",
+  "keywords": [
+    "aerosol",
+    "atmosphere",
+    "carbon",
+    "dust",
+    "mass",
+    "merra",
+    "nasa",
+    "sea-salt",
+    "so2",
+    "so4"
+  ],
+  "license": "proprietary",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NASA/NASA_GSFC_MERRA_aer_2.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NASA/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/NASA/NASA_GSFC_MERRA_aer_2",
+      "rel": "related",
+      "title": "Run the example for NASA/GSFC/MERRA/aer/2 in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/NASA/NASA_GSFC_MERRA_aer_2_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/NASA_GSFC_MERRA_aer_2#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "href": "https://earthdata.nasa.gov/collaborate/open-data-services-and-software/data-information-policy",
+      "rel": "license",
+      "type": "text/html"
+    }
+  ],
+  "providers": [
+    {
+      "name": "NASA/MERRA",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://gmao.gsfc.nasa.gov/reanalysis/MERRA-2/"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_GSFC_MERRA_aer_2"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "eo:bands": [
+      {
+        "description": "Black carbon angstrom parameter [470-870 nm]",
+        "name": "BCANGSTR",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Black carbon column mass density",
+        "gee:units": "kg/m^2",
+        "name": "BCCMASS",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Black carbon extinction AOT [550 nm]",
+        "name": "BCEXTTAU",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Black carbon column u-wind mass flux",
+        "gee:units": "kg/m/s",
+        "name": "BCFLUXU",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Black carbon column v-wind mass flux",
+        "gee:units": "kg/m/s",
+        "name": "BCFLUXV",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Black carbon scattering AOT [550 nm]",
+        "name": "BCSCATAU",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Black carbon surface mass concentration",
+        "gee:units": "kg/m^3",
+        "name": "BCSMASS",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Dms column mass density",
+        "gee:units": "kg/m^2",
+        "name": "DMSCMASS",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Dms surface mass concentration",
+        "gee:units": "kg/m^3",
+        "name": "DMSSMASS",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Dust angstrom parameter [470-870 nm]",
+        "name": "DUANGSTR",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Dust column mass density - PM2.5",
+        "gee:units": "kg/m^2",
+        "name": "DUCMASS25",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Dust column mass density",
+        "gee:units": "kg/m^2",
+        "name": "DUCMASS",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Dust extinction AOT [550 nm] - PM2.5",
+        "name": "DUEXTT25",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Dust extinction AOT [550 nm]",
+        "name": "DUEXTTAU",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Dust column u-wind mass flux",
+        "gee:units": "kg/m/s",
+        "name": "DUFLUXU",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Dust column v-wind mass flux",
+        "gee:units": "kg/m/s",
+        "name": "DUFLUXV",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Dust scattering AOT [550 nm] - PM2.5",
+        "name": "DUSCAT25",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Dust scattering AOT [550 nm]",
+        "name": "DUSCATAU",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Dust surface mass concentration - PM2.5",
+        "gee:units": "kg/m^3",
+        "name": "DUSMASS25",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Dust surface mass concentration",
+        "gee:units": "kg/m^3",
+        "name": "DUSMASS",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Organic carbon angstrom parameter [470-870 nm]",
+        "name": "OCANGSTR",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Organic carbon column mass density",
+        "gee:units": "kg/m^2",
+        "name": "OCCMASS",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Organic carbon extinction AOT [550 nm]",
+        "name": "OCEXTTAU",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Organic carbon column u-wind mass flux",
+        "gee:units": "kg/m/s",
+        "name": "OCFLUXU",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Organic carbon column v-wind mass flux",
+        "gee:units": "kg/m/s",
+        "name": "OCFLUXV",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Organic carbon scattering AOT [550 nm]",
+        "name": "OCSCATAU",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Organic carbon surface mass concentration",
+        "gee:units": "kg/m^3",
+        "name": "OCSMASS",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "So2 column mass density",
+        "gee:units": "kg/m^2",
+        "name": "SO2CMASS",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "So2 surface mass concentration",
+        "gee:units": "kg/m^3",
+        "name": "SO2SMASS",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "SO4 column mass density",
+        "gee:units": "kg/m^2",
+        "name": "SO4CMASS",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "SO4 surface mass concentration",
+        "gee:units": "kg/m^3",
+        "name": "SO4SMASS",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Sea salt angstrom parameter [470-870 nm]",
+        "name": "SSANGSTR",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Sea salt column mass density - PM2.5",
+        "gee:units": "kg/m^2",
+        "name": "SSCMASS25",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Sea salt column mass density",
+        "gee:units": "kg/m^2",
+        "name": "SSCMASS",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Sea salt extinction AOT [550 nm] - PM2.5",
+        "name": "SSEXTT25",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Sea salt extinction AOT [550 nm]",
+        "name": "SSEXTTAU",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Sea salt column u-wind mass flux",
+        "gee:units": "kg/m/s",
+        "name": "SSFLUXU",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Sea salt column v-wind mass flux",
+        "gee:units": "kg/m/s",
+        "name": "SSFLUXV",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Sea salt scattering AOT [550 nm] - PM2.5",
+        "name": "SSSCAT25",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Sea salt scattering AOT [550 nm]",
+        "name": "SSSCATAU",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Sea salt surface mass concentration - PM2.5",
+        "gee:units": "kg/m^3",
+        "name": "SSSMASS25",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Sea salt surface mass concentration",
+        "gee:units": "kg/m^3",
+        "name": "SSSMASS",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "SO4 angstrom parameter [470-870 nm]",
+        "name": "SUANGSTR",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "SO4 extinction AOT [550 nm]",
+        "name": "SUEXTTAU",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "SO4 column u-wind mass flux",
+        "gee:units": "kg/m/s",
+        "name": "SUFLUXU",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "SO4 column v-wind mass flux",
+        "gee:units": "kg/m/s",
+        "name": "SUFLUXV",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "SO4 scattering AOT [550 nm]",
+        "name": "SUSCATAU",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Total aerosol angstrom parameter [470-870 nm]",
+        "name": "TOTANGSTR",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Total aerosol extinction AOT [550 nm]",
+        "name": "TOTEXTTAU",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Total aerosol scattering AOT [550 nm]",
+        "name": "TOTSCATAU",
+        "gsd": [
+          69375,
+          55000
+        ]
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "Black carbon column u-wind mass flux",
+        "image_visualization": {
+          "band_vis": {
+            "bands": [
+              "BCFLUXU"
+            ],
+            "max": [
+              1.65e-05
+            ],
+            "min": [
+              -1.15e-05
+            ],
+            "palette": [
+              "001137",
+              "01abab",
+              "e7eb05",
+              "620500"
+            ]
+          }
+        },
+        "lookat": {
+          "lat": 39.91,
+          "lon": -95.62,
+          "zoom": 2
+        }
+      }
+    ],
+    "gsd": [
+      69375,
+      55000
+    ]
+  },
+  "title": "MERRA-2 M2T1NXAER: Aerosol Diagnostics V5.12.4",
+  "type": "Collection",
+  "version": "V5.12.4",
+  "gee:status": "ready"
+}

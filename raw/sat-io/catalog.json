@@ -1,0 +1,48 @@
+{
+  "description": "The [Awesome GEE Community Catalog](https://gee-community-catalog.org/) is\nan unfunded open source grassroots project with a mission to help collect\ncommunity sourced and community generated geospatial datasets. Their goal\nis to make data accessible and tie it to an analysis platform fostering\naccessibility and reducing digital divide.\n\nThis catalog lives and serves alongside the Google Earth Engine data\ncatalog. This collaborative effort not only offers openly available,\npreprocessed research datasets but also caters to frequently requested ones\nunder various open licenses. You can find the full community catalog and\naccess all datasets [here](https://gee-community-catalog.org/).\n",
+  "gee:publisher": {
+    "contactDisplay": "gee-community-catalog@googlegroups.com",
+    "contactLink": "",
+    "link": "https://gee-community-catalog.org/",
+    "type": "COMMUNITY"
+  },
+  "id": "sat-io",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/sat-io/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/sat-io/projects_sat-io_open-datasets_GLOBathy_GLOBathy_bathymetry.json",
+      "rel": "child",
+      "title": "projects_sat-io_open-datasets_GLOBathy_GLOBathy_bathymetry",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/sat-io/projects_sat-io_open-datasets_ORNL_LANDSCAN_GLOBAL.json",
+      "rel": "child",
+      "title": "projects_sat-io_open-datasets_ORNL_LANDSCAN_GLOBAL",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/sat-io/projects_sat-io_open-datasets_us-drought-monitor.json",
+      "rel": "child",
+      "title": "projects_sat-io_open-datasets_us-drought-monitor",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "Awesome GEE Community Catalog",
+  "type": "Catalog"
+}

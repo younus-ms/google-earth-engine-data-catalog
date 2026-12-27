@@ -1,0 +1,108 @@
+{
+  "description": "Datasets from the\n[European Centre for Medium-Range Weather Forecasts (ECMWF)](https://www.ecmwf.int/).\n",
+  "id": "ECMWF",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ECMWF/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ECMWF/ECMWF_CAMS_NRT.json",
+      "rel": "child",
+      "title": "ECMWF_CAMS_NRT",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ECMWF/ECMWF_ERA5_DAILY.json",
+      "rel": "child",
+      "title": "ECMWF_ERA5_DAILY",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ECMWF/ECMWF_ERA5_HOURLY.json",
+      "rel": "child",
+      "title": "ECMWF_ERA5_HOURLY",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ECMWF/ECMWF_ERA5_HOURLY_PRESSURE_LEVELS.json",
+      "rel": "child",
+      "title": "ECMWF_ERA5_HOURLY_PRESSURE_LEVELS",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ECMWF/ECMWF_ERA5_LAND_DAILY_AGGR.json",
+      "rel": "child",
+      "title": "ECMWF_ERA5_LAND_DAILY_AGGR",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ECMWF/ECMWF_ERA5_LAND_HOURLY.json",
+      "rel": "child",
+      "title": "ECMWF_ERA5_LAND_HOURLY",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ECMWF/ECMWF_ERA5_LAND_MONTHLY.json",
+      "rel": "child",
+      "title": "ECMWF_ERA5_LAND_MONTHLY",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ECMWF/ECMWF_ERA5_LAND_MONTHLY_AGGR.json",
+      "rel": "child",
+      "title": "ECMWF_ERA5_LAND_MONTHLY_AGGR",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ECMWF/ECMWF_ERA5_LAND_MONTHLY_BY_HOUR.json",
+      "rel": "child",
+      "title": "ECMWF_ERA5_LAND_MONTHLY_BY_HOUR",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ECMWF/ECMWF_ERA5_LAND_STATIC.json",
+      "rel": "child",
+      "title": "ECMWF_ERA5_LAND_STATIC",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ECMWF/ECMWF_ERA5_MONTHLY.json",
+      "rel": "child",
+      "title": "ECMWF_ERA5_MONTHLY",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ECMWF/ECMWF_NRT_FORECAST_IFS_OPER.json",
+      "rel": "child",
+      "title": "ECMWF_NRT_FORECAST_IFS_OPER",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ECMWF/ECMWF_NRT_FORECAST_IFS_WAVE.json",
+      "rel": "child",
+      "title": "ECMWF_NRT_FORECAST_IFS_WAVE",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ECMWF/ECMWF_NRT_FORECAST_IFS_SCWV.json",
+      "rel": "child",
+      "title": "ECMWF_NRT_FORECAST_IFS_SCWV",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "ECMWF",
+  "type": "Catalog"
+}

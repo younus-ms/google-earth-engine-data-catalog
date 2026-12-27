@@ -1,0 +1,844 @@
+{
+  "description": "GEDI's Level 2A Geolocated Elevation and Height Metrics Product (GEDI02_A)\nis primarily composed of 100 Relative Height (RH) metrics, which\ncollectively describe the waveform collected by GEDI.\n\nThe original GEDI02_A product is a table of points with a spatial resolution\n(average footprint) of 25 meters.\n\nPlease see [User Guide](https://lpdaac.usgs.gov/documents/986/GEDI02_UserGuide_V2.pdf)\nfor more information.\n\nThe Global Ecosystem Dynamics Investigation [GEDI](https://gedi.umd.edu/)\nmission aims to characterize ecosystem structure and dynamics to enable\nradically improved quantification and understanding of the Earth's carbon cycle\nand biodiversity. The GEDI instrument, attached to the International Space\nStation (ISS), collects data globally between 51.6\u00b0 N and 51.6\u00b0 S\nlatitudes at the highest resolution and densest sampling of the\n3-dimensional structure of the Earth. The GEDI instrument consists of three\nlasers producing a total of eight beam ground transects, which instantaneously\nsample eight ~25 m footprints spaced approximately every 60 m along-track.\n\nProduct                 | Description\n:---------------------  | :----------------------------------------------\nL2A Vector         | [LARSE/GEDI/GEDI02_A_002](LARSE_GEDI_GEDI02_A_002)\nL2A Monthly raster | [LARSE/GEDI/GEDI02_A_002_MONTHLY](LARSE_GEDI_GEDI02_A_002_MONTHLY)\nL2A table index    | [LARSE/GEDI/GEDI02_A_002_INDEX](LARSE_GEDI_GEDI02_A_002_INDEX)\nL2B Vector         | [LARSE/GEDI/GEDI02_B_002](LARSE_GEDI_GEDI02_B_002)\nL2B Monthly raster | [LARSE/GEDI/GEDI02_B_002_MONTHLY](LARSE_GEDI_GEDI02_B_002_MONTHLY)\nL2B table index    | [LARSE/GEDI/GEDI02_B_002_INDEX](LARSE_GEDI_GEDI02_B_002_INDEX)\nL4A Biomass Vector | [LARSE/GEDI/GEDI04_A_002](LARSE_GEDI_GEDI04_A_002)\nL4A Monthly raster | [LARSE/GEDI/GEDI04_A_002_MONTHLY](LARSE_GEDI_GEDI04_A_002_MONTHLY)\nL4A table index    | [LARSE/GEDI/GEDI04_A_002_INDEX](LARSE_GEDI_GEDI04_A_002_INDEX)\nL4B Biomass        | [LARSE/GEDI/GEDI04_B_002](LARSE_GEDI_GEDI04_B_002)\nL4D Imputed Waveforms | [LARSE/GEDI/GEDI04_D_002](LARSE_GEDI_GEDI04_D_002)",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -51.6,
+          180,
+          51.6
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2019-03-25T00:00:00Z",
+          "2024-11-29T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "forest-biomass"
+  ],
+  "gee:status": "deprecated",
+  "gee:terms_of_use": "This dataset is in the public domain and is available\nwithout restriction on use and distribution. See [NASA's\nEarth Science Data & Information Policy]\n(https://www.earthdata.nasa.gov/engage/open-data-services-and-software/data-and-information-policy)\nfor additional information.\n",
+  "gee:type": "folder",
+  "id": "LARSE/GEDI/GEDI02_A_002",
+  "keywords": [
+    "elevation",
+    "forest-biomass",
+    "gedi",
+    "larse",
+    "nasa",
+    "tree-cover",
+    "usgs"
+  ],
+  "license": "proprietary",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/LARSE_GEDI_GEDI02_A_002.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/LARSE/LARSE_GEDI_GEDI02_A_002",
+      "rel": "related",
+      "title": "Run the example for LARSE/GEDI/GEDI02_A_002 in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/LARSE/LARSE_GEDI_GEDI02_A_002_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/LARSE_GEDI_GEDI02_A_002#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/LARSE_GEDI_GEDI02_A_003.json",
+      "rel": "latest-version",
+      "title": "LARSE/GEDI/GEDI02_A_003",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/LARSE_GEDI_GEDI02_A_003.json",
+      "rel": "successor-version",
+      "title": "LARSE/GEDI/GEDI02_A_003",
+      "type": "application/json"
+    }
+  ],
+  "providers": [
+    {
+      "name": "USFS Laboratory for Applications of Remote Sensing in Ecology (LARSE)",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://www.fs.usda.gov/"
+    },
+    {
+      "name": "NASA GEDI mission, accessed through the USGS LP DAAC",
+      "roles": [
+        "processor"
+      ],
+      "url": "https://lpdaac.usgs.gov/products/gedi02_av002/"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/LARSE_GEDI_GEDI02_A_002"
+    }
+  ],
+  "sci:citation": "GEDI L2A Elevation and Height Metrics Data Global Footprint Level - GEDI02_A\nDubayah, R., M. Hofton, J. Blair, J. Armston, H. Tang, S. Luthcke. GEDI L2A\nElevation and Height Metrics Data Global Footprint Level V002. 2021,\ndistributed by NASA EOSDIS Land Processes DAAC. Accessed YYYY-MM-DD.\n",
+  "sci:doi": "10.5067/GEDI/GEDI02_A.002",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "gee:schema": [
+      {
+        "description": "Beam identifier",
+        "name": "beam",
+        "type": "INT"
+      },
+      {
+        "description": "Flag indicating degraded state of pointing and/or\npositioning information.\n\n* 3X - ADF CHU solution unavailable (ST-2)\n* 4X - Platform attitude\n* 5X - Poor solution (filter covariance large)\n* 6X - Data outage (platform attitude gap also)\n* 7X - ST 1+2 unavailable (similar boresight FOV)\n* 8X - ST 1+2+3 unavailable\n* 9X - ST 1+2+3 and ISS unavailable\n* X1 - Maneuver\n* X2 - GPS data gap\n* X3 - ST blinding\n* X4 - Other\n* X5 - GPS receiver clock drift\n* X6 - Maneuver & GPS receiver clock drift\n* X7 - GPS data gap & GPS receiver clock drift\n* X8 - ST blinding & GPS receiver clock drift\n* X9 - Other & GPS receiver clock drift\n",
+        "name": "degrade_flag",
+        "type": "INT"
+      },
+      {
+        "description": "Time delta since Jan 1 00:00 2018",
+        "name": "delta_time",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "TanDEM-X elevation at GEDI footprint location",
+        "name": "digital_elevation_model",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "SRTM elevation at GEDI footprint location",
+        "name": "digital_elevation_model_srtm",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Elevation of highest detected return relative\nto reference ellipsoid\n",
+        "name": "elev_highestreturn",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Elevation of center of lowest mode relative to reference ellipsoid\n",
+        "name": "elev_lowestmode",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Elevations potentially affected by 4bin (~60 cm) ranging error\n",
+        "name": "elevation_bias_flag",
+        "type": "INT"
+      },
+      {
+        "description": "Integrated counts in the return waveform relative to the\nmean noise level\n",
+        "name": "energy_total",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Tree cover in the year 2010, defined as canopy closure for all\nvegetation taller than 5 m in height as a percentage per\noutput grid cell\n",
+        "name": "landsat_treecover",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Percent UMD GLAD Landsat observations with classified surface water\n",
+        "name": "landsat_water_persistence",
+        "type": "INT"
+      },
+      {
+        "description": "Latitude of highest detected return",
+        "name": "lat_highestreturn",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "GEDI 1 km EASE 2.0 grid leaf-off start day-of-year",
+        "name": "leaf_off_doy",
+        "type": "INT"
+      },
+      {
+        "description": "GEDI 1 km EASE 2.0 grid flag",
+        "name": "leaf_off_flag",
+        "type": "INT"
+      },
+      {
+        "description": "Flag that indicates the vegetation growing cycle for leaf-on\nobservations\n",
+        "name": "leaf_on_cycle",
+        "type": "INT"
+      },
+      {
+        "description": "GEDI 1 km EASE 2.0 grid leaf-on start day-of-year",
+        "name": "leaf_on_doy",
+        "type": "INT"
+      },
+      {
+        "description": "Longitude of highest detected return",
+        "name": "lon_highestreturn",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Percent non-vegetated from MODIS MOD44B V6 data",
+        "name": "modis_nonvegetated",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Percent non-vegetated standard deviation from MODIS MOD44B V6 data\n",
+        "name": "modis_nonvegetated_sd",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Percent tree cover from MODIS MOD44B V6 data",
+        "name": "modis_treecover",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Percent tree cover standard deviation from MODIS MOD44B V6 data\n",
+        "name": "modis_treecover_sd",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Number of detected modes in rxwaveform",
+        "name": "num_detectedmodes",
+        "type": "INT"
+      },
+      {
+        "description": "GEDI 1 km EASE 2.0 grid Plant Functional Type (PFT)",
+        "name": "pft_class",
+        "type": "INT"
+      },
+      {
+        "description": "Flag indicating likely invalid waveform (1=valid, 0=invalid)\n",
+        "name": "quality_flag",
+        "type": "INT"
+      },
+      {
+        "description": "GEDI 1 km EASE 2.0 grid world continental regions",
+        "name": "region_class",
+        "type": "INT"
+      },
+      {
+        "description": "Identifier of algorithm selected as identifying the lowest\nnon-noise mode\n",
+        "name": "selected_algorithm",
+        "type": "INT"
+      },
+      {
+        "description": "Identifier of mode selected as lowest non-noise mode",
+        "name": "selected_mode",
+        "type": "INT"
+      },
+      {
+        "description": "Flag indicating status of selected_mode",
+        "name": "selected_mode_flag",
+        "type": "INT"
+      },
+      {
+        "description": "Maximum canopy cover that can be penetrated. Valid range is [0, 1].\nValues outside of this range may be present but must be ignored.\nThey represent noise and non-land surface waveforms.\n",
+        "name": "sensitivity",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "The azimuth of the sun position vector from the laser bounce point\nposition in the local ENU frame. The angle is measured from North and\nis positive towards East.\n",
+        "name": "solar_azimuth",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "The elevation of the sun position vector from the laser bounce point\nposition in the local ENU frame. The angle is measured from the\nEast-North plane and is positive Up.\n",
+        "name": "solar_elevation",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Indicates elev_lowestmode is within 300m of Digital Elevation Model (DEM)\nor Mean Sea Surface (MSS) elevation\n",
+        "name": "surface_flag",
+        "type": "INT"
+      },
+      {
+        "description": "The focal window size used to calculate urban_proportion. Values are 3\n(3x3 pixel window size) or 5 (5x5 pixel window size).\n",
+        "name": "urban_focal_window_size",
+        "type": "INT"
+      },
+      {
+        "description": "The percentage proportion of land area within a focal area\nsurrounding each shot that is urban land cover.\n",
+        "name": "urban_proportion",
+        "type": "INT"
+      },
+      {
+        "description": "Orbit number",
+        "name": "orbit_number",
+        "type": "INT"
+      },
+      {
+        "description": "Minor frame number 0-241()",
+        "name": "minor_frame_number",
+        "type": "INT"
+      },
+      {
+        "description": "Shot number within beam",
+        "name": "shot_number_within_beam",
+        "type": "INT"
+      },
+      {
+        "description": "Azimuth in radians of the unit pointing vector for the laser in the\nlocal ENU frame. The angle is measured from North and positive towards East.\n",
+        "name": "local_beam_azimuth",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Elevation in radians of the unit pointing vector for the laser in the\nlocal ENU frame. The angle is measured from North and positive towards East.\n",
+        "name": "local_beam_elevation",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Shot number, a unique identifier.\nThis field has the format of OOOOOBBRRGNNNNNNNN, where:\n\n* OOOOO: Orbit number\n* BB: Beam number\n* RR: Reserved for future use\n* G: Sub-orbit granule number\n* NNNNNNNN: Shot index\n",
+        "name": "shot_number",
+        "type": "STRING"
+      },
+      {
+        "description": "Relative height metrics at 0%",
+        "name": "rh0",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 1%",
+        "name": "rh1",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 2%",
+        "name": "rh2",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 3%",
+        "name": "rh3",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 4%",
+        "name": "rh4",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 5%",
+        "name": "rh5",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 6%",
+        "name": "rh6",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 7%",
+        "name": "rh7",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 8%",
+        "name": "rh8",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 9%",
+        "name": "rh9",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 10%",
+        "name": "rh10",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 11%",
+        "name": "rh11",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 12%",
+        "name": "rh12",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 13%",
+        "name": "rh13",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 14%",
+        "name": "rh14",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 15%",
+        "name": "rh15",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 16%",
+        "name": "rh16",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 17%",
+        "name": "rh17",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 18%",
+        "name": "rh18",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 19%",
+        "name": "rh19",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 20%",
+        "name": "rh20",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 21%",
+        "name": "rh21",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 22%",
+        "name": "rh22",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 23%",
+        "name": "rh23",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 24%",
+        "name": "rh24",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 25%",
+        "name": "rh25",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 26%",
+        "name": "rh26",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 27%",
+        "name": "rh27",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 28%",
+        "name": "rh28",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 29%",
+        "name": "rh29",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 30%",
+        "name": "rh30",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 31%",
+        "name": "rh31",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 32%",
+        "name": "rh32",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 33%",
+        "name": "rh33",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 34%",
+        "name": "rh34",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 35%",
+        "name": "rh35",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 36%",
+        "name": "rh36",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 37%",
+        "name": "rh37",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 38%",
+        "name": "rh38",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 39%",
+        "name": "rh39",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 40%",
+        "name": "rh40",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 41%",
+        "name": "rh41",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 42%",
+        "name": "rh42",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 43%",
+        "name": "rh43",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 44%",
+        "name": "rh44",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 45%",
+        "name": "rh45",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 46%",
+        "name": "rh46",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 47%",
+        "name": "rh47",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 48%",
+        "name": "rh48",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 49%",
+        "name": "rh49",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 50%",
+        "name": "rh50",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 51%",
+        "name": "rh51",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 52%",
+        "name": "rh52",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 53%",
+        "name": "rh53",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 54%",
+        "name": "rh54",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 55%",
+        "name": "rh55",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 56%",
+        "name": "rh56",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 57%",
+        "name": "rh57",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 58%",
+        "name": "rh58",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 59%",
+        "name": "rh59",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 60%",
+        "name": "rh60",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 61%",
+        "name": "rh61",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 62%",
+        "name": "rh62",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 63%",
+        "name": "rh63",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 64%",
+        "name": "rh64",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 65%",
+        "name": "rh65",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 66%",
+        "name": "rh66",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 67%",
+        "name": "rh67",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 68%",
+        "name": "rh68",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 69%",
+        "name": "rh69",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 70%",
+        "name": "rh70",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 71%",
+        "name": "rh71",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 72%",
+        "name": "rh72",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 73%",
+        "name": "rh73",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 74%",
+        "name": "rh74",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 75%",
+        "name": "rh75",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 76%",
+        "name": "rh76",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 77%",
+        "name": "rh77",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 78%",
+        "name": "rh78",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 79%",
+        "name": "rh79",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 80%",
+        "name": "rh80",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 81%",
+        "name": "rh81",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 82%",
+        "name": "rh82",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 83%",
+        "name": "rh83",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 84%",
+        "name": "rh84",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 85%",
+        "name": "rh85",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 86%",
+        "name": "rh86",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 87%",
+        "name": "rh87",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 88%",
+        "name": "rh88",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 89%",
+        "name": "rh89",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 90%",
+        "name": "rh90",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 91%",
+        "name": "rh91",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 92%",
+        "name": "rh92",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 93%",
+        "name": "rh93",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 94%",
+        "name": "rh94",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 95%",
+        "name": "rh95",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 96%",
+        "name": "rh96",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 97%",
+        "name": "rh97",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 98%",
+        "name": "rh98",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 99%",
+        "name": "rh99",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Relative height metrics at 100%",
+        "name": "rh100",
+        "type": "DOUBLE"
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "preview",
+        "lookat": {
+          "lat": 1,
+          "lon": 1,
+          "zoom": 2
+        },
+        "table_visualization": {
+          "color": "black",
+          "point_size": 1
+        }
+      }
+    ]
+  },
+  "title": "GEDI L2A Vector Canopy Top Height (Version 2) [deprecated]",
+  "type": "Collection",
+  "version": "2",
+  "deprecated": true
+}

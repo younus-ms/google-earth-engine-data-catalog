@@ -1,0 +1,724 @@
+{
+  "description": "The\n[Land Use/Cover Area frame Survey (LUCAS)](https://ec.europa.eu/eurostat/web/lucas)\nin the European Union (EU) was set up to provide statistical information.\nIt represents a triennial in-situ landcover and land-use data-collection\nexercise that extends over the whole of the EU's territory.  LUCAS collects\ninformation on land cover and land use, agro-environmental variables, soil,\nand grassland. The surveys also provide spatial information to analyse the\nmutual influences between agriculture, environment, and countryside, such as\nirrigation and land management.\n\nThe dataset presented here is the harmonized version of all yearly LUCAS\nsurveys with a total of 106 attributes. Each point's location is using\nthe fields 'th_lat' and 'th_lon', that is, the LUCAS theoretical location\n(THLOC), as prescribed by the LUCAS grid.  For more information please\nsee Citations. Note that not every field is present for every year - see\nthe \\\"Years\\\" section in property descriptions.\n\nThe text \\\"C1 (Instructions)\\\" in the table schema descriptions refers to\n[this document](https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/LUCAS/LUCAS_harmonised/3_supporting/LUCAS2018-C1-Instructions.pdf).\n\nSee also\n[the 2018 LUCAS polygons dataset](JRC_LUCAS_HARMO_COPERNICUS_POLYGONS_V1_2018).\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -13.359375,
+          34.307144,
+          34.804688,
+          71.187754
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2006-02-05T00:00:00Z",
+          "2019-03-14T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "landuse-landcover"
+  ],
+  "gee:terms_of_use": "[CC-BY-4.0](https://spdx.org/licenses/CC-BY-4.0.html)",
+  "gee:type": "table",
+  "gee:user_uploaded": true,
+  "id": "JRC/LUCAS_HARMO/THLOC/V1",
+  "keywords": [
+    "eu",
+    "jrc",
+    "landcover",
+    "landuse",
+    "landuse-landcover",
+    "lucas",
+    "table"
+  ],
+  "license": "CC-BY-4.0",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/JRC_LUCAS_HARMO_THLOC_V1.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/JRC/JRC_LUCAS_HARMO_THLOC_V1",
+      "rel": "related",
+      "title": "Run the example for JRC/LUCAS_HARMO/THLOC/V1 in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/JRC/JRC_LUCAS_HARMO_THLOC_V1_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/JRC_LUCAS_HARMO_THLOC_V1#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/JRC/JRC_LUCAS_HARMO_THLOC_V1_FeatureView",
+      "rel": "related",
+      "title": "Run the example for JRC/LUCAS_HARMO/THLOC/V1 in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://spdx.org/licenses/CC-BY-4.0.html",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "href": "https://www.dropbox.com/s/6fist8jby0uwwgo/lucas_harmo_pack_uf_final_th_gee_noNAs_noQuo.csv",
+      "rel": "source"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Joint Research Center, Unit D5",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/LUCAS/LUCAS_harmonised/"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/JRC_LUCAS_HARMO_THLOC_V1"
+    }
+  ],
+  "sci:citation": "d'Andrimont, R., Yordanov, M., Martinez-Sanchez, L. et al. Harmonised LUCAS\nin-situ land cover and use database for field surveys from 2006 to 2018\nin the European Union. Sci Data 7, 352 (2020).\n[doi:10.1038/s41597-020-00675-z](https://doi.org/10.1038/s41597-020-00675-z)\n",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "gee:feature_view_ingestion_params": {
+      "max_features_per_tile": 1500,
+      "thinning_strategy": "HIGHER_DENSITY"
+    },
+    "gee:schema": [
+      {
+        "description": "Unique row identifier.\n\nSource: Added by harmonization process",
+        "name": "id",
+        "type": "INT"
+      },
+      {
+        "description": "8-digit unique point identifier, point id according to the LUCAS grid.\nSuch a point ID can either be part or not of a particular yearly\nLUCAS survey.\n\nSource: C1(Instructions), p.141, sec.9.1.1\n\nYears: all\n",
+        "name": "point_id",
+        "type": "INT"
+      },
+      {
+        "description": "Year of survey.\n\nSource: Added by harmonization process\n\nYears: all",
+        "name": "year",
+        "type": "INT"
+      },
+      {
+        "description": "NUTS 2016 Level 0.\n\nYears: all",
+        "name": "nuts0",
+        "type": "STRING"
+      },
+      {
+        "description": "NUTS 2016 Level 1.\n\nYears: all",
+        "name": "nuts1",
+        "type": "STRING"
+      },
+      {
+        "description": "NUTS 2016 Level 2.\n\nYears: all",
+        "name": "nuts2",
+        "type": "STRING"
+      },
+      {
+        "description": "NUTS 2016 Level 3.\n\nYears: 2018",
+        "name": "nuts3",
+        "type": "STRING"
+      },
+      {
+        "description": "Whether photo-interpretation has happened in the office\nfor this LUCAS point. If true, then this point_id was not visited by\nan inspector for this year.\n\nValues:\n\n* true\n* false\n\nSource: C1(Instructions), p.141, sec.9.1.1\n\nYears: 2015, 2018\n",
+        "name": "office_pi",
+        "type": "STRING"
+      },
+      {
+        "description": "Ex-ante points are points that are parts of the in-situ sample and in\nprinciple have to be visited in the field, although there are a posteriori\nreasons why this is impossible. If true, then this point_id was not\nvisited by an inspector for this year.\n\nValues:\n\n* true\n* false\n\nSource: C1(Instructions), p.16, sec 8.1; C1(Instructions), p.141, sec.9.1.1\n\nYears: 2018\n",
+        "name": "ex_ante",
+        "type": "STRING"
+      },
+      {
+        "description": "Date on which the survey was carried out in the format dd/mm/yy\n\nYears: all",
+        "name": "survey_date",
+        "type": "STRING"
+      },
+      {
+        "description": "Latitude (WGS84) on which the car was parked.\n\nSource: C1(Instructions), p.141, sec.9.1.2\n\nYears: 2018\n",
+        "name": "car_latitude",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "GPS Car parking East/West compass setting. Used for knowing when to add\na minus to the respective coordinate.\n\nValues:\n\n* East\n* West\n* empty if not relevant\n\nYears: 2018\n",
+        "name": "car_ew",
+        "type": "STRING"
+      },
+      {
+        "description": "Longitude (WGS84) on which the car was parked.\n\nSource: C1(Instructions), p.142, sec.9.1.2\n\nYears: 2018\n",
+        "name": "car_longitude",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "GPS projection.\n\nValues:\n\n* WGS84\n* No GPS signal\n* empty if not relevant\n\nSource: C1(Instructions), p.142, sec.9.1.2\n\nYears: all\n",
+        "name": "gps_proj",
+        "type": "STRING"
+      },
+      {
+        "description": "Average location error as given by GPS receiver (in meters).\n\nSource: C1(Instructions), p.142, sec.9.1.2\n\nYears: all\n",
+        "name": "gps_prec",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Elevation in m above sea level.\n\nSource: C1(Instructions), p.141, sec.9.1.1\n\nYears: 2009, 2012, 2015, 2018\n",
+        "name": "gps_altitude",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "GPS latitude of the location from which observation is actually done (WGS84) measured in degrees.\n\nSource: C1(Instructions), p.142, sec.9.1.2\n\nYears: all\n",
+        "name": "gps_lat",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "East-west encoding setting for GPS.\n\nValues:\n\n* East\n* West\n* empty if not relevant\n\nYears: all",
+        "name": "gps_ew",
+        "type": "STRING"
+      },
+      {
+        "description": "GPS longitude of the location from which observation is actually done (WGS84) measured in degrees.\n\nSource: C1(Instructions), p.142, sec.9.1.2\n\nYears: all\n",
+        "name": "gps_long",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Distance between observation location and the LUCAS point as provided by the GPS receiver (in meters).\n\nYears: all\n",
+        "name": "obs_dist",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Direction of the observation.\n\nValues:\n\n* On the point: Point regularly observed\n* Look to the North: \"Look to the North\" rule is applied if the point is\n    located on a boundary/ e.g., or a small linear feature (<3 m wide)\n* Look to the East: \"Look to the East\" rule is applied if the point is\n    located on a boundary/e.g., or a small linear feature (<3 m wide)\n* empty if not relevant\n\nSource: C1(Instructions), p.144, sec.9.1.4\n\nYears: all\n",
+        "name": "obs_direct",
+        "type": "STRING"
+      },
+      {
+        "description": "The method of observation for the relevant point. For the availability of LUCAS photos according to obs_type, please check C1(Instructions), sec. 8.15.3.\n\nValues:\n\n* In situ < 100 m\n* In situ > 100 m\n* In situ PI\n* In situ PI not possible\n* Out of national territory\n* In office PI\n* Marine Sea\n* (only 2015)\n\nFind more details check the documentation.\n\nSource: C1(Instructions), p.142-144, sec.9.1.4\n\nYears: all\n",
+        "name": "obs_type",
+        "type": "STRING"
+      },
+      {
+        "description": "Which letter group (top tier classification) from the C3 document is the point assigned to.\n\nSource: Added by harmonization process\n\nYears: all\n",
+        "name": "letter_group",
+        "type": "STRING"
+      },
+      {
+        "description": "Coding of land cover according to harmonized C3 classification. Coding and label translation can be found in the [supporting docs](https://figshare.com/s/e6cab3bceaa9a2299237) in file *c3_legends_new.csv*.\n\nSource: Harmonized C3 document\n\nYears: all\n",
+        "name": "lc1",
+        "type": "STRING"
+      },
+      {
+        "description": "Label of land cover according to harmonized C3 document. Coding and label translation can be found in the [supporting docs](https://figshare.com/s/e6cab3bceaa9a2299237) in file *c3_legends_new.csv*.\n\nSource: Harmonized C3 document\n",
+        "name": "lc1_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Coding of land cover species according to harmonized C3 classification. Coding and label translation can be found in the [supporting docs](https://figshare.com/s/e6cab3bceaa9a2299237) in file *c3_legends_new.csv*.\n\nSource: Harmonized C3 document\n\nYears: 2009, 2012, 2015, 2018\n",
+        "name": "lc1_spec",
+        "type": "STRING"
+      },
+      {
+        "description": "Label of land cover species according to harmonized C3 document. Coding and label translation can be found in the [supporting docs](https://figshare.com/s/e6cab3bceaa9a2299237) in file *c3_legends_new.csv*.\n\nSource: Harmonized C3 document\n",
+        "name": "lc1_spec_label",
+        "type": "STRING"
+      },
+      {
+        "description": "The percentage that the assigned land cover type (lc1) occupies on the ground.\n\nValues:\n\n* < 10 %\n* 10 - 25 %\n* 25 - 50 %\n* 50 - 75 %\n* > 75 %\n* empty if not relevant\n\nThis coding applies only for the years 2009-2015 . For 2018 the number represents the percentage of land-cover (0-100). The variable does not exist for 2006\n\nYears: 2009, 2012, 2015, 2018\n",
+        "name": "lc1_perc",
+        "type": "STRING"
+      },
+      {
+        "description": "Coding of land cover according to harmonized C3 classification. Coding and label translation can be found in the [supporting docs](https://figshare.com/s/e6cab3bceaa9a2299237) in file *c3_legends_new.csv*.\n\nSource: Harmonized C3 document\n\nYears: all\n",
+        "name": "lc2",
+        "type": "STRING"
+      },
+      {
+        "description": "Label of land cover according to harmonized C3 document. Coding and label translation can be found in the [supporting docs](https://figshare.com/s/e6cab3bceaa9a2299237) in file *c3_legends_new.csv*.\n\nSource: Harmonized C3 document\n",
+        "name": "lc2_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Coding of land cover species according to harmonized C3 classification. Coding and label translation can be found in the [supporting docs](https://figshare.com/s/e6cab3bceaa9a2299237) in file *c3_legends_new.csv*.\n\nSource: Harmonized C3 document\n\nYears: 2009, 2012, 2015, 2018\n",
+        "name": "lc2_spec",
+        "type": "STRING"
+      },
+      {
+        "description": "Label of land cover species according to harmonized C3 document. Coding and label translation can be found in the [supporting docs](https://figshare.com/s/e6cab3bceaa9a2299237) in file *c3_legends_new.csv*.\n\nSource: Harmonized C3 document\n",
+        "name": "lc2_spec_label",
+        "type": "STRING"
+      },
+      {
+        "description": "The percentage that the assigned land cover type (lc2) occupies on the ground.\n\nValues:\n\n* < 10 %\n* 10 - 25 %\n* 25 - 50 %\n* 50 - 75 %\n* > 75 %\n* empty if not relevant\n\nThis coding applies only for the years 2009-2015 . For 2018 the number represents the percentage of land-cover (0-100). The variable does not exist for 2006\n\nYears: 2009, 2012, 2015, 2018\n",
+        "name": "lc2_perc",
+        "type": "STRING"
+      },
+      {
+        "description": "Coding of the land use according to Harmonized C3 document classification. Coding and label translation can be found in the [supporting docs](https://figshare.com/s/e6cab3bceaa9a2299237) in file *c3_legends_new.csv*.\n\nSource: Harmonized C3 document\n\nYears: all\n",
+        "name": "lu1",
+        "type": "STRING"
+      },
+      {
+        "description": "Label of the land use according to Harmonized C3 document classification. Coding and label translation can be found in the [supporting docs](https://figshare.com/s/e6cab3bceaa9a2299237) in file *c3_legends_new.csv*.\n\nSource: Harmonized C3 document\n",
+        "name": "lu1_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Coding of the land use types according to Harmonized C3 document classification. Coding and label translation can be found in the [supporting docs](https://figshare.com/s/e6cab3bceaa9a2299237) in file *c3_legends_new.csv*.\n\nSource: Harmonized C3 document\n\nYears: 2015, 2018\n",
+        "name": "lu1_type",
+        "type": "STRING"
+      },
+      {
+        "description": "Label of the land use types according to Harmonized C3 document classification. Coding and label translation can be found in the [supporting docs](https://figshare.com/s/e6cab3bceaa9a2299237) in file *c3_legends_new.csv*.\n\nSource: Harmonized C3 document\n",
+        "name": "lu1_type_label",
+        "type": "STRING"
+      },
+      {
+        "description": "The percentage that the assigned land use type (lu1) occupies on the ground.\n\nValues:\n\n* < 5 %\n* 5 - 10 %\n* 10 - 25 %\n* 25 - 50 %\n* 50 - 75 %\n* 75 - 90 %\n* > 90 %\n* Not Relevant\n\nThis coding applies only for the year 2015. For 2018 the number represents the percentage of land-cover (0-100). The variable does not exist for 2006, 2009 and 2012.\n\nYears: 2015, 2018\n",
+        "name": "lu1_perc",
+        "type": "STRING"
+      },
+      {
+        "description": "Coding of the land use according to Harmonized C3 document classification. Coding and label translation can be found in the [supporting docs](https://figshare.com/s/e6cab3bceaa9a2299237) in file *c3_legends_new.csv*.\n\nSource: Harmonized C3 document\n\nYears: all\n",
+        "name": "lu2",
+        "type": "STRING"
+      },
+      {
+        "description": "Label of the land use according to Harmonized C3 document classification. Coding and label translation can be found in the [supporting docs](https://figshare.com/s/e6cab3bceaa9a2299237) in file *c3_legends_new.csv*.\n\nSource: Harmonized C3 document\n",
+        "name": "lu2_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Coding of the land use types according to Harmonized C3 document classification. Coding and label translation can be found in the [supporting docs](https://figshare.com/s/e6cab3bceaa9a2299237) in file *c3_legends_new.csv*.\n\nSource: Harmonized C3 document\n\nYears: 2015, 2018\n",
+        "name": "lu2_type",
+        "type": "STRING"
+      },
+      {
+        "description": "Label of the land use types according to Harmonized C3 document classification. Coding and label translation can be found in the [supporting docs](https://figshare.com/s/e6cab3bceaa9a2299237) in file *c3_legends_new.csv*.\n\nSource: Harmonized C3 document\n",
+        "name": "lu2_type_label",
+        "type": "STRING"
+      },
+      {
+        "description": "The percentage that the assigned land use type (lu2) occupies on the ground.\n\nValues:\n\n* < 5 %\n* 5 - 10 %\n* 10 - 25 %\n* 25 - 50 %\n* 50 - 75 %\n* 75 - 90 %\n* > 90 %\n* Not Relevant\n\nThis coding applies only for the year 2015. For 2018 the number represents the percentage of land-cover (0-100). The variable does not exist for 2006, 2009 and 2012.\n\nYears: 2015, 2018\n",
+        "name": "lu2_perc",
+        "type": "STRING"
+      },
+      {
+        "description": "Size of the surveyed parcel in hectares.\n\nValues:\n\n* < 0.5\n* 0.5 - 1\n* 1 - 10\n* > 10\n* empty if not relevant\n\nSource: C1(Instructions), p.50, sec.8.4.15\n\nYears: 2009, 2012, 2015, 2018\n",
+        "name": "parcel_area_ha",
+        "type": "STRING"
+      },
+      {
+        "description": "Height of trees at maturity.\n\nValues:\n\n* < 5 m\n* > 5 m\n* Not identifiable\n* empty if not relevant\n\nSource: C1(Instructions), p.147, sec.9.1.6\n\nYears: 2012, 2015, 2018\n",
+        "name": "tree_height_maturity",
+        "type": "STRING"
+      },
+      {
+        "description": "Height of trees at the moment of survey.\n\nValues:\n\n* < 5 m\n* > 5 m\n* Not identifiable\n* empty if not relevant\n\nSource: C1(Instructions), p.147, sec.9.1.6\n\nYears: 2009, 2012, 2015, 2018\n",
+        "name": "tree_height_survey",
+        "type": "STRING"
+      },
+      {
+        "description": "Width of the feature.\n\nValues:\n\n* < 20 m\n* > 20 m\n* Not identifiable\n* empty if not relevant\n\nSource: C1(Instructions), p.147, sec.9.1.6\n\nYears: 2009, 2012, 2015, 2018\n",
+        "name": "feature_width",
+        "type": "STRING"
+      },
+      {
+        "description": "Presence of stone walls on the plot.\n\nValues:\n\n* No\n* Stone wall not maintained\n* Stone wall well maintained\n* empty if not relevant\n\nSource: C1(Instructions), p.148, sec.9.1.7\n\nYears: 2018\n",
+        "name": "lm_stone_walls",
+        "type": "STRING"
+      },
+      {
+        "description": "Presence of crop residues on the plot.\n\nValues:\n\n* true\n* false\n\nSource: C1(Instructions), p.51, sec.8.6\n\nYears: 2018\n",
+        "name": "crop_residues",
+        "type": "STRING"
+      },
+      {
+        "description": "Presence of grass margins on the plot.\n\nValues:\n\n* No\n* < 1 m width\n* > 1 m width\n* empty if not relevant\n\nSource: C1(Instructions), p.148, sec.9.1.7\n\nYears: 2018\n",
+        "name": "lm_grass_margins",
+        "type": "STRING"
+      },
+      {
+        "description": "Signs of grazing on the plot.\n\nValues:\n\n* Signs of grazing\n* No signs of grazing\n* empty if not relevant\n\nSource: C1(Instructions), p.148, sec.9.1.8\n\nYears: 2009, 2012, 2015, 2018\n",
+        "name": "grazing",
+        "type": "STRING"
+      },
+      {
+        "description": "Whether the plot is a part of any specially regulated area.\n\nValues:\n\n* Protected\n* Hunting\n* Protected and hunting\n* No special status\n* empty if not relevant\n\nSource: C1(Instructions), p.149, sec.9.1.8\n\nYears: 2012, 2015, 2018\n",
+        "name": "special_status",
+        "type": "STRING"
+      },
+      {
+        "description": "Any special remarks on the land cover / land use.\n\nValues:\n\n* Harvested field\n* Tilled/sowed\n* Clear cut\n* Burnt area\n* Fire break\n* Nursery\n* Dump site\n* Temporary dry\n* Temporary flooded\n* No remark\n* empty if not relevant\n\nFor more details check the documentation.\n\nSource: C1(Instructions), p.149-150, sec.9.1.8\n\nYears: 2012, 2015, 2018\n",
+        "name": "lc_lu_special_remark",
+        "type": "STRING"
+      },
+      {
+        "description": "Whether a Copernicus survey can be done on this point.\nFor more information on the\nCopernicus module and the data created please refer to\n[d'Andrimont et al, 2021](https://essd.copernicus.org/articles/13/1119/2021/ ).\n\nValues:\n\n* true\n* false\n\nSource: C1(Instructions), p.58, sec.8.8.1, C1(Instructions), p.150, sec.9.1.9\n\nYears: 2018\n",
+        "name": "cprn_cando",
+        "type": "STRING"
+      },
+      {
+        "description": "The land cover on the Copernicus points according to the classification scheme at level2.\n\nSource: Harmonized C3 document\n\nYears: 2018\n",
+        "name": "cprn_lc",
+        "type": "STRING"
+      },
+      {
+        "description": "Label of land cover on the Copernicus points according to the classification scheme at level2.\n\nSource: Harmonized C3 document\n",
+        "name": "cprn_lc_label",
+        "type": "STRING"
+      },
+      {
+        "description": "The extent (in meters) to which the land cover of the Copernicus point stays the same in direction North.\n\nSource: C1(Instructions), p.150, sec.9.1.9\n\nYears: 2018\n",
+        "name": "cprn_lc1n",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "The extent (in meters) to which the land cover of the Copernicus point stays the same in direction East.\n\nSource: C1(Instructions), p.150, sec.9.1.9\n\nYears: 2018\n",
+        "name": "cprnc_lc1e",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "The extent (in meters) to which the land cover of the Copernicus point stays the same in direction South.\n\nSource: C1(Instructions), p.150, sec.9.1.9\n\nYears: 2018\n",
+        "name": "cprnc_lc1s",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "The extent (in meters) to which the land cover of the Copernicus point stays the same in direction West.\n\nSource: C1(Instructions), p.150, sec.9.1.9\n\nYears: 2018\n",
+        "name": "cprnc_lc1w",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "The breath (in %) to the next Copernicus land cover in direction North.\n\nSource: C1(Instructions), p.150, sec.9.1.9\n\nYears: 2018\n",
+        "name": "cprn_lc1n_brdth",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "The breath (in %) to the next Copernicus land cover in direction East.\n\nSource: C1(Instructions), p.150, sec.9.1.9\n\nYears: 2018\n",
+        "name": "cprn_lc1e_brdth",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "The breath (in %) to the next Copernicus land cover in direction South.\n\nSource: C1(Instructions), p.150, sec.9.1.9\n\nYears: 2018\n",
+        "name": "cprn_lc1s_brdth",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "The breath (in %) to the next Copernicus land cover in direction West.\n\nSource: C1(Instructions), p.150, sec.9.1.9\n\nYears: 2018\n",
+        "name": "cprn_lc1w_brdth",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "The recorded next land cover if a land cover change (LUCAS land cover\nlevel 2) occurs within 50m in direction North, regardless of the fact that the\nnext land cover is visible on the landscape photo or not. Any feature less than\n3m wide is not taken into account and is not considered a land cover change.\n\nSource: Harmonized C3 document\n\nYears: 2018\n",
+        "name": "cprn_lc1n_next",
+        "type": "STRING"
+      },
+      {
+        "description": "The recorded next land cover if a land cover change (LUCAS land cover\nlevel 2) occurs within 50m in direction South, regardless of the fact that the\nnext land cover is visible on the landscape photo or not. Any feature less than\n3m wide is not taken into account and is not considered a land cover change.\n\nSource: Harmonized C3 document\n\nYears: 2018\n",
+        "name": "cprn_lc1s_next",
+        "type": "STRING"
+      },
+      {
+        "description": "The recorded next land cover if a land cover change (LUCAS land cover\nlevel 2) occurs within 50m in direction East, regardless of the fact that the\nnext land cover is visible on the landscape photo or not. Any feature less than\n3m wide is not taken into account and is not considered a land cover change.\n\nSource: Harmonized C3 document\n\nYears: 2018\n",
+        "name": "cprn_lc1e_next",
+        "type": "STRING"
+      },
+      {
+        "description": "The recorded next land cover if a land cover change (LUCAS land cover\nlevel 2) occurs within 50m in direction West, regardless of the fact that the\nnext land cover is visible on the landscape photo or not. Any feature less than\n3m wide is not taken into account and is not considered a land cover change.\n\nSource: Harmonized C3 document\n\nYears: 2018\n",
+        "name": "cprn_lc1w_next",
+        "type": "STRING"
+      },
+      {
+        "description": "Whether the Copernicus point located in an urban area.\n\nValues:\n\n* true\n* false\n\nSource: C1(Instructions), p.151, sec.9.1.10.1\n\nYears: 2018\n",
+        "name": "cprn_urban",
+        "type": "STRING"
+      },
+      {
+        "description": "Percentage of impervious surfaces.\n\nSource: C1(Instructions), p.151, sec.9.1.10.1\n\nYears: 2018",
+        "name": "cprn_impervious_perc",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Percentage of coniferous trees.\n\nSource: C1(Instructions), p.151, sec.9.1.10.2\n\nYears: 2015, 2018",
+        "name": "inspire_plcc1",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Percentage of broadleaved trees.\n\nSource: C1(Instructions), p.151, sec.9.1.10.2\n\nYears: 2015, 2018",
+        "name": "inspire_plcc2",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Percentage of shrubs.\n\nSource: C1(Instructions), p.151, sec.9.1.10.2\n\nYears: 2015, 2018",
+        "name": "inspire_plcc3",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Percentage of herbaceous plants.\n\nSource: C1(Instructions), p.151, sec.9.1.10.2\n\nYears: 2015, 2018",
+        "name": "inspire_plcc4",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Percentage of lichens and mosses.\n\nSource: C1(Instructions), p.151, sec.9.1.10.2\n\nYears: 2015, 2018",
+        "name": "inspire_plcc5",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Percentage of consolidated (bare) surface (e.g., rock outcrops).\n\nSource: C1(Instructions), p.151, sec.9.1.10.2\n\nYears: 2015, 2018\n",
+        "name": "inspire_plcc6",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Percentage of unconsolidated (bare) surface (e.g., sand).\n\nSource: C1(Instructions), p.151, sec.9.1.10.2\n\nYears: 2015, 2018\n",
+        "name": "inspire_plcc7",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Difference between the sum of all inspire percentage classes and 100%.\n\nSource: C1(Instructions), p.151, sec.9.1.10.2\n\nYears: 2015, 2018\n",
+        "name": "inspire_plcc8",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "EUNIS habitat classification.\n\nValues:\n\n* X06\n* X09\n* Other\n* Unknown\n* empty if not relevant\n\nSource: C1(Instructions), p.152, sec.9.1.11\n\nYears: 2018\n",
+        "name": "eunis_complex",
+        "type": "STRING"
+      },
+      {
+        "description": "Whether the point is a part of the grassland module.\n\nValues:\n\n* true\n* false\n\nSource: C1(Instructions), p.152, sec.9.1.12\n\nYears: 2018\n",
+        "name": "grassland_sample",
+        "type": "STRING"
+      },
+      {
+        "description": "Whether a grassland survey is possible.\n\nValues:\n\n* true\n* false\n\nSource: C1(Instructions), p.152, sec.9.1.12\n\nYears: 2018\n",
+        "name": "grass_cando",
+        "type": "STRING"
+      },
+      {
+        "description": "Type of water management present at the point.\n\nValues:\n\n* Irrigation\n* Potential irrigation\n* Drainage\n* Irrigation and drainage\n* No visible water management\n* empty if not relevant\n\nSource: C1(Instructions), p.162, sec.9.1.13\n\nYears: 2009, 2012, 2015, 2018\n",
+        "name": "wm",
+        "type": "STRING"
+      },
+      {
+        "description": "Source of the irrigation at the point.\n\nValues:\n\n* Combo - Other/Not Identifiable + Well\n* Combo - Other/Not Identifiable + Pond/Lake/Reservoir\n* Combo - Other/Not Identifiable + Stream/Canal/Ditch\n* Combo - Other/Not Identifiable + Lagoon/Wastewater\n* Combo - Pond/Lake/Reservoir + Stream/Canal/Ditch\n* Lagoon/Wastewater\n* Pond/Lake/Reservoir\n* Stream/Canal/Ditch\n* Well\n* Other/Not Identifiable\n* empty if not relevant\n\nCombo classes exist only for 2009 and were later discontinued. For more details\ncheck the documentation.\n\nSource: C1(Instructions), p.163, sec.9.1.13\n\nYears: 2009\n",
+        "name": "wm_source",
+        "type": "STRING"
+      },
+      {
+        "description": "The type of irrigation present at the point.\n\nValues:\n\n* Gravity\n* Pressure: Sprinkle irrigation\n* Pressure: Micro-irrigation\n* Gravity/Pressure\n* Other/Non identifiable\n* Combo - Pressure: Sprinkle irrigation + Pressure: Micro-irrigation\n* Combo - Gravity/Pressure + Gravity\n* Combo - Pressure: Sprinkle irrigation + Gravity/Pressure\n* Combo - Pressure: Micro-irrigation + Gravity/Pressure\n* Other/not identifiable\n* Combo - Other/Non identifiable + Gravity\n* Combo - Other/Non identifiable + Gravity/Pressure\n* Combo - Other/Non identifiable + Gravity/Pressure + Pressure: Micro-irrigation\n* empty if not relevant\n\nCombo classes exist only for 2009 and were later discontinued. For more details\ncheck the documentation.\n\nSource: C1(Instructions), p.162-163, sec.9.1.13\n\nYears: 2009\n",
+        "name": "wm_type",
+        "type": "STRING"
+      },
+      {
+        "description": "The irrigation delivery system at the point.\n\nValues:\n\n* Canal\n* Combo - Pipeline + Ditch\n* Combo - Other/Non identifiable + Ditch\n* Combo - Other/Non identifiable + Pipeline\n* Ditch\n* Pipeline\n* Other/Non identifiable\n* Other/Non identifiable + Canal\n* empty if not relevant\n\nCombo classes exist only for 2009 and were later discontinued. For more details\ncheck the documentation.\n\nSource: C1(Instructions), p.163-164, sec.9.1.13\n\nYears: 2009\n",
+        "name": "wm_delivery",
+        "type": "STRING"
+      },
+      {
+        "description": "Whether a point is foreseen for assessing erosion (true) or not (false).\n\nValues:\n\n* true\n* false\n\nSource: C1(Instructions), p.168, sec.9.1.15\n\nYears: 2018\n",
+        "name": "erosion_cando",
+        "type": "STRING"
+      },
+      {
+        "description": "Percentage of stones on the surface (does not include\nstones covered by soil).\n\nValues:\n\n* < 10 %\n* 10 - 25 %\n* 25 - 50 %\n* > 50 %\n* empty if not relevant\n\nThis coding applies only for the years 2009-2015 . For 2018 the number\nrepresents the percentage of stones on the surface (0-100). The variable\ndoes not exist for 2006.\n\nSource: C1(Instructions), p.164, sec.9.1.14.2\n\nYears: 2009, 2012, 2015, 2018\n",
+        "name": "soil_stones_perc",
+        "type": "STRING"
+      },
+      {
+        "description": "Whether the point a biodiversity sample point.\n\nValues:\n\n* true\n* false\n\nYears: 2018",
+        "name": "bio_sample",
+        "type": "STRING"
+      },
+      {
+        "description": "Whether a soil-biodiversity sample was taken.\n\nValues:\n\n* true\n* false\n\nSource: C1(Instructions)\n\nYears: 2018\n",
+        "name": "soil_bio_taken",
+        "type": "STRING"
+      },
+      {
+        "description": "Whether a point is foreseen for collecting the bulk density between the given range.\n\nValues:\n\n* false\n* true\n\nYears: 2018\n",
+        "name": "bulk0_10_sample",
+        "type": "STRING"
+      },
+      {
+        "description": "Whether the soil sample between the given range was taken.\n\nValues:\n\n* true\n* false\n\nSource: C1(Instructions)\n\nYears: 2018\n",
+        "name": "soil_blk_0_10_taken",
+        "type": "STRING"
+      },
+      {
+        "description": "Whether a point is foreseen for collecting the bulk density between the given range.\n\nValues:\n\n* true\n* false\n\nSource: C1(Instructions)\n\nYears: 2018\n",
+        "name": "bulk10_20_sample",
+        "type": "STRING"
+      },
+      {
+        "description": "Whether the soil sample between the given range was taken.\n\nValues:\n\n* Yes\n* No\n\nSource: C1(Instructions)\n\nYears: 2018\n",
+        "name": "soil_blk_10_20_taken",
+        "type": "STRING"
+      },
+      {
+        "description": "Whether a point is foreseen for collecting the bulk density between the given range.\n\nValues:\n\n* true\n* false\n\nSource: C1(Instructions)\n\nYears: 2018\n",
+        "name": "bulk20_30_sample",
+        "type": "STRING"
+      },
+      {
+        "description": "Whether the soil sample between the given range was taken.\n\nValues:\n\n* true\n* false\n\nSource: C1(Instructions)\n\nYears: 2018\n",
+        "name": "soil_blk_20_30_taken",
+        "type": "STRING"
+      },
+      {
+        "description": "Whether the point is a standard soil point.\n\nValues:\n\n* true\n* false\n\nSource: C1(Instructions)\n\nYears: 2018\n",
+        "name": "standard_sample",
+        "type": "STRING"
+      },
+      {
+        "description": "Whether the standard soil sample was taken.\n\nValues:\n\n* true\n* false\n\nSource: C1(Instructions)\n\nYears: 2018\n",
+        "name": "soil_std_taken",
+        "type": "STRING"
+      },
+      {
+        "description": "Whether the point is an organic sample point.\n\nValues:\n\n* true\n* false\n\nSource: C1(Instructions)\n\nYears: 2018\n",
+        "name": "organic_sample",
+        "type": "STRING"
+      },
+      {
+        "description": "Whether depth can be evaluated.\n\nValues:\n\n* true\n* false\n\nSource: C1(Instructions)\n\nYears: 2018\n",
+        "name": "soil_org_depth_cando",
+        "type": "STRING"
+      },
+      {
+        "description": "Has a soil sample been taken (before 2018).\n\nValues:\n\n* Yes\n* Not possible\n* No, already taken\n* No sample required\n* empty if not relevant\n\nSource: C1(Instructions)\n\nYears: 2009, 2012, 2015\n",
+        "name": "soil_taken",
+        "type": "STRING"
+      },
+      {
+        "description": "Percentage of residual crop.\n\nValues:\n\n* < 10 %\n* 10 - 25 %\n* 25 - 50 %\n* > 50 %\n* empty if not relevant\n\nSource: C1(Instructions)\n\nYears: 2009, 2012, 2015\n",
+        "name": "soil_crop",
+        "type": "STRING"
+      },
+      {
+        "description": "Whether a photo on the point was taken.\n\nValues:\n\n* Photo taken\n* Photo not taken\n* empty if not relevant\n\nSource: C1(Instructions)\n\nYears: all\n",
+        "name": "photo_point",
+        "type": "STRING"
+      },
+      {
+        "description": "Whether a photo looking north was taken.\n\nValues:\n\n* Photo taken\n* Photo not taken\n* empty if not relevant\n\nSource: C1(Instructions)\n\nYears: all\n",
+        "name": "photo_north",
+        "type": "STRING"
+      },
+      {
+        "description": "Whether a photo looking south was taken.\n\nValues:\n\n* Photo taken\n* Photo not taken\n* empty if not relevant\n\nSource: C1(Instructions)\n\nYears: all\n",
+        "name": "photo_south",
+        "type": "STRING"
+      },
+      {
+        "description": "Whether a photo looking east was taken.\n\nValues:\n\n* Photo taken\n* Photo not taken\n* empty if not relevant\n\nSource: C1(Instructions)\n\nYears: all\n",
+        "name": "photo_east",
+        "type": "STRING"
+      },
+      {
+        "description": "Whether a photo looking west been taken.\n\nValues:\n\n* Photo taken\n* Photo not taken\n* empty if not relevant\n\nSource: C1(Instructions)\n\nYears: all\n",
+        "name": "photo_west",
+        "type": "STRING"
+      },
+      {
+        "description": "The changes in land cover as recorded by the east-facing transect line.\n\nYears: 2009, 2012, 2015",
+        "name": "transect",
+        "type": "STRING"
+      },
+      {
+        "description": "Number of visits to the point throughout the survey years.\n\nSource: Added by harmonization process",
+        "name": "revisit",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Calculated distance between theoretical and recorded location.\n\nSource: Added by harmonization process\n",
+        "name": "th_gps_dist",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "File path to north-facing photo as stored on ESTAT GISCO sever.\n\nSource: Added by harmonization process\n\nYears: all\n",
+        "name": "file_path_gisco_north",
+        "type": "STRING"
+      },
+      {
+        "description": "File path to south-facing photo as stored on ESTAT GISCO sever.\n\nSource: Added by harmonization process\n\nYears: all\n",
+        "name": "file_path_gisco_south",
+        "type": "STRING"
+      },
+      {
+        "description": "File path to east-facing photo as stored on ESTAT GISCO sever.\n\nSource: Added by harmonization process\n\nYears: all\n",
+        "name": "file_path_gisco_east",
+        "type": "STRING"
+      },
+      {
+        "description": "File path to west-facing photo as stored on ESTAT GISCO sever.\n\nSource: Added by harmonization process\n\nYears: all\n",
+        "name": "file_path_gisco_west",
+        "type": "STRING"
+      },
+      {
+        "description": "File path to point-facing photo as stored on ESTAT GISCO sever.\n\nSource: Added by harmonization process\n\nYears: all\n",
+        "name": "file_path_gisco_point",
+        "type": "STRING"
+      },
+      {
+        "description": "The radius of observation - whether the near or the extended window\nof observation is applied.\n\nValues:\n\n* 1.5\n* 20\n* null if not relevant\n\nSource: C1(Instructions)\n\nYears: 2006, 2009, 2012, 2015\n",
+        "name": "obs_radius",
+        "type": "DOUBLE",
+        "units": "m"
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "LUCAS Points",
+        "lookat": {
+          "lat": 37,
+          "lon": -6,
+          "zoom": 10
+        },
+        "table_visualization": {
+          "color": "489734",
+          "point_size": 3
+        }
+      },
+      {
+        "display_name": "LUCAS Points",
+        "lookat": {
+          "lat": 37,
+          "lon": -6,
+          "zoom": 10
+        },
+        "visualize_as": "FeatureView"
+      }
+    ]
+  },
+  "title": "LUCAS Harmonized (Theoretical Location, 2006-2018) V1",
+  "type": "Collection",
+  "version": "V1",
+  "gee:status": "ready"
+}

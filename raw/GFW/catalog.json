@@ -1,0 +1,36 @@
+{
+  "description": "Datasets from [Global Fishing Watch (GFW)](https://globalfishingwatch.org/).\n",
+  "id": "GFW",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/GFW/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/GFW/GFW_GFF_V1_fishing_hours.json",
+      "rel": "child",
+      "title": "GFW_GFF_V1_fishing_hours",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/GFW/GFW_GFF_V1_vessel_hours.json",
+      "rel": "child",
+      "title": "GFW_GFF_V1_vessel_hours",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "GFW",
+  "type": "Catalog"
+}

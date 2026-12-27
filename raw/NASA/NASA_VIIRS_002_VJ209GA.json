@@ -1,0 +1,1253 @@
+{
+  "description": "The Visible Infrared Imaging Radiometer Suite (VIIRS) daily surface\nreflectance (VJ209GA) Version 2 product provides an estimate of land\nsurface reflectance from the Joint Polar Satellite System (JPSS-2) /\nNOAA-21 VIIRS sensor. Data are provided for three imagery bands\n(I1, I2, I3) at nominal 500 meter resolution (~463 meter) and nine\nmoderate-resolution bands (M1, M2, M3, M4, M5, M7, M8, M10, M11) at nominal\n1 kilometer (~926 meter) resolution. The 500 meter and 1 kilometer datasets\nare derived through resampling the native 375 meter and 750 meter VIIRS\nresolutions, respectively, in the L2 input product. These bands are\ncorrected for atmospheric conditions to provide an estimate\nof the surface spectral reflectance as it would be measured at ground level.\n\nThe data is temporally aggregated over each of the 16 possible passes per\nday. When multiple observations are present for each day, only the first\nof the highest-quality observations is included.\n\nThe band scale factors are already applied.\n\nFor additional information, visit the VIIRS [Land Product Quality\nAssessment website](https://landweb.modaps.eosdis.nasa.gov/browse?sensor=VIIRS&sat=J2).\n\nDocumentation:\n\n* [User's Guide](https://lpdaac.usgs.gov/documents/1657/VNP09_User_Guide_V2.pdf)\n\n* [Algorithm Theoretical Basis Document (ATBD)](https://lpdaac.usgs.gov/documents/122/VNP09_ATBD.pdf)\n\n* [General Documentation](https://www.earthdata.nasa.gov/data/catalog/lpcloud-vj209ga-002)\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -90,
+          180,
+          90
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2023-02-10T00:00:00Z",
+          "2026-12-24T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "satellite-imagery"
+  ],
+  "gee:interval": {
+    "interval": 1,
+    "type": "cadence",
+    "unit": "day"
+  },
+  "gee:provider_ids": [
+    "C2817354878-LPCLOUD"
+  ],
+  "gee:terms_of_use": "LP DAAC NASA data are freely accessible; however, when an author\npublishes these data or works based on the data, it is requested that the\nauthor cite the datasets within the text of the publication and include a\nreference to them in the reference list.\n",
+  "gee:type": "image_collection",
+  "id": "NASA/VIIRS/002/VJ209GA",
+  "keywords": [
+    "daily",
+    "nasa",
+    "noaa",
+    "noaa21",
+    "reflectance",
+    "satellite-imagery",
+    "sr",
+    "viirs",
+    "vj209ga"
+  ],
+  "license": "proprietary",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NASA/NASA_VIIRS_002_VJ209GA.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NASA/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/NASA/NASA_VIIRS_002_VJ209GA",
+      "rel": "related",
+      "title": "Run the example for NASA/VIIRS/002/VJ209GA in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/NASA/NASA_VIIRS_002_VJ209GA_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VJ209GA#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "href": "https://doi.org/10.5067/VIIRS/VJ209GA.002",
+      "rel": "cite-as"
+    }
+  ],
+  "providers": [
+    {
+      "name": "NASA Land SIPS",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://doi.org/10.5067/VIIRS/VJ209GA.002"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VJ209GA"
+    }
+  ],
+  "sci:citation": "Vermote, E., Franch, B., Claverie, M. (2023). VIIRS/JPSS2 Surface Reflectance Daily L2G Global 1km and 500m SIN Grid V002 [Data set]. NASA EOSDIS Land Processes Distributed Active Archive Center.\n",
+  "sci:doi": "10.5067/VIIRS/VJ209GA.002",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "I1": {
+      "gee:estimated_range": false,
+      "maximum": 1.6,
+      "minimum": -0.01
+    },
+    "I2": {
+      "gee:estimated_range": false,
+      "maximum": 1.6,
+      "minimum": -0.01
+    },
+    "I3": {
+      "gee:estimated_range": false,
+      "maximum": 1.6,
+      "minimum": -0.01
+    },
+    "M1": {
+      "gee:estimated_range": false,
+      "maximum": 1.6,
+      "minimum": -0.01
+    },
+    "M10": {
+      "gee:estimated_range": false,
+      "maximum": 1.6,
+      "minimum": -0.01
+    },
+    "M11": {
+      "gee:estimated_range": false,
+      "maximum": 1.6,
+      "minimum": -0.01
+    },
+    "M2": {
+      "gee:estimated_range": false,
+      "maximum": 1.6,
+      "minimum": -0.01
+    },
+    "M3": {
+      "gee:estimated_range": false,
+      "maximum": 1.6,
+      "minimum": -0.01
+    },
+    "M4": {
+      "gee:estimated_range": false,
+      "maximum": 1.6,
+      "minimum": -0.01
+    },
+    "M5": {
+      "gee:estimated_range": false,
+      "maximum": 1.6,
+      "minimum": -0.01
+    },
+    "M7": {
+      "gee:estimated_range": false,
+      "maximum": 1.6,
+      "minimum": -0.01
+    },
+    "M8": {
+      "gee:estimated_range": false,
+      "maximum": 1.6,
+      "minimum": -0.01
+    },
+    "SensorAzimuth": {
+      "gee:estimated_range": false,
+      "maximum": 180,
+      "minimum": -180
+    },
+    "SensorZenith": {
+      "gee:estimated_range": false,
+      "maximum": 180,
+      "minimum": 0
+    },
+    "SolarAzimuth": {
+      "gee:estimated_range": false,
+      "maximum": 180,
+      "minimum": -180
+    },
+    "SolarZenith": {
+      "gee:estimated_range": false,
+      "maximum": 180,
+      "minimum": 0
+    },
+    "eo:bands": [
+      {
+        "center_wavelength": 0.412,
+        "description": "1km surface reflectance band M1",
+        "gee:wavelength": "0.402 - 0.422\u00b5m",
+        "gsd": 1000,
+        "name": "M1"
+      },
+      {
+        "center_wavelength": 0.445,
+        "description": "1km surface reflectance band M2",
+        "gee:wavelength": "0.436 - 0.454\u00b5m",
+        "gsd": 1000,
+        "name": "M2"
+      },
+      {
+        "center_wavelength": 0.483,
+        "description": "1km surface reflectance band M3",
+        "gee:wavelength": "0.478 - 0.488\u00b5m",
+        "gsd": 1000,
+        "name": "M3"
+      },
+      {
+        "center_wavelength": 0.555,
+        "description": "1km surface reflectance band M4",
+        "gee:wavelength": "0.545 - 0.565\u00b5m",
+        "gsd": 1000,
+        "name": "M4"
+      },
+      {
+        "center_wavelength": 0.672,
+        "description": "1km surface reflectance band M5",
+        "gee:wavelength": "0.662 - 0.682\u00b5m",
+        "gsd": 1000,
+        "name": "M5"
+      },
+      {
+        "center_wavelength": 0.866,
+        "description": "1km surface reflectance band M7",
+        "gee:wavelength": "0.846 - 0.885\u00b5m",
+        "gsd": 1000,
+        "name": "M7"
+      },
+      {
+        "center_wavelength": 1.24,
+        "description": "1km surface reflectance band M8",
+        "gee:wavelength": "1.230 - 1.250\u00b5m",
+        "gsd": 1000,
+        "name": "M8"
+      },
+      {
+        "center_wavelength": 1.61,
+        "description": "1km surface reflectance band M10",
+        "gee:wavelength": "1.580 - 1.640\u00b5m",
+        "gsd": 1000,
+        "name": "M10"
+      },
+      {
+        "center_wavelength": 2.25,
+        "description": "1km surface reflectance band M11",
+        "gee:wavelength": "2.230 - 2.280\u00b5m",
+        "gsd": 1000,
+        "name": "M11"
+      },
+      {
+        "center_wavelength": 0.64,
+        "description": "500m surface reflectance band I1",
+        "gee:wavelength": "0.600 - 0.680\u00b5m",
+        "gsd": 500,
+        "name": "I1"
+      },
+      {
+        "center_wavelength": 0.865,
+        "description": "500m surface reflectance band I2",
+        "gee:wavelength": "0.850 - 0.880\u00b5m",
+        "gsd": 500,
+        "name": "I2"
+      },
+      {
+        "center_wavelength": 1.61,
+        "description": "500m surface reflectance band I3",
+        "gee:wavelength": "1.580 - 1.640\u00b5m",
+        "gsd": 500,
+        "name": "I3"
+      },
+      {
+        "description": "Sensor azimuth angle",
+        "gee:units": "deg",
+        "gsd": 1000,
+        "name": "SensorAzimuth"
+      },
+      {
+        "description": "Sensor zenith angle",
+        "gee:units": "deg",
+        "gsd": 1000,
+        "name": "SensorZenith"
+      },
+      {
+        "description": "Solar azimuth angle",
+        "gee:units": "deg",
+        "gsd": 1000,
+        "name": "SolarAzimuth"
+      },
+      {
+        "description": "Solar zenith angle",
+        "gee:units": "deg",
+        "gsd": 1000,
+        "name": "SolarZenith"
+      },
+      {
+        "description": "Observation number",
+        "gsd": 500,
+        "name": "iobs_res"
+      },
+      {
+        "description": "Number of observations 1km",
+        "gsd": 1000,
+        "name": "num_observations_1km"
+      },
+      {
+        "description": "Number of observations 500m",
+        "gsd": 500,
+        "name": "num_observations_500m"
+      },
+      {
+        "description": "Observations coverage 1km",
+        "gee:units": "Fraction",
+        "gsd": 1000,
+        "name": "obscov_1km"
+      },
+      {
+        "description": "Observations coverage 500m",
+        "gee:units": "Fraction",
+        "gsd": 500,
+        "name": "obscov_500m"
+      },
+      {
+        "description": "Orbit pointer",
+        "gsd": 1000,
+        "name": "orbit_pnt"
+      },
+      {
+        "description": "Quality flags 1",
+        "gee:bitmask": {
+          "bitmask_parts": [
+            {
+              "bit_count": 2,
+              "description": "Cloud mask quality",
+              "first_bit": 0,
+              "values": [
+                {
+                  "description": "Poor",
+                  "value": 0
+                },
+                {
+                  "description": "Low",
+                  "value": 1
+                },
+                {
+                  "description": "Medium",
+                  "value": 2
+                },
+                {
+                  "description": "High",
+                  "value": 3
+                }
+              ]
+            },
+            {
+              "bit_count": 2,
+              "description": "Cloud detection & confidence",
+              "first_bit": 2,
+              "values": [
+                {
+                  "description": "Confident clear",
+                  "value": 0
+                },
+                {
+                  "description": "Probably clear",
+                  "value": 1
+                },
+                {
+                  "description": "Probably cloudy",
+                  "value": 2
+                },
+                {
+                  "description": "Confident cloudy",
+                  "value": 3
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Day/night",
+              "first_bit": 4,
+              "values": [
+                {
+                  "description": "Day",
+                  "value": 0
+                },
+                {
+                  "description": "Night",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Low sun mask",
+              "first_bit": 5,
+              "values": [
+                {
+                  "description": "High",
+                  "value": 0
+                },
+                {
+                  "description": "Low",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 2,
+              "description": "Sun glint",
+              "first_bit": 6,
+              "values": [
+                {
+                  "description": "None",
+                  "value": 0
+                },
+                {
+                  "description": "Geometry based",
+                  "value": 1
+                },
+                {
+                  "description": "Wind speed based",
+                  "value": 2
+                },
+                {
+                  "description": "Geometry and wind speed based",
+                  "value": 3
+                }
+              ]
+            }
+          ],
+          "total_bit_count": 8
+        },
+        "gsd": 1000,
+        "name": "QF1"
+      },
+      {
+        "description": "Quality flags 2",
+        "gee:bitmask": {
+          "bitmask_parts": [
+            {
+              "bit_count": 3,
+              "description": "Land/water background",
+              "first_bit": 0,
+              "values": [
+                {
+                  "description": "Land & desert",
+                  "value": 0
+                },
+                {
+                  "description": "Land no desert",
+                  "value": 1
+                },
+                {
+                  "description": "Inland water",
+                  "value": 2
+                },
+                {
+                  "description": "Sea water",
+                  "value": 3
+                },
+                {
+                  "description": "Unused",
+                  "value": 4
+                },
+                {
+                  "description": "Coastal",
+                  "value": 5
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Shadow mask",
+              "first_bit": 3,
+              "values": [
+                {
+                  "description": "No cloud shadow",
+                  "value": 0
+                },
+                {
+                  "description": "Shadow",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Heavy aerosol mask",
+              "first_bit": 4,
+              "values": [
+                {
+                  "description": "No heavy aerosol",
+                  "value": 0
+                },
+                {
+                  "description": "Heavy aerosol",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Snow/ice",
+              "first_bit": 5,
+              "values": [
+                {
+                  "description": "No snow/ice",
+                  "value": 0
+                },
+                {
+                  "description": "Snow or ice",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Thin cirrus reflective",
+              "first_bit": 6,
+              "values": [
+                {
+                  "description": "No cloud",
+                  "value": 0
+                },
+                {
+                  "description": "Cloud",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Thin cirrus emissive",
+              "first_bit": 7,
+              "values": [
+                {
+                  "description": "No cloud",
+                  "value": 0
+                },
+                {
+                  "description": "Cloud",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "total_bit_count": 8
+        },
+        "gsd": 1000,
+        "name": "QF2"
+      },
+      {
+        "description": "Quality flags 3",
+        "gee:bitmask": {
+          "bitmask_parts": [
+            {
+              "bit_count": 1,
+              "description": "Bad M1 SDR data",
+              "first_bit": 0,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Bad M2 SDR data",
+              "first_bit": 1,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Bad M3 SDR data",
+              "first_bit": 2,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Bad M4 SDR data",
+              "first_bit": 3,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Bad M5 SDR data",
+              "first_bit": 4,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Bad M7 SDR data",
+              "first_bit": 5,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Bad M8 SDR data",
+              "first_bit": 6,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Bad M10 SDR data",
+              "first_bit": 7,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "total_bit_count": 8
+        },
+        "gsd": 1000,
+        "name": "QF3"
+      },
+      {
+        "description": "Quality flags 4",
+        "gee:bitmask": {
+          "bitmask_parts": [
+            {
+              "bit_count": 1,
+              "description": "Bad M11 SDR data",
+              "first_bit": 0,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Bad I1 SDR data",
+              "first_bit": 1,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Bad I2 SDR data",
+              "first_bit": 2,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Bad I3 SDR data",
+              "first_bit": 3,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Overall quality of AOT",
+              "first_bit": 4,
+              "values": [
+                {
+                  "description": "Good",
+                  "value": 0
+                },
+                {
+                  "description": "Bad",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Missing AOT input data",
+              "first_bit": 5,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Invalid land AM input data",
+              "first_bit": 6,
+              "values": [
+                {
+                  "description": "Valid",
+                  "value": 0
+                },
+                {
+                  "description": "Invalid AM input over land or over ocean",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Missing PW input data",
+              "first_bit": 7,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "total_bit_count": 8
+        },
+        "gsd": 1000,
+        "name": "QF4"
+      },
+      {
+        "description": "Quality flags 5",
+        "gee:bitmask": {
+          "bitmask_parts": [
+            {
+              "bit_count": 1,
+              "description": "Missing ozone input data",
+              "first_bit": 0,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Missing surface pressure input data",
+              "first_bit": 1,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Overall quality M1 surface reflection data",
+              "first_bit": 2,
+              "values": [
+                {
+                  "description": "Good",
+                  "value": 0
+                },
+                {
+                  "description": "Bad",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Overall quality M2 surface reflection data",
+              "first_bit": 3,
+              "values": [
+                {
+                  "description": "Good",
+                  "value": 0
+                },
+                {
+                  "description": "Bad",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Overall quality M3 surface reflection data",
+              "first_bit": 4,
+              "values": [
+                {
+                  "description": "Good",
+                  "value": 0
+                },
+                {
+                  "description": "Bad",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Overall quality M4 surface reflection data",
+              "first_bit": 5,
+              "values": [
+                {
+                  "description": "Good",
+                  "value": 0
+                },
+                {
+                  "description": "Bad",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Overall quality M5 surface reflection data",
+              "first_bit": 6,
+              "values": [
+                {
+                  "description": "Good",
+                  "value": 0
+                },
+                {
+                  "description": "Bad",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Overall quality M7 surface reflection data",
+              "first_bit": 7,
+              "values": [
+                {
+                  "description": "Good",
+                  "value": 0
+                },
+                {
+                  "description": "Bad",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "total_bit_count": 8
+        },
+        "gsd": 1000,
+        "name": "QF5"
+      },
+      {
+        "description": "Quality flags 6",
+        "gee:bitmask": {
+          "bitmask_parts": [
+            {
+              "bit_count": 1,
+              "description": "Overall quality M8 surface reflection data",
+              "first_bit": 0,
+              "values": [
+                {
+                  "description": "Good",
+                  "value": 0
+                },
+                {
+                  "description": "Bad",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Overall quality M10 surface reflection data",
+              "first_bit": 1,
+              "values": [
+                {
+                  "description": "Good",
+                  "value": 0
+                },
+                {
+                  "description": "Bad",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Overall quality M11 surface reflection data",
+              "first_bit": 2,
+              "values": [
+                {
+                  "description": "Good",
+                  "value": 0
+                },
+                {
+                  "description": "Bad",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Overall quality I1 surface reflection data",
+              "first_bit": 3,
+              "values": [
+                {
+                  "description": "Good",
+                  "value": 0
+                },
+                {
+                  "description": "Bad",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Overall quality I2 surface reflection data",
+              "first_bit": 4,
+              "values": [
+                {
+                  "description": "Good",
+                  "value": 0
+                },
+                {
+                  "description": "Bad",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Overall quality I3 surface reflection data",
+              "first_bit": 5,
+              "values": [
+                {
+                  "description": "Good",
+                  "value": 0
+                },
+                {
+                  "description": "Bad",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "total_bit_count": 6
+        },
+        "gsd": 1000,
+        "name": "QF6"
+      },
+      {
+        "description": "Quality flags 7",
+        "gee:bitmask": {
+          "bitmask_parts": [
+            {
+              "bit_count": 1,
+              "description": "Snow present",
+              "first_bit": 0,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Adjacent to cloud",
+              "first_bit": 1,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 2,
+              "description": "Aerosol quantity",
+              "first_bit": 2,
+              "values": [
+                {
+                  "description": "Climatology",
+                  "value": 0
+                },
+                {
+                  "description": "Low",
+                  "value": 1
+                },
+                {
+                  "description": "Average",
+                  "value": 2
+                },
+                {
+                  "description": "High",
+                  "value": 3
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Thin cirrus flag",
+              "first_bit": 4,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "total_bit_count": 5
+        },
+        "gsd": 1000,
+        "name": "QF7"
+      },
+      {
+        "description": "Land/water mask",
+        "gee:classes": [
+          {
+            "color": "0000ff",
+            "description": "Shallow_Ocean",
+            "value": 0
+          },
+          {
+            "color": "008000",
+            "description": "Land",
+            "value": 1
+          },
+          {
+            "color": "ffff00",
+            "description": "Coastline",
+            "value": 2
+          },
+          {
+            "color": "808000",
+            "description": "Shallow_Inland",
+            "value": 3
+          },
+          {
+            "color": "00ffff",
+            "description": "Ephemeral",
+            "value": 4
+          },
+          {
+            "color": "800000",
+            "description": "Deep_Inland",
+            "value": 5
+          },
+          {
+            "color": "ff0000",
+            "description": "Continental",
+            "value": 6
+          },
+          {
+            "color": "000080",
+            "description": "Deep_Ocean",
+            "value": 7
+          }
+        ],
+        "gsd": 1000,
+        "name": "land_water_mask"
+      }
+    ],
+    "gee:schema": [
+      {
+        "description": "The number of source tiles that were mosaicked to create this image.\n",
+        "name": "num_tiles",
+        "type": "INT"
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "RGB",
+        "image_visualization": {
+          "band_vis": {
+            "bands": [
+              "M5",
+              "M4",
+              "M3"
+            ],
+            "max": [
+              0.3
+            ],
+            "min": [
+              0
+            ]
+          }
+        },
+        "lookat": {
+          "lat": 37.5,
+          "lon": -120.5,
+          "zoom": 6
+        }
+      }
+    ],
+    "instruments": [
+      "VIIRS"
+    ],
+    "iobs_res": {
+      "gee:estimated_range": false,
+      "maximum": 254,
+      "minimum": 0
+    },
+    "land_water_mask": {
+      "gee:estimated_range": false,
+      "maximum": 7,
+      "minimum": 0
+    },
+    "num_observations_1km": {
+      "gee:estimated_range": false,
+      "maximum": 127,
+      "minimum": 0
+    },
+    "num_observations_500m": {
+      "gee:estimated_range": false,
+      "maximum": 127,
+      "minimum": 0
+    },
+    "obscov_1km": {
+      "gee:estimated_range": false,
+      "maximum": 1,
+      "minimum": 0
+    },
+    "obscov_500m": {
+      "gee:estimated_range": false,
+      "maximum": 1,
+      "minimum": 0
+    },
+    "orbit_pnt": {
+      "gee:estimated_range": false,
+      "maximum": 15,
+      "minimum": 0
+    },
+    "platform": [
+      "NOAA-21"
+    ]
+  },
+  "title": "VJ209GA: VIIRS Surface Reflectance Daily 500m and 1km",
+  "type": "Collection",
+  "version": "V002",
+  "gee:status": "ready"
+}

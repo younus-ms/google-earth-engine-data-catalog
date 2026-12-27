@@ -1,0 +1,561 @@
+{
+  "description": "The Harmonized Landsat Sentinel-2 (HLS) project provides consistent surface\nreflectance data from the Operational Land Imager (OLI) aboard the joint\nNASA/USGS Landsat 8 satellite and the Multi-Spectral Instrument (MSI) aboard\nEurope's Copernicus Sentinel-2A satellites. The combined\nmeasurement enables global observations of the land every 2-3 days at\n30-meter (m) spatial resolution.\nThe HLS project uses a set of algorithms\nto obtain seamless products from OLI and MSI that include atmospheric\ncorrection, cloud and cloud-shadow masking, spatial co-registration and\ncommon gridding, illumination and view angle normalization, and spectral\nbandpass adjustment.\n\nThe HLS project distributes data as two separate products: HLSL30\n(Landsat 8/9) and HLSS30 (Sentinel-2 A/B). They both provide 30m Nadir\nBidirectional Reflectance Distribution Function (BRDF), Adjusted Reflectance\n(NBAR).\n\nDocumentation:\n\n* [User's Guide](https://lpdaac.usgs.gov/documents/1698/HLS_User_Guide_V2.pdf)\n\n* [Algorithm Theoretical Basis Document (ATBD)](https://lpdaac.usgs.gov/documents/769/HLS_ATBD_V15_provisional.pdf)\n\n* [General Documentation](https://lpdaac.usgs.gov/products/hlss30v002/)\n* L30 catalog link: [NASA/HLS/HLSL30/v002](NASA_HLS_HLSL30_v002)\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -90,
+          180,
+          90
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2015-11-28T00:00:00Z",
+          "2026-12-24T23:28:41Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "satellite-imagery"
+  ],
+  "gee:provider_ids": [
+    "C2021957295-LPCLOUD"
+  ],
+  "gee:terms_of_use": "NASA promotes the full and open sharing of all data with research and\napplications communities, private industry, academia, and the general\npublic.\n",
+  "gee:type": "image_collection",
+  "id": "NASA/HLS/HLSS30/v002",
+  "keywords": [
+    "landsat",
+    "nasa",
+    "satellite-imagery",
+    "sentinel",
+    "usgs"
+  ],
+  "license": "proprietary",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NASA/NASA_HLS_HLSS30_v002.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NASA/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/NASA/NASA_HLS_HLSS30_v002",
+      "rel": "related",
+      "title": "Run the example for NASA/HLS/HLSS30/v002 in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/NASA/NASA_HLS_HLSS30_v002_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/NASA_HLS_HLSS30_v002#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "href": "https://doi.org/10.5067/HLS/HLSS30.002",
+      "rel": "cite-as"
+    }
+  ],
+  "providers": [
+    {
+      "name": "NASA LP DAAC",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://lpdaac.usgs.gov/products/hlss30v002/"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_HLS_HLSS30_v002"
+    }
+  ],
+  "sci:citation": "Masek, J., Ju, J., Roger, J., Skakun, S., Vermote, E., Claverie, M., Dungan,\nJ., Yin, Z., Freitag, B., Justice, C. (2021). HLS Operational Land Imager\nSurface Reflectance and TOA Brightness Daily Global 30m v2.0 [Data set].\nNASA EOSDIS Land Processes Distributed Active Archive Center.\nAccessed 2023-09-12 from https://doi.org/10.5067/HLS/HLSL30.002\n",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "eo:bands": [
+      {
+        "description": "Coastal Aerosol",
+        "name": "B1",
+        "gsd": [
+          30
+        ]
+      },
+      {
+        "description": "Blue",
+        "name": "B2",
+        "gsd": [
+          30
+        ]
+      },
+      {
+        "description": "Green",
+        "name": "B3",
+        "gsd": [
+          30
+        ]
+      },
+      {
+        "description": "Red",
+        "name": "B4",
+        "gsd": [
+          30
+        ]
+      },
+      {
+        "description": "Red-Edge 1",
+        "name": "B5",
+        "gsd": [
+          30
+        ]
+      },
+      {
+        "description": "Red-Edge 2",
+        "name": "B6",
+        "gsd": [
+          30
+        ]
+      },
+      {
+        "description": "Red-Edge 3",
+        "name": "B7",
+        "gsd": [
+          30
+        ]
+      },
+      {
+        "description": "NIR Broad",
+        "name": "B8",
+        "gsd": [
+          30
+        ]
+      },
+      {
+        "description": "NIR Narrow",
+        "name": "B8A",
+        "gsd": [
+          30
+        ]
+      },
+      {
+        "description": "Water vapor",
+        "name": "B9",
+        "gsd": [
+          30
+        ]
+      },
+      {
+        "description": "Cirrus",
+        "name": "B10",
+        "gsd": [
+          30
+        ]
+      },
+      {
+        "description": "SWIR 1",
+        "name": "B11",
+        "gsd": [
+          30
+        ]
+      },
+      {
+        "description": "SWIR 2",
+        "name": "B12",
+        "gsd": [
+          30
+        ]
+      },
+      {
+        "description": "Quality Bits",
+        "gee:bitmask": {
+          "bitmask_parts": [
+            {
+              "bit_count": 1,
+              "description": "Cirrus",
+              "first_bit": 0,
+              "values": [
+                {
+                  "description": "Reserved but not used",
+                  "value": 0
+                },
+                {
+                  "description": "Reserved but not used",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Cloud",
+              "first_bit": 1,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Adjacent to cloud/shadow",
+              "first_bit": 2,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Cloud shadow",
+              "first_bit": 3,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Snow/ice",
+              "first_bit": 4,
+              "values": [
+                {
+                  "description": " No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 1,
+              "description": "Water",
+              "first_bit": 5,
+              "values": [
+                {
+                  "description": "No",
+                  "value": 0
+                },
+                {
+                  "description": "Yes",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "bit_count": 2,
+              "description": "Aerosol level",
+              "first_bit": 6,
+              "values": [
+                {
+                  "description": "Climatology aerosol",
+                  "value": 0
+                },
+                {
+                  "description": "Low aerosol",
+                  "value": 1
+                },
+                {
+                  "description": "Moderate aerosol",
+                  "value": 2
+                },
+                {
+                  "description": "High aerosol",
+                  "value": 3
+                }
+              ]
+            }
+          ],
+          "total_bit_count": 8
+        },
+        "name": "Fmask",
+        "gsd": [
+          30
+        ]
+      },
+      {
+        "description": "Sun Zenith Angle",
+        "gee:units": "deg",
+        "name": "SZA",
+        "gsd": [
+          30
+        ]
+      },
+      {
+        "description": "Sun Azimuth Angle",
+        "gee:units": "deg",
+        "name": "SAA",
+        "gsd": [
+          30
+        ]
+      },
+      {
+        "description": "View Zenith Angle",
+        "gee:units": "deg",
+        "name": "VZA",
+        "gsd": [
+          30
+        ]
+      },
+      {
+        "description": "View Azimuth Angle",
+        "gee:units": "deg",
+        "name": "VAA",
+        "gsd": [
+          30
+        ]
+      }
+    ],
+    "gee:schema": [
+      {
+        "description": "The input L1C granule URI, for processing backtracing.\n",
+        "name": "PRODUCT_URI",
+        "type": "STRING"
+      },
+      {
+        "description": "The MGRS tile identifier that corresponds to the spatial grid \nof the observation.\n",
+        "name": "MGRS_TILE_ID",
+        "type": "STRING"
+      },
+      {
+        "description": "The timestamp of when the observation was acquired.\n",
+        "name": "SENSING_TIME",
+        "type": "STRING"
+      },
+      {
+        "description": "Value added to the spectral data before they are scaled to int16\nreflectance data.\n",
+        "name": "ADD_OFFSET",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Multiplier to be applied to the int16 reflectance data to get the\nunscaled reflectance.\n",
+        "name": "REF_SCALE_FACTOR",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Multiplier to be applied to the uint16 angle bands to get the angle\nin degrees.\n",
+        "name": "ANG_SCALE_FACTOR",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "The slope applied to the Sentinel-2 B01 reflectance in the\nlinear bandpass adjustment.\n",
+        "name": "MSI_BAND_01_BANDPASS_ADJUSTMENT_SLOPE",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "The offset applied to the Sentinel-2 B01 reflectance in the\nlinear bandpass adjustment.\n",
+        "name": "MSI_BAND_01_BANDPASS_ADJUSTMENT_OFFSET",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "The slope applied to the Sentinel-2 B02 reflectance in the\nlinear bandpass adjustment.\n",
+        "name": "MSI_BAND_02_BANDPASS_ADJUSTMENT_SLOPE",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "The offset applied to the Sentinel-2 B02 reflectance in the\nlinear bandpass adjustment.\n",
+        "name": "MSI_BAND_02_BANDPASS_ADJUSTMENT_OFFSET",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "The slope applied to the Sentinel-2 B03 reflectance in the\nlinear bandpass adjustment.\n",
+        "name": "MSI_BAND_03_BANDPASS_ADJUSTMENT_SLOPE",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "The offset applied to the Sentinel-2 B03 reflectance in the\nlinear bandpass adjustment.\n",
+        "name": "MSI_BAND_03_BANDPASS_ADJUSTMENT_OFFSET",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "The slope applied to the Sentinel-2 B04 reflectance in the\nlinear bandpass adjustment.\n",
+        "name": "MSI_BAND_04_BANDPASS_ADJUSTMENT_SLOPE",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "The offset applied to the Sentinel-2 B04 reflectance in the\nlinear bandpass adjustment.\n",
+        "name": "MSI_BAND_04_BANDPASS_ADJUSTMENT_OFFSET",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "The slope applied to the Sentinel-2 B11 reflectance in the\nlinear bandpass adjustment.\n",
+        "name": "MSI_BAND_11_BANDPASS_ADJUSTMENT_SLOPE",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "The offset applied to the Sentinel-2 B11 reflectance in the\nlinear bandpass adjustment.\n",
+        "name": "MSI_BAND_11_BANDPASS_ADJUSTMENT_OFFSET",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "The slope applied to the Sentinel-2 B12 reflectance in the\nlinear bandpass adjustment.\n",
+        "name": "MSI_BAND_12_BANDPASS_ADJUSTMENT_SLOPE",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "The offset applied to the Sentinel-2 B12 reflectance in the\nlinear bandpass adjustment.\n",
+        "name": "MSI_BAND_12_BANDPASS_ADJUSTMENT_OFFSET",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "The slope applied to the Sentinel-2 B08A reflectance in the\nlinear bandpass adjustment.\n",
+        "name": "MSI_BAND_8A_BANDPASS_ADJUSTMENT_SLOPE",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "AROP-derived average coordinate shift in X direction relative to the\nreference image. Populated only for Sentinel-2 L1C data prior to\nprocessing baseline 2.04.\n",
+        "name": "AROP_AVE_XSHIFT",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "AROP-derived average coordinate shift in Y direction relative to the\nreference image. Populated only for Sentinel-2 L1C data prior to\nprocessing baseline 2.04.\n",
+        "name": "AROP_AVE_YSHIFT",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Number of control points identified by AROP. Populated only for\nSentinel-2 L1C data prior to processing baseline 2.04.\n",
+        "name": "AROP_NCP",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Root mean squared error in AROP model fitting. Populated only for\nSentinel-2 L1C data prior to processing baseline 2.04\n",
+        "name": "AROP_RMSE",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Geolocation reference image name. Populated only for Sentinel-2 L1C\ndata prior to processing baseline 2.04.\n",
+        "name": "AROP_S2_REFIMG",
+        "type": "STRING"
+      },
+      {
+        "description": "The version of LaSRC used by HLS for S30.\n",
+        "name": "ACCODE",
+        "type": "STRING"
+      },
+      {
+        "description": "List of baseline versions of processing applied to the product.\n",
+        "name": "PROCESSING_BASELINE",
+        "type": "STRING_LIST"
+      },
+      {
+        "description": "The percentage of cloud and cloud shadow in observation based on\nFmask\n",
+        "name": "CLOUD_COVERAGE",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "The date and time of HLS processing for this observation\n",
+        "name": "HLS_PROCESSING_TIME",
+        "type": "STRING"
+      },
+      {
+        "description": "Mean Sun Azimuth Angle in degree of the input data for HLS L30\n",
+        "name": "MEAN_SUN_AZIMUTH_ANGLE",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Mean Sun Zenith Angle in degree of the input data for HLS L30\n",
+        "name": "MEAN_SUN_ZENITH_ANGLE",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Mean View Azimuth Angle in degree of the input data",
+        "name": "MEAN_VIEW_AZIMUTH_ANGLE",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Mean View Zenith Angle in degree of the input data",
+        "name": "MEAN_VIEW_ZENITH_ANGLE",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "The solar zenith angle used in NBAR derivation\n",
+        "name": "NBAR_SOLAR_ZENITH",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "The percentage of the tile with data",
+        "name": "SPATIAL_COVERAGE",
+        "type": "DOUBLE"
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "HLS S30 RGB bands",
+        "image_visualization": {
+          "band_vis": {
+            "bands": [
+              "B4",
+              "B3",
+              "B2"
+            ],
+            "max": [
+              0.18
+            ],
+            "min": [
+              0.01
+            ]
+          }
+        },
+        "lookat": {
+          "lat": 29.19,
+          "lon": -109.53,
+          "zoom": 12
+        }
+      }
+    ],
+    "gsd": [
+      30
+    ],
+    "instruments": [
+      "OLI",
+      "TIRS"
+    ]
+  },
+  "title": "HLSS30: HLS Sentinel-2 Multi-spectral Instrument Surface Reflectance Daily Global 30m",
+  "type": "Collection",
+  "version": "v002",
+  "gee:status": "ready"
+}

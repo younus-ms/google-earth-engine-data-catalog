@@ -1,0 +1,42 @@
+{
+  "description": "[National Centers for Environmental Prediction (NCEP)](https://www.weather.gov/ncep/) /\n[National Center for Atmospheric Research (NCAR)](https://ncar.ucar.edu/)\n[REanalysis (RE) Project](https://www.esrl.noaa.gov/psd/data/gridded/data.ncep.reanalysis.html)\ndatasets.\n\nThis is Reanalysis 1.\n",
+  "id": "NCEP_RE",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NCEP_RE/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NCEP_RE/NCEP_RE_sea_level_pressure.json",
+      "rel": "child",
+      "title": "NCEP_RE_sea_level_pressure",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NCEP_RE/NCEP_RE_surface_temp.json",
+      "rel": "child",
+      "title": "NCEP_RE_surface_temp",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NCEP_RE/NCEP_RE_surface_wv.json",
+      "rel": "child",
+      "title": "NCEP_RE_surface_wv",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "NCEP_RE",
+  "type": "Catalog"
+}

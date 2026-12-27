@@ -1,0 +1,1864 @@
+{
+  "description": "GEDI's Level 2A Geolocated Elevation and Height Metrics Product (GEDI02_A)\nis primarily composed of 100 Relative Height (RH) metrics, which\ncollectively describe the waveform collected by GEDI.\n\nThe original GEDI02_A product is a table of points with a spatial resolution\n(average footprint) of 25 meters.\nThe dataset LARSE/GEDI/GEDI02_A_002_MONTHLY is a raster version\nof the original GEDI02_A product. The raster images are organized as monthly\ncomposites of individual orbits in the corresponding month. Only root-level\nRH values and their associated quality flags and metadata are preserved\nas raster bands. Each GEDI02_A_002 raster has 136 bands.\n\nSee [User Guide](https://lpdaac.usgs.gov/documents/986/GEDI02_UserGuide_V2.pdf)\nfor more information.\n\nThe Global Ecosystem Dynamics Investigation [GEDI](https://gedi.umd.edu/)\nmission aims to characterize ecosystem structure and dynamics to enable\nradically improved quantification and understanding of the Earth's carbon cycle\nand biodiversity. The GEDI instrument, attached to the International Space\nStation (ISS), collects data globally between 51.6\u00b0 N and 51.6\u00b0 S\nlatitudes at the highest resolution and densest sampling of the\n3-dimensional structure of the Earth. The GEDI instrument consists of three\nlasers producing a total of eight beam ground transects, which instantaneously\nsample eight ~25 m footprints spaced approximately every 60 m along-track.\n\nProduct                 | Description\n:---------------------  | :----------------------------------------------\nL2A Vector         | [LARSE/GEDI/GEDI02_A_002](LARSE_GEDI_GEDI02_A_002)\nL2A Monthly raster | [LARSE/GEDI/GEDI02_A_002_MONTHLY](LARSE_GEDI_GEDI02_A_002_MONTHLY)\nL2A table index    | [LARSE/GEDI/GEDI02_A_002_INDEX](LARSE_GEDI_GEDI02_A_002_INDEX)\nL2B Vector         | [LARSE/GEDI/GEDI02_B_002](LARSE_GEDI_GEDI02_B_002)\nL2B Monthly raster | [LARSE/GEDI/GEDI02_B_002_MONTHLY](LARSE_GEDI_GEDI02_B_002_MONTHLY)\nL2B table index    | [LARSE/GEDI/GEDI02_B_002_INDEX](LARSE_GEDI_GEDI02_B_002_INDEX)\nL4A Biomass Vector | [LARSE/GEDI/GEDI04_A_002](LARSE_GEDI_GEDI04_A_002)\nL4A Monthly raster | [LARSE/GEDI/GEDI04_A_002_MONTHLY](LARSE_GEDI_GEDI04_A_002_MONTHLY)\nL4A table index    | [LARSE/GEDI/GEDI04_A_002_INDEX](LARSE_GEDI_GEDI04_A_002_INDEX)\nL4B Biomass        | [LARSE/GEDI/GEDI04_B_002](LARSE_GEDI_GEDI04_B_002)\nL4D Imputed Waveforms | [LARSE/GEDI/GEDI04_D_002](LARSE_GEDI_GEDI04_D_002)",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -51.6,
+          180,
+          51.6
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2019-03-25T00:00:00Z",
+          "2025-07-01T08:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "forest-biomass"
+  ],
+  "gee:terms_of_use": "This dataset is in the public domain and is available\nwithout restriction on use and distribution. See [NASA's\nEarth Science Data & Information Policy]\n(https://www.earthdata.nasa.gov/engage/open-data-services-and-software/data-and-information-policy)\nfor additional information.\n",
+  "gee:type": "image_collection",
+  "id": "LARSE/GEDI/GEDI02_A_002_MONTHLY",
+  "keywords": [
+    "elevation",
+    "forest-biomass",
+    "gedi",
+    "larse",
+    "nasa",
+    "tree-cover",
+    "usgs"
+  ],
+  "license": "proprietary",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/LARSE_GEDI_GEDI02_A_002_MONTHLY.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/LARSE/LARSE_GEDI_GEDI02_A_002_MONTHLY",
+      "rel": "related",
+      "title": "Run the example for LARSE/GEDI/GEDI02_A_002_MONTHLY in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/LARSE/LARSE_GEDI_GEDI02_A_002_MONTHLY_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/LARSE_GEDI_GEDI02_A_002_MONTHLY#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Rasterization: Google and USFS Laboratory for Applications of Remote Sensing in Ecology (LARSE)",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://www.fs.usda.gov/"
+    },
+    {
+      "name": "NASA GEDI mission, accessed through the USGS LP DAAC",
+      "roles": [
+        "processor"
+      ],
+      "url": "https://lpdaac.usgs.gov/products/gedi02_av002/"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/LARSE_GEDI_GEDI02_A_002_MONTHLY"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "beam": {
+      "gee:estimated_range": false,
+      "maximum": 12,
+      "minimum": 0
+    },
+    "degrade_flag": {
+      "gee:estimated_range": false,
+      "maximum": 99,
+      "minimum": 0
+    },
+    "elev_highestreturn": {
+      "gee:estimated_range": false,
+      "maximum": 25000,
+      "minimum": -1000
+    },
+    "elev_lowestmode": {
+      "gee:estimated_range": false,
+      "maximum": 25000,
+      "minimum": -1000
+    },
+    "elevation_bias_flag": {
+      "gee:estimated_range": false,
+      "maximum": 1,
+      "minimum": 0
+    },
+    "energy_total": {
+      "gee:estimated_range": false,
+      "maximum": 5000000,
+      "minimum": -5000
+    },
+    "eo:bands": [
+      {
+        "description": "Beam identifier",
+        "name": "beam",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Flag indicating degraded state of pointing and/or\npositioning information.\n\n* 3X - ADF CHU solution unavailable (ST-2)\n* 4X - Platform attitude\n* 5X - Poor solution (filter covariance large)\n* 6X - Data outage (platform attitude gap also)\n* 7X - ST 1+2 unavailable (similar boresight FOV)\n* 8X - ST 1+2+3 unavailable\n* 9X - ST 1+2+3 and ISS unavailable\n* X1 - Maneuver\n* X2 - GPS data gap\n* X3 - ST blinding\n* X4 - Other\n* X5 - GPS receiver clock drift\n* X6 - Maneuver & GPS receiver clock drift\n* X7 - GPS data gap & GPS receiver clock drift\n* X8 - ST blinding & GPS receiver clock drift\n* X9 - Other & GPS receiver clock drift\n",
+        "name": "degrade_flag",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Time delta since Jan 1 00:00 2018",
+        "gee:units": "seconds",
+        "name": "delta_time",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "TanDEM-X elevation at GEDI footprint location",
+        "gee:units": "m",
+        "name": "digital_elevation_model",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "SRTM elevation at GEDI footprint location",
+        "gee:units": "m",
+        "name": "digital_elevation_model_srtm",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Elevation of highest detected return relative\nto reference ellipsoid\n",
+        "gee:units": "m",
+        "name": "elev_highestreturn",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Elevation of center of lowest mode relative to reference ellipsoid\n",
+        "gee:units": "m",
+        "name": "elev_lowestmode",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Elevations potentially affected by 4bin (~60 cm) ranging error\n",
+        "name": "elevation_bias_flag",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Integrated counts in the return waveform relative to the\nmean noise level\n",
+        "name": "energy_total",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Tree cover in the year 2010, defined as canopy closure for all\nvegetation taller than 5 m in height as a percentage per\noutput grid cell\n",
+        "gee:units": "%",
+        "name": "landsat_treecover",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Percent UMD GLAD Landsat observations with classified surface water\n",
+        "name": "landsat_water_persistence",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Latitude of highest detected return",
+        "gee:units": "deg",
+        "name": "lat_highestreturn",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "GEDI 1 km EASE 2.0 grid leaf-off start day-of-year",
+        "name": "leaf_off_doy",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "GEDI 1 km EASE 2.0 grid flag",
+        "name": "leaf_off_flag",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Flag that indicates the vegetation growing cycle for leaf-on\nobservations\n",
+        "name": "leaf_on_cycle",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "GEDI 1 km EASE 2.0 grid leaf-on start day-of-year",
+        "name": "leaf_on_doy",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Longitude of highest detected return",
+        "gee:units": "deg",
+        "name": "lon_highestreturn",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Percent non-vegetated from MODIS MOD44B V6 data",
+        "gee:units": "%",
+        "name": "modis_nonvegetated",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Percent non-vegetated standard deviation from MODIS MOD44B V6 data\n",
+        "gee:units": "%",
+        "name": "modis_nonvegetated_sd",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Percent tree cover from MODIS MOD44B V6 data",
+        "gee:units": "%",
+        "name": "modis_treecover",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Percent tree cover standard deviation from MODIS MOD44B V6 data\n",
+        "gee:units": "%",
+        "name": "modis_treecover_sd",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Number of detected modes in rxwaveform",
+        "name": "num_detectedmodes",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "GEDI 1 km EASE 2.0 grid Plant Functional Type (PFT)",
+        "name": "pft_class",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Flag indicating likely invalid waveform (1=valid, 0=invalid)\n",
+        "name": "quality_flag",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "GEDI 1 km EASE 2.0 grid world continental regions",
+        "name": "region_class",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Identifier of algorithm selected as identifying the lowest\nnon-noise mode\n",
+        "name": "selected_algorithm",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Identifier of mode selected as lowest non-noise mode",
+        "name": "selected_mode",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Flag indicating status of selected_mode",
+        "name": "selected_mode_flag",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Maximum canopy cover that can be penetrated. Valid range is [0, 1].\nValues outside of this range may be present but must be ignored.\nThey represent noise and non-land surface waveforms.\n",
+        "name": "sensitivity",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "The azimuth of the sun position vector from the laser bounce point\nposition in the local ENU frame. The angle is measured from North and\nis positive towards East.\n",
+        "name": "solar_azimuth",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "The elevation of the sun position vector from the laser bounce point\nposition in the local ENU frame. The angle is measured from the\nEast-North plane and is positive Up.\n",
+        "name": "solar_elevation",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Indicates elev_lowestmode is within 300m of Digital Elevation Model (DEM)\nor Mean Sea Surface (MSS) elevation\n",
+        "name": "surface_flag",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "The focal window size used to calculate urban_proportion. Values are 3\n(3x3 pixel window size) or 5 (5x5 pixel window size).\n",
+        "gee:units": "pixel",
+        "name": "urban_focal_window_size",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "The percentage proportion of land area within a focal area\nsurrounding each shot that is urban land cover.\n",
+        "name": "urban_proportion",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Orbit number",
+        "name": "orbit_number",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Minor frame number 0-241()",
+        "name": "minor_frame_number",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Shot number within beam",
+        "name": "shot_number_within_beam",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Azimuth in radians of the unit pointing vector for the laser in the\nlocal ENU frame. The angle is measured from North and positive towards East.\n",
+        "gee:units": "rad",
+        "name": "local_beam_azimuth",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Elevation in radians of the unit pointing vector for the laser in the\nlocal ENU frame. The angle is measured from North and positive towards East.\n",
+        "gee:units": "rad",
+        "name": "local_beam_elevation",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 0%",
+        "gee:units": "m",
+        "name": "rh0",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 1%",
+        "gee:units": "m",
+        "name": "rh1",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 2%",
+        "gee:units": "m",
+        "name": "rh2",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 3%",
+        "gee:units": "m",
+        "name": "rh3",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 4%",
+        "gee:units": "m",
+        "name": "rh4",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 5%",
+        "gee:units": "m",
+        "name": "rh5",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 6%",
+        "gee:units": "m",
+        "name": "rh6",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 7%",
+        "gee:units": "m",
+        "name": "rh7",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 8%",
+        "gee:units": "m",
+        "name": "rh8",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 9%",
+        "gee:units": "m",
+        "name": "rh9",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 10%",
+        "gee:units": "m",
+        "name": "rh10",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 11%",
+        "gee:units": "m",
+        "name": "rh11",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 12%",
+        "gee:units": "m",
+        "name": "rh12",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 13%",
+        "gee:units": "m",
+        "name": "rh13",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 14%",
+        "gee:units": "m",
+        "name": "rh14",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 15%",
+        "gee:units": "m",
+        "name": "rh15",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 16%",
+        "gee:units": "m",
+        "name": "rh16",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 17%",
+        "gee:units": "m",
+        "name": "rh17",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 18%",
+        "gee:units": "m",
+        "name": "rh18",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 19%",
+        "gee:units": "m",
+        "name": "rh19",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 20%",
+        "gee:units": "m",
+        "name": "rh20",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 21%",
+        "gee:units": "m",
+        "name": "rh21",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 22%",
+        "gee:units": "m",
+        "name": "rh22",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 23%",
+        "gee:units": "m",
+        "name": "rh23",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 24%",
+        "gee:units": "m",
+        "name": "rh24",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 25%",
+        "gee:units": "m",
+        "name": "rh25",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 26%",
+        "gee:units": "m",
+        "name": "rh26",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 27%",
+        "gee:units": "m",
+        "name": "rh27",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 28%",
+        "gee:units": "m",
+        "name": "rh28",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 29%",
+        "gee:units": "m",
+        "name": "rh29",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 30%",
+        "gee:units": "m",
+        "name": "rh30",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 31%",
+        "gee:units": "m",
+        "name": "rh31",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 32%",
+        "gee:units": "m",
+        "name": "rh32",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 33%",
+        "gee:units": "m",
+        "name": "rh33",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 34%",
+        "gee:units": "m",
+        "name": "rh34",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 35%",
+        "gee:units": "m",
+        "name": "rh35",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 36%",
+        "gee:units": "m",
+        "name": "rh36",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 37%",
+        "gee:units": "m",
+        "name": "rh37",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 38%",
+        "gee:units": "m",
+        "name": "rh38",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 39%",
+        "gee:units": "m",
+        "name": "rh39",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 40%",
+        "gee:units": "m",
+        "name": "rh40",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 41%",
+        "gee:units": "m",
+        "name": "rh41",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 42%",
+        "gee:units": "m",
+        "name": "rh42",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 43%",
+        "gee:units": "m",
+        "name": "rh43",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 44%",
+        "gee:units": "m",
+        "name": "rh44",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 45%",
+        "gee:units": "m",
+        "name": "rh45",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 46%",
+        "gee:units": "m",
+        "name": "rh46",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 47%",
+        "gee:units": "m",
+        "name": "rh47",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 48%",
+        "gee:units": "m",
+        "name": "rh48",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 49%",
+        "gee:units": "m",
+        "name": "rh49",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 50%",
+        "gee:units": "m",
+        "name": "rh50",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 51%",
+        "gee:units": "m",
+        "name": "rh51",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 52%",
+        "gee:units": "m",
+        "name": "rh52",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 53%",
+        "gee:units": "m",
+        "name": "rh53",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 54%",
+        "gee:units": "m",
+        "name": "rh54",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 55%",
+        "gee:units": "m",
+        "name": "rh55",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 56%",
+        "gee:units": "m",
+        "name": "rh56",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 57%",
+        "gee:units": "m",
+        "name": "rh57",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 58%",
+        "gee:units": "m",
+        "name": "rh58",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 59%",
+        "gee:units": "m",
+        "name": "rh59",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 60%",
+        "gee:units": "m",
+        "name": "rh60",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 61%",
+        "gee:units": "m",
+        "name": "rh61",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 62%",
+        "gee:units": "m",
+        "name": "rh62",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 63%",
+        "gee:units": "m",
+        "name": "rh63",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 64%",
+        "gee:units": "m",
+        "name": "rh64",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 65%",
+        "gee:units": "m",
+        "name": "rh65",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 66%",
+        "gee:units": "m",
+        "name": "rh66",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 67%",
+        "gee:units": "m",
+        "name": "rh67",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 68%",
+        "gee:units": "m",
+        "name": "rh68",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 69%",
+        "gee:units": "m",
+        "name": "rh69",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 70%",
+        "gee:units": "m",
+        "name": "rh70",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 71%",
+        "gee:units": "m",
+        "name": "rh71",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 72%",
+        "gee:units": "m",
+        "name": "rh72",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 73%",
+        "gee:units": "m",
+        "name": "rh73",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 74%",
+        "gee:units": "m",
+        "name": "rh74",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 75%",
+        "gee:units": "m",
+        "name": "rh75",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 76%",
+        "gee:units": "m",
+        "name": "rh76",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 77%",
+        "gee:units": "m",
+        "name": "rh77",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 78%",
+        "gee:units": "m",
+        "name": "rh78",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 79%",
+        "gee:units": "m",
+        "name": "rh79",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 80%",
+        "gee:units": "m",
+        "name": "rh80",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 81%",
+        "gee:units": "m",
+        "name": "rh81",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 82%",
+        "gee:units": "m",
+        "name": "rh82",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 83%",
+        "gee:units": "m",
+        "name": "rh83",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 84%",
+        "gee:units": "m",
+        "name": "rh84",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 85%",
+        "gee:units": "m",
+        "name": "rh85",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 86%",
+        "gee:units": "m",
+        "name": "rh86",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 87%",
+        "gee:units": "m",
+        "name": "rh87",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 88%",
+        "gee:units": "m",
+        "name": "rh88",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 89%",
+        "gee:units": "m",
+        "name": "rh89",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 90%",
+        "gee:units": "m",
+        "name": "rh90",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 91%",
+        "gee:units": "m",
+        "name": "rh91",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 92%",
+        "gee:units": "m",
+        "name": "rh92",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 93%",
+        "gee:units": "m",
+        "name": "rh93",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 94%",
+        "gee:units": "m",
+        "name": "rh94",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 95%",
+        "gee:units": "m",
+        "name": "rh95",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 96%",
+        "gee:units": "m",
+        "name": "rh96",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 97%",
+        "gee:units": "m",
+        "name": "rh97",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 98%",
+        "gee:units": "m",
+        "name": "rh98",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 99%",
+        "gee:units": "m",
+        "name": "rh99",
+        "gsd": [
+          25
+        ]
+      },
+      {
+        "description": "Relative height metrics at 100%",
+        "gee:units": "m",
+        "name": "rh100",
+        "gsd": [
+          25
+        ]
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "Relative height",
+        "image_visualization": {
+          "band_vis": {
+            "bands": [
+              "rh98"
+            ],
+            "max": [
+              60
+            ],
+            "min": [
+              1
+            ],
+            "palette": [
+              "darkred",
+              "red",
+              "orange",
+              "green",
+              "darkgreen"
+            ]
+          }
+        },
+        "lookat": {
+          "lat": 2,
+          "lon": 48.5,
+          "zoom": 10
+        }
+      }
+    ],
+    "gsd": [
+      25
+    ],
+    "landsat_water_persistence": {
+      "gee:estimated_range": false,
+      "maximum": 100,
+      "minimum": 0
+    },
+    "lat_highestreturn": {
+      "gee:estimated_range": false,
+      "maximum": 55,
+      "minimum": -55
+    },
+    "leaf_off_doy": {
+      "gee:estimated_range": false,
+      "maximum": 365,
+      "minimum": 1
+    },
+    "leaf_off_flag": {
+      "gee:estimated_range": false,
+      "maximum": 1,
+      "minimum": 0
+    },
+    "leaf_on_cycle": {
+      "gee:estimated_range": false,
+      "maximum": 2,
+      "minimum": 1
+    },
+    "leaf_on_doy": {
+      "gee:estimated_range": false,
+      "maximum": 365,
+      "minimum": 1
+    },
+    "lon_highestreturn": {
+      "gee:estimated_range": false,
+      "maximum": 180,
+      "minimum": -180
+    },
+    "num_detectedmodes": {
+      "gee:estimated_range": false,
+      "maximum": 20,
+      "minimum": 0
+    },
+    "pft_class": {
+      "gee:estimated_range": false,
+      "maximum": 11,
+      "minimum": 0
+    },
+    "quality_flag": {
+      "gee:estimated_range": false,
+      "maximum": 1,
+      "minimum": 0
+    },
+    "region_class": {
+      "gee:estimated_range": false,
+      "maximum": 7,
+      "minimum": 0
+    },
+    "rh0": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh1": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh10": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh100": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh11": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh12": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh13": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh14": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh15": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh16": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh17": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh18": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh19": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh2": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh20": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh21": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh22": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh23": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh24": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh25": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh26": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh27": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh28": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh29": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh3": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh30": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh31": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh32": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh33": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh34": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh35": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh36": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh37": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh38": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh39": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh4": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh40": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh41": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh42": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh43": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh44": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh45": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh46": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh47": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh48": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh49": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh5": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh50": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh51": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh52": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh53": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh54": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh55": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh56": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh57": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh58": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh59": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh6": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh60": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh61": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh62": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh63": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh64": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh65": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh66": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh67": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh68": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh69": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh7": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh70": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh71": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh72": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh73": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh74": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh75": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh76": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh77": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh78": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh79": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh8": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh80": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh81": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh82": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh83": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh84": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh85": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh86": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh87": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh88": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh89": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh9": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh90": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh91": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh92": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh93": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh94": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh95": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh96": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh97": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh98": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "rh99": {
+      "gee:estimated_range": false,
+      "maximum": 213,
+      "minimum": -213
+    },
+    "selected_algorithm": {
+      "gee:estimated_range": false,
+      "maximum": 6,
+      "minimum": 1
+    },
+    "selected_mode": {
+      "gee:estimated_range": false,
+      "maximum": 20,
+      "minimum": 0
+    },
+    "selected_mode_flag": {
+      "gee:estimated_range": false,
+      "maximum": 1,
+      "minimum": 0
+    },
+    "sensitivity": {
+      "gee:estimated_range": false,
+      "maximum": 1,
+      "minimum": 0
+    },
+    "surface_flag": {
+      "gee:estimated_range": false,
+      "maximum": 1,
+      "minimum": 0
+    },
+    "urban_focal_window_size": {
+      "gee:estimated_range": false,
+      "maximum": 5,
+      "minimum": 3
+    },
+    "urban_proportion": {
+      "gee:estimated_range": false,
+      "maximum": 100,
+      "minimum": 0
+    }
+  },
+  "title": "GEDI L2A Raster Canopy Top Height (Version 2)",
+  "type": "Collection",
+  "version": "2",
+  "gee:status": "ready"
+}

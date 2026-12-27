@@ -1,0 +1,48 @@
+{
+  "description": "Datasets from [Airbus](https://www.airbus.com/en/products-services/space/earth-observation/optical-and-radar-satellites).\n",
+  "id": "AIRBUS",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/AIRBUS/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/AIRBUS/AIRBUS_SPOT_2_4_5_BRAZIL_2007_2009_MS_NC_V1.json",
+      "rel": "child",
+      "title": "AIRBUS_SPOT_2_4_5_BRAZIL_2007_2009_MS_NC_V1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/AIRBUS/AIRBUS_SPOT_2_4_5_BRAZIL_2007_2009_MS_V1.json",
+      "rel": "child",
+      "title": "AIRBUS_SPOT_2_4_5_BRAZIL_2007_2009_MS_V1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/AIRBUS/AIRBUS_SPOT_2_4_5_BRAZIL_2007_2009_PAN_V1.json",
+      "rel": "child",
+      "title": "AIRBUS_SPOT_2_4_5_BRAZIL_2007_2009_PAN_V1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/AIRBUS/AIRBUS_SPOT_2_4_5_BRAZIL_2007_2009_PMS_NC_V1.json",
+      "rel": "child",
+      "title": "AIRBUS_SPOT_2_4_5_BRAZIL_2007_2009_PMS_NC_V1",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "AIRBUS",
+  "type": "Catalog"
+}

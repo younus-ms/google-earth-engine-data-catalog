@@ -1,0 +1,48 @@
+{
+  "description": "[Planet](https://www.planet.com/) provides daily satellite data that helps\nbusinesses, governments, researchers, and journalists understand the\nphysical world and take action.\n\nThrough [Norway's International Climate and Forest Initiative (NICFI)](https://www.norad.no/en/front/thematic-areas/climate-change-and-environment/norways-international-climate-and-forest-initiative-nicfi/),\nusers can now access Planet\u2019s high-resolution, analysis-ready mosaics of\nthe world\u2019s tropics in order to help reduce and reverse the loss of\ntropical forests, combat climate change, conserve biodiversity, and\nfacilitate sustainable development for non commercial uses.\n",
+  "gee:publisher": {
+    "contactDisplay": "support@planet.com",
+    "contactLink": "",
+    "link": "https://planet.com/nicfi",
+    "type": "PUBLISHER"
+  },
+  "id": "planet-nicfi",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/planet-nicfi/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/planet-nicfi/projects_planet-nicfi_assets_basemaps_africa.json",
+      "rel": "child",
+      "title": "projects_planet-nicfi_assets_basemaps_africa",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/planet-nicfi/projects_planet-nicfi_assets_basemaps_americas.json",
+      "rel": "child",
+      "title": "projects_planet-nicfi_assets_basemaps_americas",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/planet-nicfi/projects_planet-nicfi_assets_basemaps_asia.json",
+      "rel": "child",
+      "title": "projects_planet-nicfi_assets_basemaps_asia",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "Planet",
+  "type": "Catalog"
+}

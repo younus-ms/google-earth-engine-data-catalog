@@ -1,0 +1,30 @@
+{
+  "description": "The [FORest Monitoring for Action (FORMA)] dataset from\n[Global Forest Watch (GFW)](https://www.globalforestwatch.org).\n",
+  "id": "FORMA",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/FORMA/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/FORMA/FORMA_FORMA_500m.json",
+      "rel": "child",
+      "title": "FORMA_FORMA_500m",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "FORMA",
+  "type": "Catalog"
+}

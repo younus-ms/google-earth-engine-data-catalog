@@ -1,0 +1,179 @@
+{
+  "description": "This dataset contains estimates of the number of persons per\n30 arc-second grid cell consistent with national censuses and population\nregisters. There is one image for each modeled year.\n\n[General Documentation](https://sedac.ciesin.columbia.edu/data/set/gpw-v4-population-count-rev11/docs)\n\nNote: Because this collection has a pyramid policy of MEAN, zooming out\nresults in information loss. Calculations need to be performed at native\nresolution.\n\nThe Gridded Population of World Version 4 (GPWv4), Revision 11 models the distribution\nof global human population for the years 2000, 2005, 2010, 2015, and 2020\non 30 arc-second (approximately 1 km) grid cells. Population is distributed\nto cells using proportional allocation of population from census and\nadministrative units. Population input data are collected at the most\ndetailed spatial resolution available from the results of the 2010 round of\ncensuses, which occurred between 2005 and 2014. The input data are\nextrapolated to produce population estimates for each modeled year.\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -90,
+          180,
+          90
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2000-01-01T00:00:00Z",
+          "2020-01-01T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "population"
+  ],
+  "gee:interval": {
+    "interval": 5,
+    "type": "cadence",
+    "unit": "year"
+  },
+  "gee:provider_ids": [
+    "C1597158029-SEDAC"
+  ],
+  "gee:terms_of_use": "[CC-BY-4.0](https://spdx.org/licenses/CC-BY-4.0.html)",
+  "gee:type": "image_collection",
+  "gee:user_uploaded": true,
+  "id": "CIESIN/GPWv411/GPW_Population_Count",
+  "keywords": [
+    "ciesin",
+    "gpw",
+    "nasa",
+    "population"
+  ],
+  "license": "CC-BY-4.0",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CIESIN/CIESIN_GPWv411_GPW_Population_Count.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CIESIN/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/CIESIN/CIESIN_GPWv411_GPW_Population_Count",
+      "rel": "related",
+      "title": "Run the example for CIESIN/GPWv411/GPW_Population_Count in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/CIESIN/CIESIN_GPWv411_GPW_Population_Count_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/CIESIN_GPWv411_GPW_Population_Count#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "href": "https://spdx.org/licenses/CC-BY-4.0.html",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "href": "https://doi.org/10.7927/H4JW8BX5",
+      "rel": "cite-as"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CIESIN/CIESIN_GPWv411_GPW_Population_Count.json",
+      "rel": "latest-version",
+      "title": "CIESIN/GPWv411/GPW_Population_Count",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CIESIN/CIESIN_GPWv4_population-count.json",
+      "rel": "predecessor-version",
+      "title": "CIESIN/GPWv4/population-count",
+      "type": "application/json"
+    }
+  ],
+  "providers": [
+    {
+      "name": "NASA SEDAC at the Center for International Earth Science Information Network",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://doi.org/10.7927/H4JW8BX5"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/CIESIN_GPWv411_GPW_Population_Count"
+    }
+  ],
+  "sci:citation": "Center for International Earth Science Information Network - CIESIN -\nColumbia University. 2018. Gridded Population of the World, Version 4\n(GPWv4): Population Count, Revision 11. Palisades, NY: NASA Socioeconomic Data and\nApplications Center (SEDAC). [https://doi.org/10.7927/H4JW8BX5](https://doi.org/10.7927/H4JW8BX5).\nAccessed DAY MONTH YEAR.\n",
+  "sci:doi": "10.7927/H4JW8BX5",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "eo:bands": [
+      {
+        "description": "The estimated number of persons per 30 arc-second grid cell.",
+        "name": "population_count",
+        "gsd": [
+          927.67
+        ]
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "Population Count",
+        "image_visualization": {
+          "band_vis": {
+            "bands": [
+              "population_count"
+            ],
+            "max": [
+              1000
+            ],
+            "min": [
+              0
+            ],
+            "palette": [
+              "ffffe7",
+              "86a192",
+              "509791",
+              "307296",
+              "2c4484",
+              "000066"
+            ]
+          }
+        },
+        "lookat": {
+          "lat": 19.81,
+          "lon": 79.1,
+          "zoom": 3
+        }
+      }
+    ],
+    "gsd": [
+      927.67
+    ],
+    "population_count": {
+      "gee:estimated_range": true,
+      "maximum": 627597,
+      "minimum": 0
+    }
+  },
+  "title": "GPWv411: Population Count (Gridded Population of the World Version 4.11)",
+  "type": "Collection",
+  "version": "4.11",
+  "gee:status": "ready"
+}

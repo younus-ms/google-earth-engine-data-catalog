@@ -1,0 +1,54 @@
+{
+  "description": "Datasets from\n[Idaho Established Program to Stimulate Competitive Research (EPSCoR)](https://www.idahoepscor.org/).\n",
+  "id": "IDAHO_EPSCOR",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/IDAHO_EPSCOR/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/IDAHO_EPSCOR/IDAHO_EPSCOR_GRIDMET.json",
+      "rel": "child",
+      "title": "IDAHO_EPSCOR_GRIDMET",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/IDAHO_EPSCOR/IDAHO_EPSCOR_MACAv2_METDATA.json",
+      "rel": "child",
+      "title": "IDAHO_EPSCOR_MACAv2_METDATA",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/IDAHO_EPSCOR/IDAHO_EPSCOR_MACAv2_METDATA_MONTHLY.json",
+      "rel": "child",
+      "title": "IDAHO_EPSCOR_MACAv2_METDATA_MONTHLY",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/IDAHO_EPSCOR/IDAHO_EPSCOR_PDSI.json",
+      "rel": "child",
+      "title": "IDAHO_EPSCOR_PDSI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/IDAHO_EPSCOR/IDAHO_EPSCOR_TERRACLIMATE.json",
+      "rel": "child",
+      "title": "IDAHO_EPSCOR_TERRACLIMATE",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "IDAHO_EPSCOR",
+  "type": "Catalog"
+}

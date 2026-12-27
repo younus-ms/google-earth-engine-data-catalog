@@ -1,0 +1,418 @@
+{
+  "description": "The NASA/NOAA NOAA-21 (JPSS-2) Visible Infrared Imaging Radiometer Suite\n(VIIRS) Bidirectional Reflectance Distribution Function (BRDF) and Albedo\n(BRDF/Albedo) Version 2 product provides albedo estimates at 1000 meter (1 km)\nresolution. The VJ243MA3 product is produced daily using 16 days of VIIRS\ndata and is weighted temporally to the ninth day. It provides both\ndirectional hemispherical reflectance (black-sky albedo) at local solar noon\nand bihemispherical reflectance (white-sky albedo) for the nine VIIRS\nmoderate resolution bands (M1-M5, M7-M8, M10-M11) and three broadbands\n(vis, nir, and shortwave). The VJ243 data products are designed to promote\nthe continuity of NASA's Moderate Resolution Imaging Spectroradiometer\n(MODIS) BRDF/Albedo data product suite.\n\nThe VJ243 algorithm uses the RossThick/Li-Sparse-Reciprocal (RTLSR)\nsemi-empirical kernel-driven BRDF model to reconstruct surface anisotropic\neffects, computing integrated black-sky albedo (BSA) at local solar noon and\nwhite-sky albedo (WSA) (VJ243MA3). Researchers can use the BRDF model\nparameters with a simple polynomial, to obtain black-sky albedo at any solar\nillumination angle. Likewise, both the BSA and WSA Science Dataset (SDS)\nlayers can be used with a simple polynomial, to manually estimate\ninstantaneous actual albedo (blue-sky albedo). Additional details regarding\nthe methodology are available in the Algorithm Theoretical Basis Document\n(ATBD).\n\nDocumentation:\n\n* [User's Guide](https://www.umb.edu/spectralmass/viirs-user-guides-c1-and-c2/vnp43ia3-and-vnp43ma3-albedo-products/)\n\n* [Algorithm Theoretical Basis Document (ATBD)](https://lpdaac.usgs.gov/documents/194/VNP43_ATBD_V1.pdf)\n\n* [General Documentation](https://ladsweb.modaps.eosdis.nasa.gov/missions-and-measurements/products/VJ243MA3/)\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -90,
+          180,
+          90
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2023-02-07T00:00:00Z",
+          "2026-12-17T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "satellite-imagery"
+  ],
+  "gee:interval": {
+    "interval": 1,
+    "type": "cadence",
+    "unit": "day"
+  },
+  "gee:provider_ids": [
+    "C2843638860-LPCLOUD"
+  ],
+  "gee:terms_of_use": "LP DAAC NASA data are freely accessible; however, when an author\npublishes these data or works based on the data, it is requested that the\nauthor cite the datasets within the text of the publication and include a\nreference to them in the reference list.\n",
+  "gee:type": "image_collection",
+  "id": "NASA/VIIRS/002/VJ243MA3",
+  "keywords": [
+    "albedo",
+    "brdf",
+    "land",
+    "nasa",
+    "noaa",
+    "satellite-imagery",
+    "surface",
+    "viirs"
+  ],
+  "license": "proprietary",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NASA/NASA_VIIRS_002_VJ243MA3.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NASA/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/NASA/NASA_VIIRS_002_VJ243MA3",
+      "rel": "related",
+      "title": "Run the example for NASA/VIIRS/002/VJ243MA3 in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/NASA/NASA_VIIRS_002_VJ243MA3_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VJ243MA3#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "href": "https://doi.org/10.5067/VIIRS/VJ243MA3.002",
+      "rel": "cite-as"
+    }
+  ],
+  "providers": [
+    {
+      "name": "NASA LP DAAC at the USGS EROS Center",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://doi.org/10.5067/VIIRS/VJ243MA3.002"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_VIIRS_002_VJ243MA3"
+    }
+  ],
+  "sci:citation": "Schaaf, C., Z. Wang, A. Erb, I. Paynter. VIIRS/NOAA-21 BRDF/Albedo Daily L3\nGlobal 1km SIN Grid V002. 2024, distributed by NASA EOSDIS Land Processes\nDistributed Active Archive Center,\n[10.5067/VIIRS/VJ243MA3.002](https://doi.org/10.5067/VIIRS/VJ243MA3.002).\n",
+  "sci:doi": "10.5067/VIIRS/VJ243MA3.002",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "eo:bands": [
+      {
+        "description": "BRDF/Albedo mandatory quality for band M1:\n\n* 0: full BRDF inversions\n* 1: magnitude BRDF inversions\n",
+        "name": "BRDF_Albedo_Band_Mandatory_Quality_M1",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "BRDF/Albedo mandatory quality for band M2:\n\n* 0: full BRDF inversions\n* 1: magnitude BRDF inversions\n",
+        "name": "BRDF_Albedo_Band_Mandatory_Quality_M2",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "BRDF/Albedo mandatory quality for band M3:\n\n* 0: full BRDF inversions\n* 1: magnitude BRDF inversions\n",
+        "name": "BRDF_Albedo_Band_Mandatory_Quality_M3",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "BRDF/Albedo mandatory quality for band M4:\n\n* 0: full BRDF inversions\n* 1: magnitude BRDF inversions\n",
+        "name": "BRDF_Albedo_Band_Mandatory_Quality_M4",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "BRDF/Albedo mandatory quality for band M5:\n\n* 0: full BRDF inversions\n* 1: magnitude BRDF inversions\n",
+        "name": "BRDF_Albedo_Band_Mandatory_Quality_M5",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "BRDF/Albedo mandatory quality for band M7:\n\n* 0: full BRDF inversions\n* 1: magnitude BRDF inversions\n",
+        "name": "BRDF_Albedo_Band_Mandatory_Quality_M7",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "BRDF/Albedo mandatory quality for band M8:\n\n* 0: full BRDF inversions\n* 1: magnitude BRDF inversions\n",
+        "name": "BRDF_Albedo_Band_Mandatory_Quality_M8",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "BRDF/Albedo mandatory quality for band M10:\n\n* 0: full BRDF inversions\n* 1: magnitude BRDF inversions\n",
+        "name": "BRDF_Albedo_Band_Mandatory_Quality_M10",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "BRDF/Albedo mandatory quality for band M11:\n\n* 0: full BRDF inversions\n* 1: magnitude BRDF inversions\n",
+        "name": "BRDF_Albedo_Band_Mandatory_Quality_M11",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "BRDF/Albedo mandatory quality for band Vis:\n\n* 0: full BRDF inversions\n* 1: magnitude BRDF inversions\n",
+        "name": "BRDF_Albedo_Band_Mandatory_Quality_Vis",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "BRDF/Albedo mandatory quality for band NIR:\n\n* 0: full BRDF inversions\n* 1: magnitude BRDF inversions\n",
+        "name": "BRDF_Albedo_Band_Mandatory_Quality_NIR",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "BRDF/Albedo mandatory quality for band Shortwave:\n\n* 0: full BRDF inversions\n* 1: magnitude BRDF inversions\n",
+        "name": "BRDF_Albedo_Band_Mandatory_Quality_Shortwave",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Black-sky albedo at local solar noon for band M1",
+        "name": "Albedo_BSA_M1",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Black-sky albedo at local solar noon for band M2",
+        "name": "Albedo_BSA_M2",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Black-sky albedo at local solar noon for band M3",
+        "name": "Albedo_BSA_M3",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Black-sky albedo at local solar noon for band M4",
+        "name": "Albedo_BSA_M4",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Black-sky albedo at local solar noon for band M5",
+        "name": "Albedo_BSA_M5",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Black-sky albedo at local solar noon for band M7",
+        "name": "Albedo_BSA_M7",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Black-sky albedo at local solar noon for band M8",
+        "name": "Albedo_BSA_M8",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Black-sky albedo at local solar noon for band M10",
+        "name": "Albedo_BSA_M10",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Black-sky albedo at local solar noon for band M11",
+        "name": "Albedo_BSA_M11",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Black-sky albedo at local solar noon for band Vis",
+        "name": "Albedo_BSA_Vis",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Black-sky albedo at local solar noon for band NIR",
+        "name": "Albedo_BSA_NIR",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Black-sky albedo at local solar noon for band Shortwave",
+        "name": "Albedo_BSA_Shortwave",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "White-sky albedo at local solar noon for band M1",
+        "name": "Albedo_WSA_M1",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "White-sky albedo at local solar noon for band M2",
+        "name": "Albedo_WSA_M2",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "White-sky albedo at local solar noon for band M3",
+        "name": "Albedo_WSA_M3",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "White-sky albedo at local solar noon for band M4",
+        "name": "Albedo_WSA_M4",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "White-sky albedo at local solar noon for band M5",
+        "name": "Albedo_WSA_M5",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "White-sky albedo at local solar noon for band M7",
+        "name": "Albedo_WSA_M7",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "White-sky albedo at local solar noon for band M8",
+        "name": "Albedo_WSA_M8",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "White-sky albedo at local solar noon for band M10",
+        "name": "Albedo_WSA_M10",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "White-sky albedo at local solar noon for band M11",
+        "name": "Albedo_WSA_M11",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "White-sky albedo at local solar noon for band Vis",
+        "name": "Albedo_WSA_Vis",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "White-sky albedo at local solar noon for band NIR",
+        "name": "Albedo_WSA_NIR",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "White-sky albedo at local solar noon for band Shortwave",
+        "name": "Albedo_WSA_Shortwave",
+        "gsd": [
+          1000
+        ]
+      }
+    ],
+    "gee:schema": [
+      {
+        "description": "The number of source tiles that were mosaicked to create this image.\n",
+        "name": "num_tiles",
+        "type": "INT"
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "Black-Sky Albedo (Shortwave Broadband)",
+        "image_visualization": {
+          "band_vis": {
+            "bands": [
+              "Albedo_BSA_Shortwave"
+            ],
+            "max": [
+              0.3
+            ],
+            "min": [
+              0
+            ],
+            "palette": [
+              "440154",
+              "414487",
+              "2a788e",
+              "22a884",
+              "7ad151",
+              "fde725"
+            ]
+          }
+        },
+        "lookat": {
+          "lat": 38,
+          "lon": -98,
+          "zoom": 4
+        }
+      }
+    ],
+    "gsd": [
+      1000
+    ],
+    "instruments": [
+      "VIIRS"
+    ],
+    "platform": [
+      "NOAA-21"
+    ]
+  },
+  "title": "VJ243MA3: BRDF/Albedo Daily L3 Global 1km SIN Grid",
+  "type": "Collection",
+  "version": "002",
+  "gee:status": "ready"
+}

@@ -1,0 +1,150 @@
+{
+  "description": "[United States Census Bureau](https://www.census.gov)\n[Topologically Integrated Geographic Encoding and\nReferencing (TIGER)](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html)\ndatasets.\n",
+  "id": "TIGER",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TIGER/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TIGER/TIGER_2010_BG.json",
+      "rel": "child",
+      "title": "TIGER_2010_BG",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TIGER/TIGER_2010_Blocks.json",
+      "rel": "child",
+      "title": "TIGER_2010_Blocks",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TIGER/TIGER_2010_Tracts_DP1.json",
+      "rel": "child",
+      "title": "TIGER_2010_Tracts_DP1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TIGER/TIGER_2010_ZCTA5.json",
+      "rel": "child",
+      "title": "TIGER_2010_ZCTA5",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TIGER/TIGER_2016_Counties.json",
+      "rel": "child",
+      "title": "TIGER_2016_Counties",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TIGER/TIGER_2016_Roads.json",
+      "rel": "child",
+      "title": "TIGER_2016_Roads",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TIGER/TIGER_2016_States.json",
+      "rel": "child",
+      "title": "TIGER_2016_States",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TIGER/TIGER_2018_Counties.json",
+      "rel": "child",
+      "title": "TIGER_2018_Counties",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TIGER/TIGER_2018_States.json",
+      "rel": "child",
+      "title": "TIGER_2018_States",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TIGER/TIGER_2020_BG.json",
+      "rel": "child",
+      "title": "TIGER_2020_BG",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TIGER/TIGER_2020_TABBLOCK20.json",
+      "rel": "child",
+      "title": "TIGER_2020_TABBLOCK20",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TIGER/TIGER_2020_TRACT.json",
+      "rel": "child",
+      "title": "TIGER_2020_TRACT",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TIGER/TIGER_2020_Tracts_DHC.json",
+      "rel": "child",
+      "title": "TIGER_2020_Tracts_DHC",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TIGER/TIGER_2020_ZCTA5.json",
+      "rel": "child",
+      "title": "TIGER_2020_ZCTA5",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TIGER/TIGER_2026_BG.json",
+      "rel": "child",
+      "title": "TIGER_2026_BG",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TIGER/TIGER_2026_Counties.json",
+      "rel": "child",
+      "title": "TIGER_2026_Counties",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TIGER/TIGER_2026_Roads.json",
+      "rel": "child",
+      "title": "TIGER_2026_Roads",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TIGER/TIGER_2026_States.json",
+      "rel": "child",
+      "title": "TIGER_2026_States",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TIGER/TIGER_2026_TABBLOCK20.json",
+      "rel": "child",
+      "title": "TIGER_2026_TABBLOCK20",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TIGER/TIGER_2026_TRACT.json",
+      "rel": "child",
+      "title": "TIGER_2026_TRACT",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TIGER/TIGER_2026_ZCTA5.json",
+      "rel": "child",
+      "title": "TIGER_2026_ZCTA5",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "TIGER",
+  "type": "Catalog"
+}

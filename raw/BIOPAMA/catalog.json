@@ -1,0 +1,36 @@
+{
+  "description": "Oil palm map from the [Biopama programme](https://biopama.org/).\n",
+  "id": "BIOPAMA",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/BIOPAMA/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/BIOPAMA/BIOPAMA_GlobalOilPalm_v1.json",
+      "rel": "child",
+      "title": "BIOPAMA_GlobalOilPalm_v1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/BIOPAMA/BIOPAMA_GlobalOilPalm_v1_2.json",
+      "rel": "child",
+      "title": "BIOPAMA_GlobalOilPalm_v1_2",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "BIOPAMA",
+  "type": "Catalog"
+}

@@ -1,0 +1,1301 @@
+{
+  "description": "Aqueduct 4.0 is the latest iteration of WRI's water risk framework designed\nto translate complex hydrological data into intuitive indicators of water\nrelated risk. This dataset has curated 13 water risk indicators for\nquantity, quality and reputational concerns into a comprehensive framework.\nFor 5 of the 13 indicators, a global hydrological model called PCR-GLOBWB 2\nhas been used to generate novel datasets on sub-basic water supply.\nThe PCR-GLOBWB 2 model is also used to project future sub-basin water\nconditions using CMIP6 climate forcings. The projections center around\nthree periods (2030, 2050, and 2080) under three future scenarios\n(business-as-usual SSP 3 RCP 7.0, optimistic SSP 1 RCP 2.6, and\npessimistic SSP 5 RCP 8.5).\n\nThe water risk indicators have been aggregated by category (quantity,\nquality, reputational, and overall) into composite risk scores using\nsector-specific weighting schemes. In addition, select sub-basin scores have\nbeen aggregated into country and provincial administrative boundaries using\na weighted average approach, where sub-basins with more demand have a higher\ninfluence over the final administrative score.\n\nThe WRI Aqueduct baseline annual dataset provides a comprehensive overview\nof water-related risks on an annual basis which includes indicators such as\nbaseline water stress, baseline water depletion and interannual variability.\nThis annual data is essential for understanding long-term trends in water\nrisk, assessing the cumulative impacts of human activities on water\nresources, and developing long-term water management strategies.\n\nThis [technical note](https://www.wri.org/research/aqueduct-40-updated-decision-relevant-global-water-risk-indicators)\nexplains in detail the framework, methodology, and data used\nin developing Aqueduct Floods.\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -90,
+          180,
+          90
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2010-01-01T00:00:00Z",
+          "2080-12-31T23:59:59Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "surface-ground-water"
+  ],
+  "gee:terms_of_use": "The WRI datasets are available without restriction\non use or distribution. WRI does request that the\nuser give proper attribution and identify WRI, where applicable,\nas the source of the data. For more information check\n[WRI's open data commitment](https://www.wri.org/data/open-data-commitment),\n",
+  "gee:type": "table",
+  "id": "WRI/Aqueduct_Water_Risk/V4/baseline_annual",
+  "keywords": [
+    "aqueduct",
+    "flood",
+    "monitoring",
+    "surface-ground-water",
+    "table",
+    "wri"
+  ],
+  "license": "proprietary",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WRI/WRI_Aqueduct_Water_Risk_V4_baseline_annual.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WRI/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/WRI/WRI_Aqueduct_Water_Risk_V4_baseline_annual",
+      "rel": "related",
+      "title": "Run the example for WRI/Aqueduct_Water_Risk/V4/baseline_annual in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/WRI/WRI_Aqueduct_Water_Risk_V4_baseline_annual_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/WRI_Aqueduct_Water_Risk_V4_baseline_annual#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/WRI/WRI_Aqueduct_Water_Risk_V4_baseline_annual_FeatureView",
+      "rel": "related",
+      "title": "Run the example for WRI/Aqueduct_Water_Risk/V4/baseline_annual in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://www.wri.org/data/aqueduct-global-maps-40-data",
+      "rel": "source"
+    }
+  ],
+  "providers": [
+    {
+      "name": "World Resources Institute",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://www.wri.org/data/aqueduct-global-maps-40-data"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/WRI_Aqueduct_Water_Risk_V4_baseline_annual"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "gee:feature_view_ingestion_params": {
+      "max_features_per_tile": 6000,
+      "prerender_tiles": true,
+      "thinning_ranking": [
+        "aq30_id DESC"
+      ],
+      "thinning_strategy": "GLOBALLY_CONSISTENT",
+      "z_order_ranking": [
+        "aq30_id ASC"
+      ]
+    },
+    "gee:schema": [
+      {
+        "description": "Unique identifier in numeric format",
+        "name": "aq30_id",
+        "type": "INT"
+      },
+      {
+        "description": "Identifier for groundwater aquifers based on WHYMAP",
+        "name": "aqid",
+        "type": "INT"
+      },
+      {
+        "description": "Area of the geometry in km2 (union of sub-basin, province and\ngroundwater aquifer)\n",
+        "name": "area_km2",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "ISO A3 country code based on [GADM](https://gadm.org/data.html)",
+        "name": "gid_0",
+        "type": "STRING"
+      },
+      {
+        "description": "Identifier for sub-national units based on the [GADM](https://gadm.org/data.html)\ndataset. It contains the ISO A3 country code, followed by numeric values\nseparated by underscores for each sub-national unit.\n",
+        "name": "gid_1",
+        "type": "STRING"
+      },
+      {
+        "description": "National or political entity name based on [GADM](https://gadm.org/data.html)",
+        "name": "name_0",
+        "type": "STRING"
+      },
+      {
+        "description": "Sub-national or political entity name based on [GADM](https://gadm.org/data.html)",
+        "name": "name_1",
+        "type": "STRING"
+      },
+      {
+        "description": "Six digit Pfafstetter code for the [hydrological basin](https://hydrosheds.org/page/hydrobasins)",
+        "name": "pfaf_id",
+        "type": "INT"
+      },
+      {
+        "description": "Unique string for each geometry. Geometries are the union of\nhydrological basins, provinces and groundwater aquifers. The string_id\nis a combination of pfaf_id-gid_1-aqid. See the description of those\ncolumns.\n",
+        "name": "string_id",
+        "type": "STRING"
+      },
+      {
+        "description": "Baseline water stress category",
+        "name": "bws_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Baseline water stress label",
+        "name": "bws_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Baseline water stress raw value",
+        "name": "bws_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water stress score",
+        "name": "bws_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water depletion category",
+        "name": "bwd_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Baseline water depletion label",
+        "name": "bwd_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Baseline water depletion raw value",
+        "name": "bwd_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Baseline water depletion score",
+        "name": "bwd_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Interannual variability category",
+        "name": "iav_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Interannual variability label",
+        "name": "iav_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Interannual variability raw value",
+        "name": "iav_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Interannual variability score",
+        "name": "iav_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Seasonal variability category",
+        "name": "sev_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Seasonal variability label",
+        "name": "sev_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Seasonal variability raw value",
+        "name": "sev_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Seasonal variability score",
+        "name": "sev_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Groundwater table decline category",
+        "name": "gtd_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Groundwater table decline label",
+        "name": "gtd_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Groundwater table decline raw value",
+        "name": "gtd_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Groundwater table decline score",
+        "name": "gtd_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Riverine flood risk category",
+        "name": "rfr_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Riverine flood risk label",
+        "name": "rfr_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Riverine flood risk raw value",
+        "name": "rfr_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Riverine flood risk score",
+        "name": "rfr_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Coastal flood risk category",
+        "name": "cfr_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Coastal flood risk label",
+        "name": "cfr_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Coastal flood risk raw value",
+        "name": "cfr_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Coastal flood risk score",
+        "name": "cfr_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Drought risk category",
+        "name": "drr_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Drought risk label",
+        "name": "drr_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Drought risk raw value",
+        "name": "drr_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Drought risk score",
+        "name": "drr_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Untreated connected wastewater category",
+        "name": "ucw_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Untreated connected wastewater label",
+        "name": "ucw_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Untreated connected wastewater raw value",
+        "name": "ucw_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Untreated connected wastewater score",
+        "name": "ucw_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Unimproved/no drinking water category",
+        "name": "udw_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Unimproved/no drinking water label",
+        "name": "udw_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Unimproved/no drinking water raw value",
+        "name": "udw_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Unimproved/no drinking water score",
+        "name": "udw_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Unimproved/no sanitation category",
+        "name": "usa_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Unimproved/no sanitation label",
+        "name": "usa_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Unimproved/no sanitation raw value",
+        "name": "usa_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Unimproved/no sanitation score",
+        "name": "usa_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Coastal eutrophication potential category",
+        "name": "cep_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Coastal eutrophication potential label",
+        "name": "cep_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Coastal eutrophication potential raw value",
+        "name": "cep_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Coastal eutrophication potential score",
+        "name": "cep_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Peak RepRisk country ESG risk index category",
+        "name": "rri_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Peak RepRisk country ESG risk index label",
+        "name": "rri_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Peak RepRisk country ESG risk index raw value",
+        "name": "rri_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Peak RepRisk country ESG risk index score",
+        "name": "rri_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Default weighting scheme is used to aggregate the category for the physical risk quantity group",
+        "name": "w_awr_def_qan_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Default weighting scheme is used to aggregate the label for the physical risk quantity group",
+        "name": "w_awr_def_qan_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Default weighting scheme is used to aggregate the raw value for the physical risk quantity group",
+        "name": "w_awr_def_qan_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Default weighting scheme is used to aggregate the score for the physical risk quantity group",
+        "name": "w_awr_def_qan_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Default weighting scheme is used to aggregate the category for the physical risk quality group",
+        "name": "w_awr_def_qal_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Default weighting scheme is used to aggregate the label for the physical risk quality group",
+        "name": "w_awr_def_qal_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Default weighting scheme is used to aggregate the raw value for the physical risk quality group",
+        "name": "w_awr_def_qal_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Default weighting scheme is used to aggregate the score for the physical risk quality group",
+        "name": "w_awr_def_qal_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Default weighting scheme is used to aggregate the category for the regulatory and reputational risk group",
+        "name": "w_awr_def_rrr_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Default weighting scheme is used to aggregate the label for the regulatory and reputational risk group",
+        "name": "w_awr_def_rrr_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Default weighting scheme is used to aggregate the raw value for the regulatory and reputational risk group",
+        "name": "w_awr_def_rrr_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Default weighting scheme is used to aggregate the score for the regulatory and reputational risk group",
+        "name": "w_awr_def_rrr_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Default weighting scheme is used to aggregate the category for the total, overall water risk group",
+        "name": "w_awr_def_tot_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Default weighting scheme is used to aggregate the label for the total, overall water risk group",
+        "name": "w_awr_def_tot_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Default weighting scheme is used to aggregate the raw value for the total, overall water risk group",
+        "name": "w_awr_def_tot_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Default weighting scheme is used to aggregate the score for the total, overall water risk group",
+        "name": "w_awr_def_tot_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Agriculture weighting scheme is used to aggregate the category for the physical risk quantity group",
+        "name": "w_awr_agr_qan_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Agriculture weighting scheme is used to aggregate the label for the physical risk quantity group",
+        "name": "w_awr_agr_qan_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Agriculture weighting scheme is used to aggregate the raw value for the physical risk quantity group",
+        "name": "w_awr_agr_qan_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Agriculture weighting scheme is used to aggregate the score for the physical risk quantity group",
+        "name": "w_awr_agr_qan_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Agriculture weighting scheme is used to aggregate the category for the physical risk quality group",
+        "name": "w_awr_agr_qal_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Agriculture weighting scheme is used to aggregate the label for the physical risk quality group",
+        "name": "w_awr_agr_qal_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Agriculture weighting scheme is used to aggregate the raw value for the physical risk quality group",
+        "name": "w_awr_agr_qal_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Agriculture weighting scheme is used to aggregate the score for the physical risk quality group",
+        "name": "w_awr_agr_qal_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Agriculture weighting scheme is used to aggregate the category for the regulatory and reputational risk group",
+        "name": "w_awr_agr_rrr_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Agriculture weighting scheme is used to aggregate the label for the regulatory and reputational risk group",
+        "name": "w_awr_agr_rrr_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Agriculture weighting scheme is used to aggregate the raw value for the regulatory and reputational risk group",
+        "name": "w_awr_agr_rrr_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Agriculture weighting scheme is used to aggregate the score for the regulatory and reputational risk group",
+        "name": "w_awr_agr_rrr_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Agriculture weighting scheme is used to aggregate the category for the total, overall water risk group",
+        "name": "w_awr_agr_tot_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Agriculture weighting scheme is used to aggregate the label for the total, overall water risk group",
+        "name": "w_awr_agr_tot_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Agriculture weighting scheme is used to aggregate the raw value for the total, overall water risk group",
+        "name": "w_awr_agr_tot_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Agriculture weighting scheme is used to aggregate the score for the total, overall water risk group",
+        "name": "w_awr_agr_tot_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Chemicals weighting scheme is used to aggregate the category for the physical risk quantity group",
+        "name": "w_awr_che_qan_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Chemicals weighting scheme is used to aggregate the label for the physical risk quantity group",
+        "name": "w_awr_che_qan_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Chemicals weighting scheme is used to aggregate the raw value for the physical risk quantity group",
+        "name": "w_awr_che_qan_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Chemicals weighting scheme is used to aggregate the score for the physical risk quantity group",
+        "name": "w_awr_che_qan_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Chemicals weighting scheme is used to aggregate the category for the physical risk quality group",
+        "name": "w_awr_che_qal_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Chemicals weighting scheme is used to aggregate the label for the physical risk quality group",
+        "name": "w_awr_che_qal_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Chemicals weighting scheme is used to aggregate the raw value for the physical risk quality group",
+        "name": "w_awr_che_qal_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Chemicals weighting scheme is used to aggregate the score for the physical risk quality group",
+        "name": "w_awr_che_qal_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Chemicals weighting scheme is used to aggregate the category for the regulatory and reputational risk group",
+        "name": "w_awr_che_rrr_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Chemicals weighting scheme is used to aggregate the label for the regulatory and reputational risk group",
+        "name": "w_awr_che_rrr_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Chemicals weighting scheme is used to aggregate the raw value for the regulatory and reputational risk group",
+        "name": "w_awr_che_rrr_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Chemicals weighting scheme is used to aggregate the score for the regulatory and reputational risk group",
+        "name": "w_awr_che_rrr_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Chemicals weighting scheme is used to aggregate the category for the total, overall water risk group",
+        "name": "w_awr_che_tot_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Chemicals weighting scheme is used to aggregate the label for the total, overall water risk group",
+        "name": "w_awr_che_tot_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Chemicals weighting scheme is used to aggregate the raw value for the total, overall water risk group",
+        "name": "w_awr_che_tot_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Chemicals weighting scheme is used to aggregate the score for the total, overall water risk group",
+        "name": "w_awr_che_tot_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Construction materials weighting scheme is used to aggregate the category for the physical risk quantity group",
+        "name": "w_awr_con_qan_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Construction materials weighting scheme is used to aggregate the label for the physical risk quantity group",
+        "name": "w_awr_con_qan_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Construction materials weighting scheme is used to aggregate the raw value for the physical risk quantity group",
+        "name": "w_awr_con_qan_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Construction materials weighting scheme is used to aggregate the score for the physical risk quantity group",
+        "name": "w_awr_con_qan_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Construction materials weighting scheme is used to aggregate the category for the physical risk quality group",
+        "name": "w_awr_con_qal_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Construction materials weighting scheme is used to aggregate the label for the physical risk quality group",
+        "name": "w_awr_con_qal_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Construction materials weighting scheme is used to aggregate the raw value for the physical risk quality group",
+        "name": "w_awr_con_qal_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Construction materials weighting scheme is used to aggregate the score for the physical risk quality group",
+        "name": "w_awr_con_qal_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Construction materials weighting scheme is used to aggregate the category for the regulatory and reputational risk group",
+        "name": "w_awr_con_rrr_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Construction materials weighting scheme is used to aggregate the label for the regulatory and reputational risk group",
+        "name": "w_awr_con_rrr_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Construction materials weighting scheme is used to aggregate the raw value for the regulatory and reputational risk group",
+        "name": "w_awr_con_rrr_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Construction materials weighting scheme is used to aggregate the score for the regulatory and reputational risk group",
+        "name": "w_awr_con_rrr_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Construction materials weighting scheme is used to aggregate the category for the total, overall water risk group",
+        "name": "w_awr_con_tot_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Construction materials weighting scheme is used to aggregate the label for the total, overall water risk group",
+        "name": "w_awr_con_tot_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Construction materials weighting scheme is used to aggregate the raw value for the total, overall water risk group",
+        "name": "w_awr_con_tot_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Construction materials weighting scheme is used to aggregate the score for the total, overall water risk group",
+        "name": "w_awr_con_tot_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Electric power weighting scheme is used to aggregate the category for the physical risk quantity group",
+        "name": "w_awr_elp_qan_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Electric power weighting scheme is used to aggregate the label for the physical risk quantity group",
+        "name": "w_awr_elp_qan_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Electric power weighting scheme is used to aggregate the raw value for the physical risk quantity group",
+        "name": "w_awr_elp_qan_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Electric power weighting scheme is used to aggregate the score for the physical risk quantity group",
+        "name": "w_awr_elp_qan_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Electric power weighting scheme is used to aggregate the category for the physical risk quality group",
+        "name": "w_awr_elp_qal_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Electric power weighting scheme is used to aggregate the label for the physical risk quality group",
+        "name": "w_awr_elp_qal_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Electric power weighting scheme is used to aggregate the raw value for the physical risk quality group",
+        "name": "w_awr_elp_qal_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Electric power weighting scheme is used to aggregate the score for the physical risk quality group",
+        "name": "w_awr_elp_qal_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Electric power weighting scheme is used to aggregate the category for the regulatory and reputational risk group",
+        "name": "w_awr_elp_rrr_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Electric power weighting scheme is used to aggregate the label for the regulatory and reputational risk group",
+        "name": "w_awr_elp_rrr_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Electric power weighting scheme is used to aggregate the raw value for the regulatory and reputational risk group",
+        "name": "w_awr_elp_rrr_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Electric power weighting scheme is used to aggregate the score for the regulatory and reputational risk group",
+        "name": "w_awr_elp_rrr_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Electric power weighting scheme is used to aggregate the category for the total, overall water risk group",
+        "name": "w_awr_elp_tot_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Electric power weighting scheme is used to aggregate the label for the total, overall water risk group",
+        "name": "w_awr_elp_tot_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Electric power weighting scheme is used to aggregate the raw value for the total, overall water risk group",
+        "name": "w_awr_elp_tot_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Electric power weighting scheme is used to aggregate the score for the total, overall water risk group",
+        "name": "w_awr_elp_tot_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Food & beverage weighting scheme is used to aggregate the category for the physical risk quantity group",
+        "name": "w_awr_fnb_qan_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Food & beverage weighting scheme is used to aggregate the label for the physical risk quantity group",
+        "name": "w_awr_fnb_qan_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Food & beverage weighting scheme is used to aggregate the raw value for the physical risk quantity group",
+        "name": "w_awr_fnb_qan_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Food & beverage weighting scheme is used to aggregate the score for the physical risk quantity group",
+        "name": "w_awr_fnb_qan_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Food & beverage weighting scheme is used to aggregate the category for the physical risk quality group",
+        "name": "w_awr_fnb_qal_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Food & beverage weighting scheme is used to aggregate the label for the physical risk quality group",
+        "name": "w_awr_fnb_qal_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Food & beverage weighting scheme is used to aggregate the raw value for the physical risk quality group",
+        "name": "w_awr_fnb_qal_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Food & beverage weighting scheme is used to aggregate the score for the physical risk quality group",
+        "name": "w_awr_fnb_qal_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Food & beverage weighting scheme is used to aggregate the category for the regulatory and reputational risk group",
+        "name": "w_awr_fnb_rrr_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Food & beverage weighting scheme is used to aggregate the label for the regulatory and reputational risk group",
+        "name": "w_awr_fnb_rrr_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Food & beverage weighting scheme is used to aggregate the raw value for the regulatory and reputational risk group",
+        "name": "w_awr_fnb_rrr_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Food & beverage weighting scheme is used to aggregate the score for the regulatory and reputational risk group",
+        "name": "w_awr_fnb_rrr_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Food & beverage weighting scheme is used to aggregate the category for the total, overall water risk group",
+        "name": "w_awr_fnb_tot_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Food & beverage weighting scheme is used to aggregate the label for the total, overall water risk group",
+        "name": "w_awr_fnb_tot_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Food & beverage weighting scheme is used to aggregate the raw value for the total, overall water risk group",
+        "name": "w_awr_fnb_tot_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Food & beverage weighting scheme is used to aggregate the score for the total, overall water risk group",
+        "name": "w_awr_fnb_tot_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Mining weighting scheme is used to aggregate the category for the physical risk quantity group",
+        "name": "w_awr_min_qan_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Mining weighting scheme is used to aggregate the label for the physical risk quantity group",
+        "name": "w_awr_min_qan_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Mining weighting scheme is used to aggregate the raw value for the physical risk quantity group",
+        "name": "w_awr_min_qan_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Mining weighting scheme is used to aggregate the score for the physical risk quantity group",
+        "name": "w_awr_min_qan_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Mining weighting scheme is used to aggregate the category for the physical risk quality group",
+        "name": "w_awr_min_qal_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Mining weighting scheme is used to aggregate the label for the physical risk quality group",
+        "name": "w_awr_min_qal_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Mining weighting scheme is used to aggregate the raw value for the physical risk quality group",
+        "name": "w_awr_min_qal_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Mining weighting scheme is used to aggregate the score for the physical risk quality group",
+        "name": "w_awr_min_qal_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Mining weighting scheme is used to aggregate the category for the regulatory and reputational risk group",
+        "name": "w_awr_min_rrr_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Mining weighting scheme is used to aggregate the label for the regulatory and reputational risk group",
+        "name": "w_awr_min_rrr_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Mining weighting scheme is used to aggregate the raw value for the regulatory and reputational risk group",
+        "name": "w_awr_min_rrr_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Mining weighting scheme is used to aggregate the score for the regulatory and reputational risk group",
+        "name": "w_awr_min_rrr_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Mining weighting scheme is used to aggregate the category for the total, overall water risk group",
+        "name": "w_awr_min_tot_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Mining weighting scheme is used to aggregate the label for the total, overall water risk group",
+        "name": "w_awr_min_tot_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Mining weighting scheme is used to aggregate the raw value for the total, overall water risk group",
+        "name": "w_awr_min_tot_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Mining weighting scheme is used to aggregate the score for the total, overall water risk group",
+        "name": "w_awr_min_tot_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Oil & gas weighting scheme is used to aggregate the category for the physical risk quantity group",
+        "name": "w_awr_ong_qan_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Oil & gas weighting scheme is used to aggregate the label for the physical risk quantity group",
+        "name": "w_awr_ong_qan_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Oil & gas weighting scheme is used to aggregate the raw value for the physical risk quantity group",
+        "name": "w_awr_ong_qan_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Oil & gas weighting scheme is used to aggregate the score for the physical risk quantity group",
+        "name": "w_awr_ong_qan_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Oil & gas weighting scheme is used to aggregate the category for the physical risk quality group",
+        "name": "w_awr_ong_qal_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Oil & gas weighting scheme is used to aggregate the label for the physical risk quality group",
+        "name": "w_awr_ong_qal_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Oil & gas weighting scheme is used to aggregate the raw value for the physical risk quality group",
+        "name": "w_awr_ong_qal_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Oil & gas weighting scheme is used to aggregate the score for the physical risk quality group",
+        "name": "w_awr_ong_qal_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Oil & gas weighting scheme is used to aggregate the category for the regulatory and reputational risk group",
+        "name": "w_awr_ong_rrr_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Oil & gas weighting scheme is used to aggregate the label for the regulatory and reputational risk group",
+        "name": "w_awr_ong_rrr_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Oil & gas weighting scheme is used to aggregate the raw value for the regulatory and reputational risk group",
+        "name": "w_awr_ong_rrr_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Oil & gas weighting scheme is used to aggregate the score for the regulatory and reputational risk group",
+        "name": "w_awr_ong_rrr_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Oil & gas weighting scheme is used to aggregate the category for the total, overall water risk group",
+        "name": "w_awr_ong_tot_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Oil & gas weighting scheme is used to aggregate the label for the total, overall water risk group",
+        "name": "w_awr_ong_tot_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Oil & gas weighting scheme is used to aggregate the raw value for the total, overall water risk group",
+        "name": "w_awr_ong_tot_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Oil & gas weighting scheme is used to aggregate the score for the total, overall water risk group",
+        "name": "w_awr_ong_tot_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Semiconductor weighting scheme is used to aggregate the category for the physical risk quantity group",
+        "name": "w_awr_smc_qan_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Semiconductor weighting scheme is used to aggregate the label for the physical risk quantity group",
+        "name": "w_awr_smc_qan_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Semiconductor weighting scheme is used to aggregate the raw value for the physical risk quantity group",
+        "name": "w_awr_smc_qan_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Semiconductor weighting scheme is used to aggregate the score for the physical risk quantity group",
+        "name": "w_awr_smc_qan_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Semiconductor weighting scheme is used to aggregate the category for the physical risk quality group",
+        "name": "w_awr_smc_qal_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Semiconductor weighting scheme is used to aggregate the label for the physical risk quality group",
+        "name": "w_awr_smc_qal_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Semiconductor weighting scheme is used to aggregate the raw value for the physical risk quality group",
+        "name": "w_awr_smc_qal_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Semiconductor weighting scheme is used to aggregate the score for the physical risk quality group",
+        "name": "w_awr_smc_qal_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Semiconductor weighting scheme is used to aggregate the category for the regulatory and reputational risk group",
+        "name": "w_awr_smc_rrr_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Semiconductor weighting scheme is used to aggregate the label for the regulatory and reputational risk group",
+        "name": "w_awr_smc_rrr_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Semiconductor weighting scheme is used to aggregate the raw value for the regulatory and reputational risk group",
+        "name": "w_awr_smc_rrr_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Semiconductor weighting scheme is used to aggregate the score for the regulatory and reputational risk group",
+        "name": "w_awr_smc_rrr_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Semiconductor weighting scheme is used to aggregate the category for the total, overall water risk group",
+        "name": "w_awr_smc_tot_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Semiconductor weighting scheme is used to aggregate the label for the total, overall water risk group",
+        "name": "w_awr_smc_tot_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Semiconductor weighting scheme is used to aggregate the raw value for the total, overall water risk group",
+        "name": "w_awr_smc_tot_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Semiconductor weighting scheme is used to aggregate the score for the total, overall water risk group",
+        "name": "w_awr_smc_tot_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Textile weighting scheme is used to aggregate the category for the physical risk quantity group",
+        "name": "w_awr_tex_qan_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Textile weighting scheme is used to aggregate the label for the physical risk quantity group",
+        "name": "w_awr_tex_qan_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Textile weighting scheme is used to aggregate the raw value for the physical risk quantity group",
+        "name": "w_awr_tex_qan_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Textile weighting scheme is used to aggregate the score for the physical risk quantity group",
+        "name": "w_awr_tex_qan_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Textile weighting scheme is used to aggregate the category for the physical risk quality group",
+        "name": "w_awr_tex_qal_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Textile weighting scheme is used to aggregate the label for the physical risk quality group",
+        "name": "w_awr_tex_qal_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Textile weighting scheme is used to aggregate the raw value for the physical risk quality group",
+        "name": "w_awr_tex_qal_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Textile weighting scheme is used to aggregate the score for the physical risk quality group",
+        "name": "w_awr_tex_qal_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Textile weighting scheme is used to aggregate the category for the regulatory and reputational risk group",
+        "name": "w_awr_tex_rrr_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Textile weighting scheme is used to aggregate the label for the regulatory and reputational risk group",
+        "name": "w_awr_tex_rrr_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Textile weighting scheme is used to aggregate the raw value for the regulatory and reputational risk group",
+        "name": "w_awr_tex_rrr_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Textile weighting scheme is used to aggregate the score for the regulatory and reputational risk group",
+        "name": "w_awr_tex_rrr_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Textile weighting scheme is used to aggregate the category for the total, overall water risk group",
+        "name": "w_awr_tex_tot_cat",
+        "type": "INT"
+      },
+      {
+        "description": "Textile weighting scheme is used to aggregate the label for the total, overall water risk group",
+        "name": "w_awr_tex_tot_label",
+        "type": "STRING"
+      },
+      {
+        "description": "Textile weighting scheme is used to aggregate the raw value for the total, overall water risk group",
+        "name": "w_awr_tex_tot_raw",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Textile weighting scheme is used to aggregate the score for the total, overall water risk group",
+        "name": "w_awr_tex_tot_score",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Default weighting scheme is used to aggregate the weight fraction for the total, overall water risk group",
+        "name": "w_awr_def_tot_weight_fraction",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Agriculture weighting scheme is used to aggregate the weight fraction for the total, overall water risk group",
+        "name": "w_awr_agr_tot_weight_fraction",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Chemicals weighting scheme is used to aggregate the weight fraction for the total, overall water risk group",
+        "name": "w_awr_che_tot_weight_fraction",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Construction materials weighting scheme is used to aggregate the weight fraction for the total, overall water risk group",
+        "name": "w_awr_con_tot_weight_fraction",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Electric power weighting scheme is used to aggregate the weight fraction for the total, overall water risk group",
+        "name": "w_awr_elp_tot_weight_fraction",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Food & beverage weighting scheme is used to aggregate the weight fraction for the total, overall water risk group",
+        "name": "w_awr_fnb_tot_weight_fraction",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Mining weighting scheme is used to aggregate the weight fraction for the total, overall water risk group",
+        "name": "w_awr_min_tot_weight_fraction",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Oil & gas weighting scheme is used to aggregate the weight fraction for the total, overall water risk group",
+        "name": "w_awr_ong_tot_weight_fraction",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Semiconductor weighting scheme is used to aggregate the weight fraction for the total, overall water risk group",
+        "name": "w_awr_smc_tot_weight_fraction",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Textile weighting scheme is used to aggregate the weight fraction for the total, overall water risk group",
+        "name": "w_awr_tex_tot_weight_fraction",
+        "type": "DOUBLE"
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "Low Water Stress",
+        "lookat": {
+          "lat": -6.73,
+          "lon": -68.36,
+          "zoom": 3
+        },
+        "table_visualization": {
+          "color": "black",
+          "point_size": 1
+        }
+      },
+      {
+        "display_name": "Low Water Stress",
+        "lookat": {
+          "lat": -6.73,
+          "lon": -68.36,
+          "zoom": 3
+        },
+        "visualize_as": "FeatureView"
+      }
+    ]
+  },
+  "title": "WRI Aqueduct Baseline Annual Version 4.0",
+  "type": "Collection",
+  "version": "4.0",
+  "gee:status": "ready"
+}

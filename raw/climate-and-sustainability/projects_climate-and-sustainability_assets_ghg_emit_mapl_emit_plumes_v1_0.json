@@ -1,0 +1,301 @@
+{
+  "description": "The Methane Analysis and Plume Localization with EMIT (MAPL-EMIT) dataset provides high-resolution (60m) methane (CH\u2084) plume complex maps and plume source locations derived from radiance data captured by the Earth Surface Mineral Dust Source Investigation (EMIT) instrument.\n\nMethane point-source emissions are a major driver of near-term climate forcing. Traditional space-based identification methods often rely on manual analyst review or matched-filter techniques that can miss smaller emissions and are laborious to characterize and delineate. MAPL-EMIT addresses this using a deep learning vision transformer framework that simultaneously analyzes the full radiance spectrum and the spatial context of neighboring pixels. Validated on millions of synthetic plumes and real-world benchmarks, the model provides automated plume detection across full-granule radiances, estimating per-plume spatial extents, column integrated enhancements (ppm-m increase over background) and source locations.\n\nThis dataset provides model-predicted outputs for methane plume complexes. For each identified plume, the dataset provides the corresponding methane enhancements, an instance mask delineating the plume's shape, and the most likely source location. You can also explore and visualize the plumes interactively through the [MAPL-EMIT EE App](https://nature-trace.projects.earthengine.app/view/mapl-emit). If you are interested in granule level enhancements and plume probabilities, please see\n[MAPL-EMIT Enhancements](https://developers.google.com/earth-engine/datasets/catalog/projects_climate-and-sustainability_assets_ghg_emit_mapl_emit_enhancements_v1_0)\n\nEach plume has a 'confidence' property containing one of the following confidence scores:\n\n* **High confidence:** Plumes detected three or more times across different EMIT observations over time. Human review of a random subset of these plumes yielded a false positive rate of ~3-5%. This low error rate is comparable to existing human-annotated datasets, making high-confidence plumes suitable for direct downstream use.\n* **Medium confidence:** Plumes without a temporal match across multiple EMIT observations. Human review indicates a false positive rate of ~50-55% for this category. Due to the high likelihood of false positives, users should exercise caution and apply secondary filtering before downstream analysis. Recommended filtering strategies include matching plumes with known infrastructure, analyzing spectral signatures, applying d_norm or d_cor spectral scores, and cross-referencing with local wind direction.\n\n**Example Uses:**\n\n* **Automated Plume Delineation & Source Localization:** Identifying the spatial footprint of methane plumes and attributing them to specific infrastructure features (e.g., wells, landfills, compressor stations), even amid overlapping plumes.\n* **Global Methane Tracking:** Scanning the complete EMIT data catalog to automatically construct a comprehensive database of global methane point sources.\n* **Impact Quantification:** Combining instance masks and enhancement values to estimate leak severity from previously undetected or uncaptured sources.\n\n**Limitations:**\n\n* **False Positives:** Automated detection inherently carries a risk of false positives. When utilizing medium-confidence plumes, it is critical to treat detections as candidates and filter them against known locations of physical infrastructure, employ temporal aggregations to confirm persistent sources, or other verification methods.\n* **False Negatives:** The model may miss some plumes, particularly those with low enhancements or small spatial extents. Approximately 16% of expert-annotated NASA EMIT L2B plumes are missed by the model.\n* **Enhancement vs. emission rate:** Reported pixel values represent atmospheric column enhancements (ppm-m), not emission rates (kg/hr). Estimating emission flux requires using methods like IME along with external wind fields and introduces additional uncertainty.\n* **Instrument coverage:** Data coverage is constrained by EMIT's orbital sampling and field-of-view; observations are only available for locations and times when the instrument collected measurements from the International Space Station.\n* **Environmental Factors:** Model performance degrades in scenarios with heavy cloud cover, shadows, or low-albedo (dark) surfaces, which reduce the quality of the hyperspectral radiance signal.\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -90,
+          180,
+          90
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2022-08-10T00:00:00Z",
+          "2026-06-09T03:18:57Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "atmosphere"
+  ],
+  "gee:terms_of_use": "This dataset is licensed under\n[CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/) and requires the\nfollowing attribution: \"This dataset is produced by Google\".\n",
+  "gee:type": "image_collection",
+  "id": "projects/climate-and-sustainability/assets/ghg/emit/mapl_emit_plumes_v1_0",
+  "keywords": [
+    "atmosphere",
+    "emit",
+    "ghg",
+    "methane"
+  ],
+  "license": "CC-BY-4.0",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/climate-and-sustainability/projects_climate-and-sustainability_assets_ghg_emit_mapl_emit_plumes_v1_0.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/climate-and-sustainability/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/climate-and-sustainability/projects_climate-and-sustainability_assets_ghg_emit_mapl_emit_plumes_v1_0",
+      "rel": "related",
+      "title": "Run the example for projects/climate-and-sustainability/assets/ghg/emit/mapl_emit_plumes_v1_0 in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/climate-and-sustainability/projects_climate-and-sustainability_assets_ghg_emit_mapl_emit_plumes_v1_0_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/projects_climate-and-sustainability_assets_ghg_emit_mapl_emit_plumes_v1_0#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/climate-and-sustainability/projects_climate-and-sustainability_assets_ghg_emit_mapl_emit_plumes_v1_0.json",
+      "rel": "latest-version",
+      "title": "projects/climate-and-sustainability/assets/ghg/emit/mapl_emit_plumes_v1_0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/nature-trace/projects_nature-trace_assets_ghg_emit_mapl_emit_plumes_v1_0.json",
+      "rel": "predecessor-version",
+      "title": "projects/nature-trace/assets/ghg/emit/mapl_emit_plumes_v1_0",
+      "type": "application/json"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Google Research",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://research.google/"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/projects_climate-and-sustainability_assets_ghg_emit_mapl_emit_plumes_v1_0"
+    }
+  ],
+  "sci:citation": "Batchu, V. V., Conserva, M., Wilson, A., Michalak, A. M., Gulshan, V., Brodrick, P. G., Thorpe, A. K., & Arsdale, C. V. (2026). Global monitoring of methane point sources using deep learning on hyperspectral radiance measurements from EMIT. arXiv preprint arXiv:2604.10094.\n",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "eo:bands": [
+      {
+        "description": "Methane enhancement",
+        "gee:units": "ppm m",
+        "name": "methane_enhancement",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Plume probability",
+        "name": "plume_probability",
+        "gsd": [
+          60
+        ]
+      },
+      {
+        "description": "Origin probability",
+        "name": "origin_probability",
+        "gsd": [
+          60
+        ]
+      }
+    ],
+    "gee:schema": [
+      {
+        "description": "Observed methane enhancement",
+        "name": "observed_enh",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Number of background pixels used in spectral vetting",
+        "name": "spectral_vetting_background_pixels",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Latitude of the detected plume head",
+        "name": "plume_head_lat",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Standard deviation of radiance within the plume",
+        "name": "radiance_plume_std",
+        "type": "DOUBLE_LIST"
+      },
+      {
+        "description": "Baseline estimated transmittance",
+        "name": "baseline_transmittance",
+        "type": "DOUBLE_LIST"
+      },
+      {
+        "description": "Fitted methane enhancement",
+        "name": "fitted_enh",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Number of plume detects over strided inference windows with the maximum being 16",
+        "name": "cluster_size",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Start time of the observation in milliseconds since epoch",
+        "name": "time_start",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Mean radiance within the plume",
+        "name": "radiance_plume_mean",
+        "type": "DOUBLE_LIST"
+      },
+      {
+        "description": "Earth Engine asset ID of the corresponding EMIT L1B granule",
+        "name": "ee_asset_id",
+        "type": "STRING"
+      },
+      {
+        "description": "Mean radiance of the contextual background",
+        "name": "radiance_context_mean",
+        "type": "DOUBLE_LIST"
+      },
+      {
+        "description": "Observed transmittance in selected wavelengths",
+        "name": "observed_transmittance_sel",
+        "type": "DOUBLE_LIST"
+      },
+      {
+        "description": "Spectral fit normalized distance metric. Ranges from 0 to 1 where 1 indicates a poor fit. Plumes with a d_norm <= 0.5 are typically high confidence real plumes. Please refer to the paper for more details.",
+        "name": "d_norm",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "ERA5 10m U-component of wind",
+        "name": "era5_u_10m",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Distance to the end of the detected plume",
+        "name": "plume_len_max",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "ERA5 10m V-component of wind",
+        "name": "era5_v_10m",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Distance to the start of the detected plume",
+        "name": "plume_len_min",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Modeled transmittance for the observation",
+        "name": "modeled_transmittance",
+        "type": "DOUBLE_LIST"
+      },
+      {
+        "description": "Number of plume pixels used in spectral vetting",
+        "name": "spectral_vetting_plume_pixels",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Longitude of the detected plume head",
+        "name": "plume_head_lon",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Standard deviation of radiance of the contextual background",
+        "name": "radiance_context_std",
+        "type": "DOUBLE_LIST"
+      },
+      {
+        "description": "Spectral fit correlation distance metric. Ranges from 0 to 1 where 1 indicates a poor fit. Plumes with a d_cor <= 0.4 are typically real plumes. Please refer to the paper for more details.",
+        "name": "d_cor",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Selected wavelengths for spectral fit analysis",
+        "name": "wavelengths_sel",
+        "type": "DOUBLE_LIST"
+      },
+      {
+        "description": "Confidence of the detected plume. Either high or medium.",
+        "name": "confidence",
+        "type": "STRING"
+      },
+      {
+        "description": "Temporal cluster index of the detected plume. Plumes with the same temporal cluster index are potentially pointing to the same source across time. Plumes with a temporal cluster index of -1 are single detects across time.",
+        "name": "temporal_cluster_index",
+        "type": "DOUBLE"
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "Methane plume enhancement (ppm-m)",
+        "image_visualization": {
+          "band_vis": {
+            "bands": [
+              "methane_enhancement"
+            ],
+            "max": [
+              300
+            ],
+            "min": [
+              0
+            ],
+            "palette": [
+              "000004",
+              "1b0c41",
+              "4a0c6b",
+              "781c6d",
+              "a52c60",
+              "cf4446",
+              "ed6925",
+              "fb9b06",
+              "f7d13d",
+              "fcffa4"
+            ]
+          }
+        },
+        "lookat": {
+          "lat": 32.28,
+          "lon": -101.93,
+          "zoom": 12
+        }
+      }
+    ],
+    "gsd": [
+      60
+    ]
+  },
+  "title": "MAPL-EMIT: Modeled Methane Plumes",
+  "type": "Collection",
+  "version": "1.0",
+  "gee:status": "ready"
+}

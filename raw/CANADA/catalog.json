@@ -1,0 +1,30 @@
+{
+  "description": "Datasets created by Canadian government bodies.\n",
+  "id": "CANADA",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CANADA/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CANADA/CANADA_NFIS_NTEMS_CA_FOREST_AGE.json",
+      "rel": "child",
+      "title": "CANADA_NFIS_NTEMS_CA_FOREST_AGE",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "CANADA",
+  "type": "Catalog"
+}

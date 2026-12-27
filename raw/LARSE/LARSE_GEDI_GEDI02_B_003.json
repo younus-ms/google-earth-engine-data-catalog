@@ -1,0 +1,688 @@
+{
+  "description": "GEDI Level 2B Canopy Cover and Vertical Profile Metrics product (GEDI02_B)\nextracts biophysical metrics from each GEDI waveform. These metrics\nare based on the directional gap probability profile derived from the L1B\nwaveform.\n\nThe vertical step between foliage profile measurements\n(known as dZ in GEDI documentation) is always 5 meters.\n\nThe original GEDI02_B product is a table of points with a spatial resolution\n(average footprint) of 25 meters.\n\nVersion 3 improvements include local reflectance-ratio estimates for canopy\ncover, improved geolocation across the data record, consistent Level 2\nquality flags, corrected waveform elevation array calculations impacting\n`fhd_normal` and `pavd_z0`-`pavd_z29` metrics, and removal of unused\nalgorithm setting groups (3, 4, and 6). In Earth Engine, `l2b_quality_flag`\nand `algorithmrun_flag` are populated from `l2b_quality_flag_rel3` and\n`l2_algrunflag`, respectively, in source Version 3 granules.\n\nPlease see the [User\nGuide](https://lpdaac.usgs.gov/documents/2442/GEDI02_User_Guide_V3.pdf)\nfor more information.\n\nThe Global Ecosystem Dynamics Investigation [GEDI](https://gedi.umd.edu/)\nmission aims to characterize ecosystem structure and dynamics to enable\nradically improved quantification and understanding of the Earth's carbon cycle\nand biodiversity. The GEDI instrument, attached to the International Space\nStation (ISS), collects data globally between 51.6\u00b0 N and 51.6\u00b0 S\nlatitudes at the highest resolution and densest sampling of the 3-dimensional\nstructure of the Earth. The GEDI instrument consists of three lasers producing\na total of eight beam ground transects, which instantaneously sample eight\n~25 m footprints spaced approximately every 60 m along-track. No data were\nacquired during the ISS hibernation period from March 17, 2023, to April 24,\n2024; operations resumed on April 26, 2024.\n\nProduct         | Description\n:-------------- | :------------------------------------------------------------\nL2A Vector      | [LARSE/GEDI/GEDI02_A_003](LARSE_GEDI_GEDI02_A_003)\nL2A Monthly raster | Coming in Q1 2027\nL2A table index | [LARSE/GEDI/GEDI02_A_003_INDEX](LARSE_GEDI_GEDI02_A_003_INDEX)\nL2B Vector      | [LARSE/GEDI/GEDI02_B_003](LARSE_GEDI_GEDI02_B_003)\nL2B Monthly raster | Coming in Q1 2027\nL2B table index | [LARSE/GEDI/GEDI02_B_003_INDEX](LARSE_GEDI_GEDI02_B_003_INDEX)\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -51.6,
+          180,
+          51.6
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2019-04-04T00:00:00Z",
+          "2026-10-01T00:43:07Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "forest-biomass"
+  ],
+  "gee:terms_of_use": "This dataset is in the public domain and is available\nwithout restriction on use and distribution. See [NASA's\nEarth Science Data & Information Policy]\n(https://www.earthdata.nasa.gov/engage/open-data-services-and-software/data-and-information-policy)\nfor additional information.\n",
+  "gee:type": "folder",
+  "id": "LARSE/GEDI/GEDI02_B_003",
+  "keywords": [
+    "elevation",
+    "forest-biomass",
+    "gedi",
+    "larse",
+    "nasa",
+    "tree-cover",
+    "usgs"
+  ],
+  "license": "proprietary",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/LARSE_GEDI_GEDI02_B_003.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/LARSE/LARSE_GEDI_GEDI02_B_003",
+      "rel": "related",
+      "title": "Run the example for LARSE/GEDI/GEDI02_B_003 in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/LARSE/LARSE_GEDI_GEDI02_B_003_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/LARSE_GEDI_GEDI02_B_003#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/LARSE_GEDI_GEDI02_B_003.json",
+      "rel": "latest-version",
+      "title": "LARSE/GEDI/GEDI02_B_003",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/LARSE_GEDI_GEDI02_B_002.json",
+      "rel": "predecessor-version",
+      "title": "LARSE/GEDI/GEDI02_B_002",
+      "type": "application/json"
+    }
+  ],
+  "providers": [
+    {
+      "name": "USFS Laboratory for Applications of Remote Sensing in Ecology (LARSE)",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://www.fs.usda.gov/"
+    },
+    {
+      "name": "NASA GEDI mission, accessed through the USGS LP DAAC",
+      "roles": [
+        "processor"
+      ],
+      "url": "https://doi.org/10.5067/GEDI/GEDI02_B.003"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/LARSE_GEDI_GEDI02_B_003"
+    }
+  ],
+  "sci:citation": "Dubayah, R., H. Tang, J. Armston, S. Luthcke, M. Hofton, J. Blair. GEDI L2B\nCanopy Cover and Vertical Profile Metrics Data Global Footprint Level V003.\n2026, distributed by NASA EOSDIS Land Processes DAAC,\n[doi:10.5067/GEDI/GEDI02_B.003](https://doi.org/10.5067/GEDI/GEDI02_B.003).\nAccessed YYYY-MM-DD.\n",
+  "sci:doi": "10.5067/GEDI/GEDI02_B.003",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "gee:schema": [
+      {
+        "description": "The L2B algorithm is run if this flag is set to 1, indicating data have\nsufficient waveform fidelity for L2B to run. Populated from\n`l2_algrunflag` in source Version 3 granules.\n",
+        "name": "algorithmrun_flag",
+        "type": "INT"
+      },
+      {
+        "description": "Beam number",
+        "name": "beam",
+        "type": "INT"
+      },
+      {
+        "description": "Total canopy cover",
+        "name": "cover",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Flag indicating degraded state of pointing and/or\npositioning information.\n\n* 3X - ADF CHU solution unavailable (ST-2)\n* 4X - Platform attitude\n* 5X - Poor solution (filter covariance large)\n* 6X - Data outage (platform attitude gap also)\n* 7X - ST 1+2 unavailable (similar boresight FOV)\n* 8X - ST 1+2+3 unavailable\n* 9X - ST 1+2+3 and ISS unavailable\n* X1 - Maneuver\n* X2 - GPS data gap\n* X3 - ST blinding\n* X4 - Other\n* X5 - GPS receiver clock drift\n* X6 - Maneuver & GPS receiver clock drift\n* X7 - GPS data gap & GPS receiver clock drift\n* X8 - ST blinding & GPS receiver clock drift\n* X9 - Other & GPS receiver clock drift\n",
+        "name": "degrade_flag",
+        "type": "INT"
+      },
+      {
+        "description": "Transmit time of the shot, measured in seconds from the\nmaster_time_epoch since 2018-01-01\n",
+        "name": "delta_time",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Foliage Height Diversity",
+        "name": "fhd_normal",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "L2B quality flag (1=valid, 0=invalid), populated from\n`l2b_quality_flag_rel3` in source Version 3 granules.\n",
+        "name": "l2b_quality_flag",
+        "type": "INT"
+      },
+      {
+        "description": "Azimuth of the unit pointing vector for the laser in the local ENU\nframe measured from North and positive towards East.\n",
+        "name": "local_beam_azimuth",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Elevation of the unit pointing vector for the laser in the local ENU\nframe measured from East-North plane and positive towards Up.\n",
+        "name": "local_beam_elevation",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Total Plant Area Index",
+        "name": "pai",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Total Gap Probability (theta)",
+        "name": "pgap_theta",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Selected L2A algorithm setting",
+        "name": "selected_l2a_algorithm",
+        "type": "INT"
+      },
+      {
+        "description": "Selected R (ground) algorithm",
+        "name": "selected_rg_algorithm",
+        "type": "INT"
+      },
+      {
+        "description": "Maximum canopy cover that can be penetrated. Valid range is [0, 1].\nValues outside of this range may be present but must be ignored.\nThey represent noise and non-land surface waveforms.\n",
+        "name": "sensitivity",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "The azimuth of the sun position vector from the laser bounce point\nposition in the local ENU frame measured from North and is positive\ntowards East.\n",
+        "name": "solar_azimuth",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "The elevation of the sun position vector from the laser bounce point\nposition in the local ENU frame measured from the East-North plane and\nis positive Up.\n",
+        "name": "solar_elevation",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Shot number within beam",
+        "name": "shot_number_within_beam",
+        "type": "INT"
+      },
+      {
+        "description": "Orbit number",
+        "name": "orbit_number",
+        "type": "INT"
+      },
+      {
+        "description": "Minor frame number (0-241)",
+        "name": "minor_frame_number",
+        "type": "INT"
+      },
+      {
+        "description": "Shot number, a unique identifier.\nThis field has the format of OOOOOBBRRGNNNNNNNN, where:\n\n* OOOOO: Orbit number\n* BB: Beam number\n* RR: Reserved for future use\n* G: Sub-orbit granule number\n* NNNNNNNN: Shot index\n",
+        "name": "shot_number",
+        "type": "STRING"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at slice 0",
+        "name": "cover_z0",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at slice 1",
+        "name": "cover_z1",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at slice 2",
+        "name": "cover_z2",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at slice 3",
+        "name": "cover_z3",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at slice 4",
+        "name": "cover_z4",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at slice 5",
+        "name": "cover_z5",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at slice 6",
+        "name": "cover_z6",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at slice 7",
+        "name": "cover_z7",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at slice 8",
+        "name": "cover_z8",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at slice 9",
+        "name": "cover_z9",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at slice 10",
+        "name": "cover_z10",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at slice 11",
+        "name": "cover_z11",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at slice 12",
+        "name": "cover_z12",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at slice 13",
+        "name": "cover_z13",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at slice 14",
+        "name": "cover_z14",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at slice 15",
+        "name": "cover_z15",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at slice 16",
+        "name": "cover_z16",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at slice 17",
+        "name": "cover_z17",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at slice 18",
+        "name": "cover_z18",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at slice 19",
+        "name": "cover_z19",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at slice 20",
+        "name": "cover_z20",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at slice 21",
+        "name": "cover_z21",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at slice 22",
+        "name": "cover_z22",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at slice 23",
+        "name": "cover_z23",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at slice 24",
+        "name": "cover_z24",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at slice 25",
+        "name": "cover_z25",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at slice 26",
+        "name": "cover_z26",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at slice 27",
+        "name": "cover_z27",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at slice 28",
+        "name": "cover_z28",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Cumulative canopy cover vertical profile at slice 29",
+        "name": "cover_z29",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Index profile at slice 0 (m\u00b2/m\u00b2)",
+        "name": "pai_z0",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Index profile at slice 1 (m\u00b2/m\u00b2)",
+        "name": "pai_z1",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Index profile at slice 2 (m\u00b2/m\u00b2)",
+        "name": "pai_z2",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Index profile at slice 3 (m\u00b2/m\u00b2)",
+        "name": "pai_z3",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Index profile at slice 4 (m\u00b2/m\u00b2)",
+        "name": "pai_z4",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Index profile at slice 5 (m\u00b2/m\u00b2)",
+        "name": "pai_z5",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Index profile at slice 6 (m\u00b2/m\u00b2)",
+        "name": "pai_z6",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Index profile at slice 7 (m\u00b2/m\u00b2)",
+        "name": "pai_z7",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Index profile at slice 8 (m\u00b2/m\u00b2)",
+        "name": "pai_z8",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Index profile at slice 9 (m\u00b2/m\u00b2)",
+        "name": "pai_z9",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Index profile at slice 10 (m\u00b2/m\u00b2)",
+        "name": "pai_z10",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Index profile at slice 11 (m\u00b2/m\u00b2)",
+        "name": "pai_z11",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Index profile at slice 12 (m\u00b2/m\u00b2)",
+        "name": "pai_z12",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Index profile at slice 13 (m\u00b2/m\u00b2)",
+        "name": "pai_z13",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Index profile at slice 14 (m\u00b2/m\u00b2)",
+        "name": "pai_z14",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Index profile at slice 15 (m\u00b2/m\u00b2)",
+        "name": "pai_z15",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Index profile at slice 16 (m\u00b2/m\u00b2)",
+        "name": "pai_z16",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Index profile at slice 17 (m\u00b2/m\u00b2)",
+        "name": "pai_z17",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Index profile at slice 18 (m\u00b2/m\u00b2)",
+        "name": "pai_z18",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Index profile at slice 19 (m\u00b2/m\u00b2)",
+        "name": "pai_z19",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Index profile at slice 20 (m\u00b2/m\u00b2)",
+        "name": "pai_z20",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Index profile at slice 21 (m\u00b2/m\u00b2)",
+        "name": "pai_z21",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Index profile at slice 22 (m\u00b2/m\u00b2)",
+        "name": "pai_z22",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Index profile at slice 23 (m\u00b2/m\u00b2)",
+        "name": "pai_z23",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Index profile at slice 24 (m\u00b2/m\u00b2)",
+        "name": "pai_z24",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Index profile at slice 25 (m\u00b2/m\u00b2)",
+        "name": "pai_z25",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Index profile at slice 26 (m\u00b2/m\u00b2)",
+        "name": "pai_z26",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Index profile at slice 27 (m\u00b2/m\u00b2)",
+        "name": "pai_z27",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Index profile at slice 28 (m\u00b2/m\u00b2)",
+        "name": "pai_z28",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Index profile at slice 29 (m\u00b2/m\u00b2)",
+        "name": "pai_z29",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Volume Density profile at slice 0 (m\u00b2/m\u00b3)",
+        "name": "pavd_z0",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Volume Density profile at slice 1 (m\u00b2/m\u00b3)",
+        "name": "pavd_z1",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Volume Density profile at slice 2 (m\u00b2/m\u00b3)",
+        "name": "pavd_z2",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Volume Density profile at slice 3 (m\u00b2/m\u00b3)",
+        "name": "pavd_z3",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Volume Density profile at slice 4 (m\u00b2/m\u00b3)",
+        "name": "pavd_z4",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Volume Density profile at slice 5 (m\u00b2/m\u00b3)",
+        "name": "pavd_z5",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Volume Density profile at slice 6 (m\u00b2/m\u00b3)",
+        "name": "pavd_z6",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Volume Density profile at slice 7 (m\u00b2/m\u00b3)",
+        "name": "pavd_z7",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Volume Density profile at slice 8 (m\u00b2/m\u00b3)",
+        "name": "pavd_z8",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Volume Density profile at slice 9 (m\u00b2/m\u00b3)",
+        "name": "pavd_z9",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Volume Density profile at slice 10 (m\u00b2/m\u00b3)",
+        "name": "pavd_z10",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Volume Density profile at slice 11 (m\u00b2/m\u00b3)",
+        "name": "pavd_z11",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Volume Density profile at slice 12 (m\u00b2/m\u00b3)",
+        "name": "pavd_z12",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Volume Density profile at slice 13 (m\u00b2/m\u00b3)",
+        "name": "pavd_z13",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Volume Density profile at slice 14 (m\u00b2/m\u00b3)",
+        "name": "pavd_z14",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Volume Density profile at slice 15 (m\u00b2/m\u00b3)",
+        "name": "pavd_z15",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Volume Density profile at slice 16 (m\u00b2/m\u00b3)",
+        "name": "pavd_z16",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Volume Density profile at slice 17 (m\u00b2/m\u00b3)",
+        "name": "pavd_z17",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Volume Density profile at slice 18 (m\u00b2/m\u00b3)",
+        "name": "pavd_z18",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Volume Density profile at slice 19 (m\u00b2/m\u00b3)",
+        "name": "pavd_z19",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Volume Density profile at slice 20 (m\u00b2/m\u00b3)",
+        "name": "pavd_z20",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Volume Density profile at slice 21 (m\u00b2/m\u00b3)",
+        "name": "pavd_z21",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Volume Density profile at slice 22 (m\u00b2/m\u00b3)",
+        "name": "pavd_z22",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Volume Density profile at slice 23 (m\u00b2/m\u00b3)",
+        "name": "pavd_z23",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Volume Density profile at slice 24 (m\u00b2/m\u00b3)",
+        "name": "pavd_z24",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Volume Density profile at slice 25 (m\u00b2/m\u00b3)",
+        "name": "pavd_z25",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Volume Density profile at slice 26 (m\u00b2/m\u00b3)",
+        "name": "pavd_z26",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Volume Density profile at slice 27 (m\u00b2/m\u00b3)",
+        "name": "pavd_z27",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Volume Density profile at slice 28 (m\u00b2/m\u00b3)",
+        "name": "pavd_z28",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Plant Area Volume Density profile at slice 29 (m\u00b2/m\u00b3)",
+        "name": "pavd_z29",
+        "type": "DOUBLE"
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "preview",
+        "lookat": {
+          "lat": 51.01,
+          "lon": 12.6,
+          "zoom": 13
+        },
+        "table_visualization": {
+          "color": "black",
+          "point_size": 1
+        }
+      }
+    ]
+  },
+  "title": "GEDI L2B Vector Canopy Cover Vertical Profile Metrics (Version 3)",
+  "type": "Collection",
+  "version": "3",
+  "gee:status": "ready"
+}

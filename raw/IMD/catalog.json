@@ -1,0 +1,30 @@
+{
+  "description": "Datasets from the [India Meteorological Department (IMD)](https://mausam.imd.gov.in/),\nMinistry of Earth Sciences, Government of India, distributed by\n[IMD Climate Research and Services (CRS), Pune](https://www.imdpune.gov.in/).\n",
+  "id": "IMD",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/IMD/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/IMD/IMD_RAINFALL.json",
+      "rel": "child",
+      "title": "IMD_RAINFALL",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "IMD",
+  "type": "Catalog"
+}

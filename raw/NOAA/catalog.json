@@ -1,0 +1,456 @@
+{
+  "description": "Datasets from the\n[National Oceanic and Atmospheric Administration (NOAA)](https://noaa.gov/).\n\nNOAA's Office of Satellite and Product Operations has a\n[General Satellite Messages](https://www.ospo.noaa.gov/Operations/messages.html)\nchannel with status updates.\n",
+  "id": "NOAA",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_CFSR.json",
+      "rel": "child",
+      "title": "NOAA_CFSR",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_CFSR_HARMONIZED.json",
+      "rel": "child",
+      "title": "NOAA_CFSR_HARMONIZED",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_GFS0P25.json",
+      "rel": "child",
+      "title": "NOAA_GFS0P25",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_PERSIANN-CDR.json",
+      "rel": "child",
+      "title": "NOAA_PERSIANN-CDR",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_CDR_ATMOS_NEAR_SURFACE_V2.json",
+      "rel": "child",
+      "title": "NOAA_CDR_ATMOS_NEAR_SURFACE_V2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_CDR_AVHRR_AOT_V3.json",
+      "rel": "child",
+      "title": "NOAA_CDR_AVHRR_AOT_V3",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_CDR_AVHRR_AOT_V4.json",
+      "rel": "child",
+      "title": "NOAA_CDR_AVHRR_AOT_V4",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_CDR_AVHRR_LAI_FAPAR_V4.json",
+      "rel": "child",
+      "title": "NOAA_CDR_AVHRR_LAI_FAPAR_V4",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_CDR_AVHRR_LAI_FAPAR_V5.json",
+      "rel": "child",
+      "title": "NOAA_CDR_AVHRR_LAI_FAPAR_V5",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_CDR_AVHRR_NDVI_V4.json",
+      "rel": "child",
+      "title": "NOAA_CDR_AVHRR_NDVI_V4",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_CDR_AVHRR_NDVI_V5.json",
+      "rel": "child",
+      "title": "NOAA_CDR_AVHRR_NDVI_V5",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_CDR_AVHRR_SR_V4.json",
+      "rel": "child",
+      "title": "NOAA_CDR_AVHRR_SR_V4",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_CDR_AVHRR_SR_V5.json",
+      "rel": "child",
+      "title": "NOAA_CDR_AVHRR_SR_V5",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_CDR_GRIDSAT-B1_V2.json",
+      "rel": "child",
+      "title": "NOAA_CDR_GRIDSAT-B1_V2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_CDR_HEAT_FLUXES_V2.json",
+      "rel": "child",
+      "title": "NOAA_CDR_HEAT_FLUXES_V2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_CDR_OISST_V2.json",
+      "rel": "child",
+      "title": "NOAA_CDR_OISST_V2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_CDR_OISST_V2_1.json",
+      "rel": "child",
+      "title": "NOAA_CDR_OISST_V2_1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_CDR_PATMOSX_V53.json",
+      "rel": "child",
+      "title": "NOAA_CDR_PATMOSX_V53",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_CDR_SST_PATHFINDER_V53.json",
+      "rel": "child",
+      "title": "NOAA_CDR_SST_PATHFINDER_V53",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_CDR_SST_WHOI_V2.json",
+      "rel": "child",
+      "title": "NOAA_CDR_SST_WHOI_V2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_CDR_VIIRS_LAI_FAPAR_V1.json",
+      "rel": "child",
+      "title": "NOAA_CDR_VIIRS_LAI_FAPAR_V1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_CDR_VIIRS_NDVI_V1.json",
+      "rel": "child",
+      "title": "NOAA_CDR_VIIRS_NDVI_V1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_CFSV2_FOR6H.json",
+      "rel": "child",
+      "title": "NOAA_CFSV2_FOR6H",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_CFSV2_FOR6H_HARMONIZED.json",
+      "rel": "child",
+      "title": "NOAA_CFSV2_FOR6H_HARMONIZED",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_CPC_Precipitation.json",
+      "rel": "child",
+      "title": "NOAA_CPC_Precipitation",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_CPC_Temperature.json",
+      "rel": "child",
+      "title": "NOAA_CPC_Temperature",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_DMSP-OLS_CALIBRATED_LIGHTS_V4.json",
+      "rel": "child",
+      "title": "NOAA_DMSP-OLS_CALIBRATED_LIGHTS_V4",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_DMSP-OLS_NIGHTTIME_LIGHTS.json",
+      "rel": "child",
+      "title": "NOAA_DMSP-OLS_NIGHTTIME_LIGHTS",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_NGDC_ETOPO1.json",
+      "rel": "child",
+      "title": "NOAA_NGDC_ETOPO1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_GOES_16_FDCC.json",
+      "rel": "child",
+      "title": "NOAA_GOES_16_FDCC",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_GOES_16_FDCF.json",
+      "rel": "child",
+      "title": "NOAA_GOES_16_FDCF",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_GOES_16_MCMIPC.json",
+      "rel": "child",
+      "title": "NOAA_GOES_16_MCMIPC",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_GOES_16_MCMIPF.json",
+      "rel": "child",
+      "title": "NOAA_GOES_16_MCMIPF",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_GOES_16_MCMIPM.json",
+      "rel": "child",
+      "title": "NOAA_GOES_16_MCMIPM",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_GOES_17_FDCC.json",
+      "rel": "child",
+      "title": "NOAA_GOES_17_FDCC",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_GOES_17_FDCF.json",
+      "rel": "child",
+      "title": "NOAA_GOES_17_FDCF",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_GOES_17_MCMIPC.json",
+      "rel": "child",
+      "title": "NOAA_GOES_17_MCMIPC",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_GOES_17_MCMIPF.json",
+      "rel": "child",
+      "title": "NOAA_GOES_17_MCMIPF",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_GOES_17_MCMIPM.json",
+      "rel": "child",
+      "title": "NOAA_GOES_17_MCMIPM",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_GOES_18_FDCC.json",
+      "rel": "child",
+      "title": "NOAA_GOES_18_FDCC",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_GOES_18_FDCF.json",
+      "rel": "child",
+      "title": "NOAA_GOES_18_FDCF",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_GOES_18_MCMIPC.json",
+      "rel": "child",
+      "title": "NOAA_GOES_18_MCMIPC",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_GOES_18_MCMIPF.json",
+      "rel": "child",
+      "title": "NOAA_GOES_18_MCMIPF",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_GOES_18_MCMIPM.json",
+      "rel": "child",
+      "title": "NOAA_GOES_18_MCMIPM",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_GOES_19_FDCC.json",
+      "rel": "child",
+      "title": "NOAA_GOES_19_FDCC",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_GOES_19_FDCF.json",
+      "rel": "child",
+      "title": "NOAA_GOES_19_FDCF",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_GOES_19_MCMIPC.json",
+      "rel": "child",
+      "title": "NOAA_GOES_19_MCMIPC",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_GOES_19_MCMIPF.json",
+      "rel": "child",
+      "title": "NOAA_GOES_19_MCMIPF",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_GOES_19_MCMIPM.json",
+      "rel": "child",
+      "title": "NOAA_GOES_19_MCMIPM",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_IBTrACS_v4.json",
+      "rel": "child",
+      "title": "NOAA_IBTrACS_v4",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_NCEP_DOE_RE2_total_cloud_coverage.json",
+      "rel": "child",
+      "title": "NOAA_NCEP_DOE_RE2_total_cloud_coverage",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_NHC_HURDAT2_atlantic.json",
+      "rel": "child",
+      "title": "NOAA_NHC_HURDAT2_atlantic",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_NHC_HURDAT2_pacific.json",
+      "rel": "child",
+      "title": "NOAA_NHC_HURDAT2_pacific",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_NWS_RTMA.json",
+      "rel": "child",
+      "title": "NOAA_NWS_RTMA",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_VIIRS_001_VNP09GA.json",
+      "rel": "child",
+      "title": "NOAA_VIIRS_001_VNP09GA",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_VIIRS_001_VNP09H1.json",
+      "rel": "child",
+      "title": "NOAA_VIIRS_001_VNP09H1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_VIIRS_001_VNP13A1.json",
+      "rel": "child",
+      "title": "NOAA_VIIRS_001_VNP13A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_VIIRS_001_VNP14A1.json",
+      "rel": "child",
+      "title": "NOAA_VIIRS_001_VNP14A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_VIIRS_001_VNP15A2H.json",
+      "rel": "child",
+      "title": "NOAA_VIIRS_001_VNP15A2H",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_VIIRS_001_VNP21A1D.json",
+      "rel": "child",
+      "title": "NOAA_VIIRS_001_VNP21A1D",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_VIIRS_001_VNP21A1N.json",
+      "rel": "child",
+      "title": "NOAA_VIIRS_001_VNP21A1N",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_VIIRS_001_VNP22Q2.json",
+      "rel": "child",
+      "title": "NOAA_VIIRS_001_VNP22Q2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_VIIRS_001_VNP43IA1.json",
+      "rel": "child",
+      "title": "NOAA_VIIRS_001_VNP43IA1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_VIIRS_001_VNP43IA2.json",
+      "rel": "child",
+      "title": "NOAA_VIIRS_001_VNP43IA2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_VIIRS_001_VNP46A1.json",
+      "rel": "child",
+      "title": "NOAA_VIIRS_001_VNP46A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_VIIRS_001_VNP46A2.json",
+      "rel": "child",
+      "title": "NOAA_VIIRS_001_VNP46A2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_VIIRS_001_VNP64A1.json",
+      "rel": "child",
+      "title": "NOAA_VIIRS_001_VNP64A1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_VIIRS_AOD_EDR_V3.json",
+      "rel": "child",
+      "title": "NOAA_VIIRS_AOD_EDR_V3",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_VIIRS_DNB_ANNUAL_V21.json",
+      "rel": "child",
+      "title": "NOAA_VIIRS_DNB_ANNUAL_V21",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_VIIRS_DNB_ANNUAL_V22.json",
+      "rel": "child",
+      "title": "NOAA_VIIRS_DNB_ANNUAL_V22",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_VIIRS_DNB_MONTHLY_V1_VCMCFG.json",
+      "rel": "child",
+      "title": "NOAA_VIIRS_DNB_MONTHLY_V1_VCMCFG",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_VIIRS_DNB_MONTHLY_V1_VCMSLCFG.json",
+      "rel": "child",
+      "title": "NOAA_VIIRS_DNB_MONTHLY_V1_VCMSLCFG",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "NOAA",
+  "type": "Catalog"
+}

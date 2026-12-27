@@ -1,0 +1,359 @@
+{
+  "description": "The Gridded Surface Meteorological dataset provides\nhigh spatial resolution (~4-km) daily surface fields of temperature,\nprecipitation, winds, humidity and radiation across the contiguous\nUnited States from 1979. The dataset blends the high resolution\nspatial data from PRISM with the high temporal resolution data\nfrom the National Land Data Assimilation System (NLDAS) to produce\nspatially and temporally continuous fields that lend themselves\nto additional land surface modeling.\n\nThis dataset contains provisional products that are replaced with\nupdated versions when the complete source data become available.\nProducts can be distinguished by the value of the 'status' property.\nAt first, assets are ingested with status='early'. After several\ndays, they are replaced by assets with status='provisional'.\nAfter about 2 months, they are replaced by the final assets with\nstatus='permanent'.\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -124.9,
+          24.9,
+          -66.8,
+          49.6
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "1979-01-01T00:00:00Z",
+          "2026-12-23T06:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "precipitation",
+    "water-vapor",
+    "weather-and-climate"
+  ],
+  "gee:interval": {
+    "interval": 1,
+    "type": "cadence",
+    "unit": "day"
+  },
+  "gee:terms_of_use": "This work (METDATA, by John Abatzoglou) is in the public\ndomain and is free of known copyright restrictions. Users should\nproperly cite the source used in the creation of any reports and\npublications resulting from the use of this dataset and note the\ndate when the data was acquired.\n",
+  "gee:type": "image_collection",
+  "id": "IDAHO_EPSCOR/GRIDMET",
+  "keywords": [
+    "climate",
+    "fireburning",
+    "gridmet",
+    "humidity",
+    "merced",
+    "metdata",
+    "nfdrs",
+    "precipitation",
+    "radiation",
+    "temperature",
+    "water-vapor",
+    "weather-and-climate",
+    "wind"
+  ],
+  "license": "proprietary",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/IDAHO_EPSCOR/IDAHO_EPSCOR_GRIDMET.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/IDAHO_EPSCOR/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/IDAHO_EPSCOR/IDAHO_EPSCOR_GRIDMET",
+      "rel": "related",
+      "title": "Run the example for IDAHO_EPSCOR/GRIDMET in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/IDAHO_EPSCOR/IDAHO_EPSCOR_GRIDMET_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/IDAHO_EPSCOR_GRIDMET#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    }
+  ],
+  "providers": [
+    {
+      "name": "University of California Merced",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "http://www.climatologylab.org/gridmet.html"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/IDAHO_EPSCOR_GRIDMET"
+    }
+  ],
+  "sci:citation": "Abatzoglou J. T., Development of gridded surface meteorological\ndata for ecological applications and modelling, International Journal\nof Climatology. (2012) [doi:10.1002/joc.3413](https://doi.org/10.1002/joc.3413)\n",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "bi": {
+      "gee:estimated_range": true,
+      "maximum": 214.2,
+      "minimum": 0
+    },
+    "eo:bands": [
+      {
+        "description": "Precipitation amount",
+        "gee:units": "mm, daily total",
+        "name": "pr",
+        "gsd": [
+          4638.3
+        ]
+      },
+      {
+        "description": "Maximum relative humidity",
+        "gee:units": "%",
+        "name": "rmax",
+        "gsd": [
+          4638.3
+        ]
+      },
+      {
+        "description": "Minimum relative humidity",
+        "gee:units": "%",
+        "name": "rmin",
+        "gsd": [
+          4638.3
+        ]
+      },
+      {
+        "description": "Specific humididy",
+        "gee:units": "Mass fraction",
+        "name": "sph",
+        "gsd": [
+          4638.3
+        ]
+      },
+      {
+        "description": "Surface downward shortwave radiation",
+        "gee:units": "W/m^2",
+        "name": "srad",
+        "gsd": [
+          4638.3
+        ]
+      },
+      {
+        "description": "Wind direction",
+        "gee:units": "deg",
+        "name": "th",
+        "gsd": [
+          4638.3
+        ]
+      },
+      {
+        "description": "Minimum temperature",
+        "gee:units": "K",
+        "name": "tmmn",
+        "gsd": [
+          4638.3
+        ]
+      },
+      {
+        "description": "Maximum temperature",
+        "gee:units": "K",
+        "name": "tmmx",
+        "gsd": [
+          4638.3
+        ]
+      },
+      {
+        "description": "Wind velocity at 10m",
+        "gee:units": "m/s",
+        "name": "vs",
+        "gsd": [
+          4638.3
+        ]
+      },
+      {
+        "description": "Energy release component",
+        "gee:units": "NFDRS fire danger index",
+        "name": "erc",
+        "gsd": [
+          4638.3
+        ]
+      },
+      {
+        "description": "Daily grass reference evapotranspiration",
+        "gee:units": "mm",
+        "name": "eto",
+        "gsd": [
+          4638.3
+        ]
+      },
+      {
+        "description": "Burning index",
+        "gee:units": "NFDRS fire danger index",
+        "name": "bi",
+        "gsd": [
+          4638.3
+        ]
+      },
+      {
+        "description": "100-hour dead fuel moisture",
+        "gee:units": "%",
+        "name": "fm100",
+        "gsd": [
+          4638.3
+        ]
+      },
+      {
+        "description": "1000-hour dead fuel moisture",
+        "gee:units": "%",
+        "name": "fm1000",
+        "gsd": [
+          4638.3
+        ]
+      },
+      {
+        "description": "Daily alfalfa reference evapotranspiration",
+        "gee:units": "mm",
+        "name": "etr",
+        "gsd": [
+          4638.3
+        ]
+      },
+      {
+        "description": "Mean vapor pressure deficit",
+        "gee:units": "kPa",
+        "name": "vpd",
+        "gsd": [
+          4638.3
+        ]
+      }
+    ],
+    "erc": {
+      "gee:estimated_range": true,
+      "maximum": 131.85,
+      "minimum": 0
+    },
+    "eto": {
+      "gee:estimated_range": true,
+      "maximum": 17.27,
+      "minimum": 0
+    },
+    "etr": {
+      "gee:estimated_range": true,
+      "maximum": 27.02,
+      "minimum": 0
+    },
+    "fm100": {
+      "gee:estimated_range": true,
+      "maximum": 33.2,
+      "minimum": 0.28
+    },
+    "fm1000": {
+      "gee:estimated_range": true,
+      "maximum": 47.52,
+      "minimum": 0.36
+    },
+    "gee:schema": [
+      {
+        "description": "'early', 'provisional', or 'permanent'",
+        "name": "status",
+        "type": "STRING"
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "Maximum Temperature",
+        "image_visualization": {
+          "band_vis": {
+            "bands": [
+              "tmmx"
+            ],
+            "max": [
+              314
+            ],
+            "min": [
+              290
+            ],
+            "palette": [
+              "d8d8d8",
+              "4addff",
+              "5affa3",
+              "f2ff89",
+              "ff725c"
+            ]
+          }
+        },
+        "lookat": {
+          "lat": 38.686,
+          "lon": -115.356,
+          "zoom": 5
+        }
+      }
+    ],
+    "gsd": [
+      4638.3
+    ],
+    "pr": {
+      "gee:estimated_range": true,
+      "maximum": 690.44,
+      "minimum": 0
+    },
+    "rmax": {
+      "gee:estimated_range": true,
+      "maximum": 100,
+      "minimum": 1.05
+    },
+    "rmin": {
+      "gee:estimated_range": true,
+      "maximum": 100,
+      "minimum": 0
+    },
+    "sph": {
+      "gee:estimated_range": true,
+      "maximum": 0.02,
+      "minimum": 0
+    },
+    "srad": {
+      "gee:estimated_range": true,
+      "maximum": 455.61,
+      "minimum": 0
+    },
+    "tmmn": {
+      "gee:estimated_range": true,
+      "maximum": 314.88,
+      "minimum": 225.54
+    },
+    "tmmx": {
+      "gee:estimated_range": true,
+      "maximum": 327.14,
+      "minimum": 233.08
+    },
+    "vpd": {
+      "gee:estimated_range": true,
+      "maximum": 9.83,
+      "minimum": 0
+    },
+    "vs": {
+      "gee:estimated_range": true,
+      "maximum": 29.13,
+      "minimum": 0.14
+    }
+  },
+  "title": "GRIDMET: University of Idaho Gridded Surface Meteorological Dataset",
+  "type": "Collection",
+  "gee:status": "ready"
+}

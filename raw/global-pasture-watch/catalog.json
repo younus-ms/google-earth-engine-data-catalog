@@ -1,0 +1,66 @@
+{
+  "description": "The Land & Carbon Lab, convened by the World Resources Institute (WRI) and the Bezos Earth Fund, established the Global Pasture Watch research consortium. The consortium, which is made up of experts in geospatial monitoring, machine learning, ecology and agriculture across some of the world's leading research institutions, is developing global products for grasslands and livestock grazing in the 21st century.",
+  "gee:publisher": {
+    "contactDisplay": "Land & Carbon Lab",
+    "contactLink": "https://landcarbonlab.org/subscribe",
+    "link": "https://landcarbonlab.org/data/global-grassland-and-livestock-monitoring",
+    "type": "PUBLISHER"
+  },
+  "id": "global-pasture-watch",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/global-pasture-watch/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/global-pasture-watch/projects_global-pasture-watch_assets_ggc-30m_v1_grassland_c.json",
+      "rel": "child",
+      "title": "projects_global-pasture-watch_assets_ggc-30m_v1_grassland_c",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/global-pasture-watch/projects_global-pasture-watch_assets_ggc-30m_v1_cultiv-grassland_p.json",
+      "rel": "child",
+      "title": "projects_global-pasture-watch_assets_ggc-30m_v1_cultiv-grassland_p",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/global-pasture-watch/projects_global-pasture-watch_assets_ggc-30m_v1_nat-semi-grassland_p.json",
+      "rel": "child",
+      "title": "projects_global-pasture-watch_assets_ggc-30m_v1_nat-semi-grassland_p",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/global-pasture-watch/projects_global-pasture-watch_assets_ggpp-30m_v1_ugpp_m.json",
+      "rel": "child",
+      "title": "projects_global-pasture-watch_assets_ggpp-30m_v1_ugpp_m",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/global-pasture-watch/projects_global-pasture-watch_assets_gsvh-30m_v1_short-veg-height_m.json",
+      "rel": "child",
+      "title": "projects_global-pasture-watch_assets_gsvh-30m_v1_short-veg-height_m",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/global-pasture-watch/projects_global-pasture-watch_assets_gld-1km_v1_livestock-headcount-faostat_m.json",
+      "rel": "child",
+      "title": "projects_global-pasture-watch_assets_gld-1km_v1_livestock-headcount-faostat_m",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "Global Pasture Watch",
+  "type": "Catalog"
+}

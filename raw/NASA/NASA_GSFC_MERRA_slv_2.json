@@ -1,0 +1,579 @@
+{
+  "description": "M2T1NXSLV (or tavg1_2d_slv_Nx) is an hourly time-averaged 2-dimensional data\ncollection in Modern-Era Retrospective analysis for Research and\nApplications version 2 (MERRA-2). This collection consists of meteorology\ndiagnostics at popularly used vertical levels, such as air temperature at\n2-meter (or at 10-meter, 850hPa, 500 hPa, 250hPa), wind components at\n50-meter (or at 2-meter, 10-meter, 850 hPa, 500hPa, 250 hPa), sea level\npressure, surface pressure, and total precipitable water vapor (or ice\nwater, liquid water). The data field is time-stamped with the central time\nof an hour starting from 00:30 UTC, e.g.: 00:30, 01:30, ... , 23:30 UTC.\n\nMERRA-2 is the latest version of global atmospheric reanalysis for\nthe satellite era produced by NASA Global Modeling and Assimilation\nOffice (GMAO) using the Goddard Earth Observing System Model (GEOS)\nversion 5.12.4. The dataset covers the period of 1980-present with the\nlatency of ~3 weeks after the end of a month.\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -90,
+          180,
+          90
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "1980-01-01T00:00:00Z",
+          "2026-12-01T23:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "atmosphere",
+    "water-vapor",
+    "weather-and-climate"
+  ],
+  "gee:interval": {
+    "interval": 1,
+    "type": "cadence",
+    "unit": "hour"
+  },
+  "gee:terms_of_use": "NASA promotes the full and open sharing of all data with research and\napplications communities, private industry, academia, and the general\npublic.\n",
+  "gee:type": "image_collection",
+  "id": "NASA/GSFC/MERRA/slv/2",
+  "keywords": [
+    "atmosphere",
+    "climate",
+    "condensation",
+    "humidity",
+    "merra",
+    "nasa",
+    "omega",
+    "pressure",
+    "slv",
+    "temperature",
+    "vapor",
+    "water",
+    "water-vapor",
+    "weather-and-climate",
+    "wind"
+  ],
+  "license": "proprietary",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NASA/NASA_GSFC_MERRA_slv_2.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NASA/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/NASA/NASA_GSFC_MERRA_slv_2",
+      "rel": "related",
+      "title": "Run the example for NASA/GSFC/MERRA/slv/2 in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/NASA/NASA_GSFC_MERRA_slv_2_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/NASA_GSFC_MERRA_slv_2#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "href": "https://earthdata.nasa.gov/collaborate/open-data-services-and-software/data-information-policy",
+      "rel": "license",
+      "type": "text/html"
+    }
+  ],
+  "providers": [
+    {
+      "name": "NASA/MERRA",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://gmao.gsfc.nasa.gov/reanalysis/MERRA-2/"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_GSFC_MERRA_slv_2"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "eo:bands": [
+      {
+        "description": "Cloud top pressure",
+        "gee:units": "Pa",
+        "name": "CLDPRS",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Cloud top temperature",
+        "gee:units": "K",
+        "name": "CLDTMP",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Zero plane displacement height",
+        "gee:units": "m",
+        "name": "DISPH",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Height at 1000 mb",
+        "gee:units": "m",
+        "name": "H1000",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Height at 250 hPa",
+        "gee:units": "m",
+        "name": "H250",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Height at 500 hPa",
+        "gee:units": "m",
+        "name": "H500",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Height at 850 hPa",
+        "gee:units": "m",
+        "name": "H850",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Omega at 500 hPa",
+        "gee:units": "Pa/s",
+        "name": "OMEGA500",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Pbltop pressure",
+        "gee:units": "Pa",
+        "name": "PBLTOP",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Surface pressure",
+        "gee:units": "Pa",
+        "name": "PS",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Specific humidity at 250 hPa",
+        "gee:units": "Mass fraction",
+        "name": "Q250",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Specific humidity at 500 hPa",
+        "gee:units": "Mass fraction",
+        "name": "Q500",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Specific humidity at 850 hPa",
+        "gee:units": "Mass fraction",
+        "name": "Q850",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "10-meter specific humidity",
+        "gee:units": "Mass fraction",
+        "name": "QV10M",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "2-meter specific humidity",
+        "gee:units": "Mass fraction",
+        "name": "QV2M",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Sea level pressure",
+        "gee:units": "Pa",
+        "name": "SLP",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "10-meter air temperature",
+        "gee:units": "K",
+        "name": "T10M",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Air temperature at 250 hPa",
+        "gee:units": "K",
+        "name": "T250",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Dew point temperature at 2 m",
+        "gee:units": "K",
+        "name": "T2MDEW",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Wet bulb temperature at 2 m",
+        "gee:units": "K",
+        "name": "T2MWET",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "2-meter air temperature",
+        "gee:units": "K",
+        "name": "T2M",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Air temperature at 500 hPa",
+        "gee:units": "K",
+        "name": "T500",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Air temperature at 850 hPa",
+        "gee:units": "K",
+        "name": "T850",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Total column ozone",
+        "gee:units": "Dobson",
+        "name": "TO3",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Total column odd oxygen",
+        "gee:units": "kg/m^2",
+        "name": "TOX",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Total precipitable ice water",
+        "gee:units": "kg/m^2",
+        "name": "TQI",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Total precipitable liquid water",
+        "gee:units": "kg/m^2",
+        "name": "TQL",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Total precipitable water vapor",
+        "gee:units": "kg/m^2",
+        "name": "TQV",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Tropopause pressure (TROPP) based on blended estimate",
+        "gee:units": "Pa",
+        "name": "TROPPB",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Tropopause pressure based on thermal estimate",
+        "gee:units": "Pa",
+        "name": "TROPPT",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Tropopause pressure based on epv estimate",
+        "gee:units": "Pa",
+        "name": "TROPPV",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Tropopause specific humidity using blended tropp (TROPPB) estimate\n",
+        "gee:units": "Mass fraction",
+        "name": "TROPQ",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Tropopause temperature using blended tropp estimate",
+        "gee:units": "K",
+        "name": "TROPT",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Surface skin temperature",
+        "gee:units": "K",
+        "name": "TS",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "10-meter eastward wind",
+        "gee:units": "m/s",
+        "name": "U10M",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Eastward wind at 250 hPa",
+        "gee:units": "m/s",
+        "name": "U250",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "2-meter eastward wind",
+        "gee:units": "m/s",
+        "name": "U2M",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Eastward wind at 500 hPa",
+        "gee:units": "m/s",
+        "name": "U500",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Eastward wind at 50 meters",
+        "gee:units": "m/s",
+        "name": "U50M",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Eastward wind at 850 hPa",
+        "gee:units": "m/s",
+        "name": "U850",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "10-meter northward wind",
+        "gee:units": "m/s",
+        "name": "V10M",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Northward wind at 250 hPa",
+        "gee:units": "m/s",
+        "name": "V250",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "2-meter northward wind",
+        "gee:units": "m/s",
+        "name": "V2M",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Northward wind at 500 hPa",
+        "gee:units": "m/s",
+        "name": "V500",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Northward wind at 50 meters",
+        "gee:units": "m/s",
+        "name": "V50M",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Northward wind at 850 hPa",
+        "gee:units": "m/s",
+        "name": "V850",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Lifting condensation level",
+        "gee:units": "m",
+        "name": "ZLCL",
+        "gsd": [
+          69375,
+          55000
+        ]
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "Surface Pressure",
+        "image_visualization": {
+          "band_vis": {
+            "bands": [
+              "PS"
+            ],
+            "max": [
+              116812.8627263942
+            ],
+            "min": [
+              81189.96666965343
+            ],
+            "palette": [
+              "001137",
+              "01abab",
+              "e7eb05",
+              "620500"
+            ]
+          }
+        },
+        "lookat": {
+          "lat": 39.91,
+          "lon": -95.62,
+          "zoom": 2
+        }
+      }
+    ],
+    "gsd": [
+      69375,
+      55000
+    ]
+  },
+  "title": "MERRA-2 M2T1NXSLV: Single-Level Diagnostics V5.12.4",
+  "type": "Collection",
+  "version": "V5.12.4",
+  "gee:status": "ready"
+}

@@ -1,0 +1,42 @@
+{
+  "description": "[Climate Hazards Center](https://www.chc.ucsb.edu/)\n",
+  "id": "UCSB-CHC",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UCSB-CHC/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UCSB-CHC/UCSB-CHC_CHIRPS_V3_DAILY_RNL.json",
+      "rel": "child",
+      "title": "UCSB-CHC_CHIRPS_V3_DAILY_RNL",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UCSB-CHC/UCSB-CHC_CHIRPS_V3_DAILY_SAT.json",
+      "rel": "child",
+      "title": "UCSB-CHC_CHIRPS_V3_DAILY_SAT",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UCSB-CHC/UCSB-CHC_CHIRPS_V3_PENTAD.json",
+      "rel": "child",
+      "title": "UCSB-CHC_CHIRPS_V3_PENTAD",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "UCSB-CHC",
+  "type": "Catalog"
+}

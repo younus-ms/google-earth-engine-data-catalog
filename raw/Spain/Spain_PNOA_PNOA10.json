@@ -1,0 +1,167 @@
+{
+  "description": "Mosaics of orthophotos from flights carried out between 2007 and 2018 by\nvarious public administration bodies at 10cm pixel resolution.\nThis data is provided by National Plan for Aerial Orthophotography Spain\n([PNOA](https://pnoa.ign.es)).\n\nFor more information, please see the\n[Spain orthophotos documentation](https://pnoa.ign.es/web/portal/pnoa-imagen/proceso-fotogrametrico)\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -9.32,
+          36.11,
+          4.7,
+          43.48
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2007-01-01T00:00:00Z",
+          "2019-01-01T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "orthophotos"
+  ],
+  "gee:terms_of_use": "The data is free and free use for any legitimate purpose,\nthe only strict obligation being that of acknowledging and mentioning the\norigin and ownership of the geographic information products and services\nlicensed as National Geographic Institute.\n\nFor more details, see [Terms of use](\n  http://www.ign.es/resources/licencia/Condiciones_licenciaUso_IGN.pdf)\n",
+  "gee:type": "image_collection",
+  "id": "Spain/PNOA/PNOA10",
+  "keywords": [
+    "orthophotos",
+    "pnoa",
+    "rgb",
+    "spain"
+  ],
+  "license": "proprietary",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Spain/Spain_PNOA_PNOA10.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Spain/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/Spain/Spain_PNOA_PNOA10",
+      "rel": "related",
+      "title": "Run the example for Spain/PNOA/PNOA10 in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/Spain/Spain_PNOA_PNOA10_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/Spain_PNOA_PNOA10#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Spain orthophotos",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://pnoa.ign.es/web/portal/pnoa-imagen/productos-a-descarga"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/Spain_PNOA_PNOA10"
+    }
+  ],
+  "sci:citation": "National Geographic Institute Spain",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "B": {
+      "gee:estimated_range": false,
+      "maximum": 255,
+      "minimum": 0
+    },
+    "G": {
+      "gee:estimated_range": false,
+      "maximum": 255,
+      "minimum": 0
+    },
+    "R": {
+      "gee:estimated_range": false,
+      "maximum": 255,
+      "minimum": 0
+    },
+    "eo:bands": [
+      {
+        "description": "Red",
+        "gee:units": "dn",
+        "name": "R",
+        "gsd": [
+          0.1
+        ]
+      },
+      {
+        "description": "Green",
+        "gee:units": "dn",
+        "name": "G",
+        "gsd": [
+          0.1
+        ]
+      },
+      {
+        "description": "Blue",
+        "gee:units": "dn",
+        "name": "B",
+        "gsd": [
+          0.1
+        ]
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "Spain RGB (10cm)",
+        "image_visualization": {
+          "band_vis": {
+            "bands": [
+              "R",
+              "G",
+              "B"
+            ],
+            "max": [
+              255
+            ],
+            "min": [
+              0
+            ]
+          }
+        },
+        "lookat": {
+          "lat": 38.98,
+          "lon": -1.85,
+          "zoom": 19
+        }
+      }
+    ],
+    "gsd": [
+      0.1
+    ]
+  },
+  "title": "Spain RGB orthophotos 10 cm",
+  "type": "Collection",
+  "gee:status": "ready"
+}

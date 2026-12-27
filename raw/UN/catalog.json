@@ -1,0 +1,30 @@
+{
+  "description": "The [United Nations Geospatial Data](https://geoportal.un.org/arcgis/home/) datasets.\n",
+  "id": "UN",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UN/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UN/UN_Geodata_BNDA_simplified_current.json",
+      "rel": "child",
+      "title": "UN_Geodata_BNDA_simplified_current",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "UN",
+  "type": "Catalog"
+}

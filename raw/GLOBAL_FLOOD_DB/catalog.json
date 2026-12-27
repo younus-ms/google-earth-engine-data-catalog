@@ -1,0 +1,30 @@
+{
+  "description": "Dataset from [Cloud to Street (C2S)](cloudtostreet.info/) and\n[Dartmouth Flood Observatory (DFO)](https://floodobservatory.colorado.edu/).\n",
+  "id": "GLOBAL_FLOOD_DB",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/GLOBAL_FLOOD_DB/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/GLOBAL_FLOOD_DB/GLOBAL_FLOOD_DB_MODIS_EVENTS_V1.json",
+      "rel": "child",
+      "title": "GLOBAL_FLOOD_DB_MODIS_EVENTS_V1",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "GLOBAL_FLOOD_DB",
+  "type": "Catalog"
+}

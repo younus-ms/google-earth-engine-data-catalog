@@ -1,0 +1,72 @@
+{
+  "description": "[Global Wetland Watch](https://www.globalwetlandwatch.org/) is an initiative\nfor mapping and monitoring wetland ecosystems, led by a partnership of\n[DHI](https://www.dhigroup.com/), the\n[UNEP-DHI Centre on Water and Environment](https://www.unepdhi.org/) and the\n[United Nations Environment Programme (UNEP)](https://www.unep.org/).\n\nIts products are designed to be used flexibly, so that countries can adapt them to\ntheir reporting and decision-making under multilateral environmental agreements, including the 2030\nAgenda for Sustainable Development, the Kunming-Montreal Global Biodiversity\nFramework and the Ramsar Convention on Wetlands.\n",
+  "gee:publisher": {
+    "contactDisplay": "Global Wetland Watch",
+    "contactLink": "https://www.globalwetlandwatch.org/contact/",
+    "link": "https://www.globalwetlandwatch.org/",
+    "type": "PUBLISHER"
+  },
+  "id": "global-wetland-watch",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/global-wetland-watch/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/global-wetland-watch/projects_global-wetland-watch_assets_results_annual_v1.json",
+      "rel": "child",
+      "title": "projects_global-wetland-watch_assets_results_annual_v1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/global-wetland-watch/projects_global-wetland-watch_assets_results_multiannual_v1.json",
+      "rel": "child",
+      "title": "projects_global-wetland-watch_assets_results_multiannual_v1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/global-wetland-watch/projects_global-wetland-watch_assets_features_water_frequency_v1.json",
+      "rel": "child",
+      "title": "projects_global-wetland-watch_assets_features_water_frequency_v1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/global-wetland-watch/projects_global-wetland-watch_assets_features_hand_v1.json",
+      "rel": "child",
+      "title": "projects_global-wetland-watch_assets_features_hand_v1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/global-wetland-watch/projects_global-wetland-watch_assets_coastal_tidal_composites_v1.json",
+      "rel": "child",
+      "title": "projects_global-wetland-watch_assets_coastal_tidal_composites_v1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/global-wetland-watch/projects_global-wetland-watch_assets_coastal_intertidal_frequency_v1.json",
+      "rel": "child",
+      "title": "projects_global-wetland-watch_assets_coastal_intertidal_frequency_v1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/global-wetland-watch/projects_global-wetland-watch_assets_features_ccdc_palsar2_v1.json",
+      "rel": "child",
+      "title": "projects_global-wetland-watch_assets_features_ccdc_palsar2_v1",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "Global Wetland Watch",
+  "type": "Catalog"
+}

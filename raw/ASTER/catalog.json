@@ -1,0 +1,30 @@
+{
+  "description": "The [Advanced Spaceborne Thermal Emission and Reflection Radiometer (ASTER)](https://terra.nasa.gov/about/terra-instruments/aster)\non board NASA's Terra spacecraft.\n",
+  "id": "ASTER",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ASTER/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ASTER/ASTER_AST_L1T_003.json",
+      "rel": "child",
+      "title": "ASTER_AST_L1T_003",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "ASTER",
+  "type": "Catalog"
+}

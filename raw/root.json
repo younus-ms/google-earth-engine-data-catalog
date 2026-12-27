@@ -1,0 +1,829 @@
+{
+  "description": "The [Earth Engine](https://earthengine.google.com/) Public Data Catalog.\n\nSee also:\n\n- [HTML version of the catalog](https://developers.google.com/earth-engine/datasets/catalog)\n- [STAC Browser version](https://radiantearth.github.io/stac-browser/#/external/storage.googleapis.com/earthengine-stac/catalog/catalog.json)\n",
+  "id": "GEE_catalog",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/AAFC/catalog.json",
+      "rel": "child",
+      "title": "AAFC",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ACA/catalog.json",
+      "rel": "child",
+      "title": "ACA",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/AHN/catalog.json",
+      "rel": "child",
+      "title": "AHN",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/AIRBUS/catalog.json",
+      "rel": "child",
+      "title": "AIRBUS",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ASTER/catalog.json",
+      "rel": "child",
+      "title": "ASTER",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/AU/catalog.json",
+      "rel": "child",
+      "title": "AU",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/BIOPAMA/catalog.json",
+      "rel": "child",
+      "title": "BIOPAMA",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/BLM/catalog.json",
+      "rel": "child",
+      "title": "BLM",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/BNETD/catalog.json",
+      "rel": "child",
+      "title": "BNETD",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/BNU/catalog.json",
+      "rel": "child",
+      "title": "BNU",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CANADA/catalog.json",
+      "rel": "child",
+      "title": "CANADA",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CAS/catalog.json",
+      "rel": "child",
+      "title": "CAS",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CGIAR/catalog.json",
+      "rel": "child",
+      "title": "CGIAR",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CIESIN/catalog.json",
+      "rel": "child",
+      "title": "CIESIN",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/COPERNICUS/catalog.json",
+      "rel": "child",
+      "title": "COPERNICUS",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CPOM/catalog.json",
+      "rel": "child",
+      "title": "CPOM",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CSIC/catalog.json",
+      "rel": "child",
+      "title": "CSIC",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CSIRO/catalog.json",
+      "rel": "child",
+      "title": "CSIRO",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CSP/catalog.json",
+      "rel": "child",
+      "title": "CSP",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/DLR/catalog.json",
+      "rel": "child",
+      "title": "DLR",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/DOE/catalog.json",
+      "rel": "child",
+      "title": "DOE",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ECMWF/catalog.json",
+      "rel": "child",
+      "title": "ECMWF",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/EDF/catalog.json",
+      "rel": "child",
+      "title": "EDF",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/EO1/catalog.json",
+      "rel": "child",
+      "title": "EO1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/EPA/catalog.json",
+      "rel": "child",
+      "title": "EPA",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ESA/catalog.json",
+      "rel": "child",
+      "title": "ESA",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Earth_Big_Data/catalog.json",
+      "rel": "child",
+      "title": "Earth_Big_Data",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Estonia/catalog.json",
+      "rel": "child",
+      "title": "Estonia",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/FAO/catalog.json",
+      "rel": "child",
+      "title": "FAO",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/FIRMS/catalog.json",
+      "rel": "child",
+      "title": "FIRMS",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/FORMA/catalog.json",
+      "rel": "child",
+      "title": "FORMA",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Finland/catalog.json",
+      "rel": "child",
+      "title": "Finland",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/GFW/catalog.json",
+      "rel": "child",
+      "title": "GFW",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/GLCF/catalog.json",
+      "rel": "child",
+      "title": "GLCF",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/GLIMS/catalog.json",
+      "rel": "child",
+      "title": "GLIMS",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/GLOBAL_FLOOD_DB/catalog.json",
+      "rel": "child",
+      "title": "GLOBAL_FLOOD_DB",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/GOOGLE/catalog.json",
+      "rel": "child",
+      "title": "GOOGLE",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/GRIDMET/catalog.json",
+      "rel": "child",
+      "title": "GRIDMET",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Germany/catalog.json",
+      "rel": "child",
+      "title": "Germany",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/HU_BERLIN/catalog.json",
+      "rel": "child",
+      "title": "HU_BERLIN",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/HYCOM/catalog.json",
+      "rel": "child",
+      "title": "HYCOM",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/IAHS/catalog.json",
+      "rel": "child",
+      "title": "IAHS",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/IBGE/catalog.json",
+      "rel": "child",
+      "title": "IBGE",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/IDAHO_EPSCOR/catalog.json",
+      "rel": "child",
+      "title": "IDAHO_EPSCOR",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/IGN/catalog.json",
+      "rel": "child",
+      "title": "IGN",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/IMD/catalog.json",
+      "rel": "child",
+      "title": "IMD",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/IPCC/catalog.json",
+      "rel": "child",
+      "title": "IPCC",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ISDASOIL/catalog.json",
+      "rel": "child",
+      "title": "ISDASOIL",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ISRIC/catalog.json",
+      "rel": "child",
+      "title": "ISRIC",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/IUCN/catalog.json",
+      "rel": "child",
+      "title": "IUCN",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JAXA/catalog.json",
+      "rel": "child",
+      "title": "JAXA",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JCU/catalog.json",
+      "rel": "child",
+      "title": "JCU",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/JRC/catalog.json",
+      "rel": "child",
+      "title": "JRC",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/KNTU/catalog.json",
+      "rel": "child",
+      "title": "KNTU",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LANDFIRE/catalog.json",
+      "rel": "child",
+      "title": "LANDFIRE",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LANDSAT/catalog.json",
+      "rel": "child",
+      "title": "LANDSAT",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/LARSE/catalog.json",
+      "rel": "child",
+      "title": "LARSE",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Latvia/catalog.json",
+      "rel": "child",
+      "title": "Latvia",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MERIT/catalog.json",
+      "rel": "child",
+      "title": "MERIT",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/MODIS/catalog.json",
+      "rel": "child",
+      "title": "MODIS",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NASA/catalog.json",
+      "rel": "child",
+      "title": "NASA",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NASA_USDA/catalog.json",
+      "rel": "child",
+      "title": "NASA_USDA",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NCEP_RE/catalog.json",
+      "rel": "child",
+      "title": "NCEP_RE",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/catalog.json",
+      "rel": "child",
+      "title": "NOAA",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NRCan/catalog.json",
+      "rel": "child",
+      "title": "NRCan",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Netherlands/catalog.json",
+      "rel": "child",
+      "title": "Netherlands",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OPERA/catalog.json",
+      "rel": "child",
+      "title": "OPERA",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OREGONSTATE/catalog.json",
+      "rel": "child",
+      "title": "OREGONSTATE",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OSU/catalog.json",
+      "rel": "child",
+      "title": "OSU",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenET/catalog.json",
+      "rel": "child",
+      "title": "OpenET",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenLandMap/catalog.json",
+      "rel": "child",
+      "title": "OpenLandMap",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Oxford/catalog.json",
+      "rel": "child",
+      "title": "Oxford",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/RESOLVE/catalog.json",
+      "rel": "child",
+      "title": "RESOLVE",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/RUB/catalog.json",
+      "rel": "child",
+      "title": "RUB",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/SKYSAT/catalog.json",
+      "rel": "child",
+      "title": "SKYSAT",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/SNU/catalog.json",
+      "rel": "child",
+      "title": "SNU",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Slovakia/catalog.json",
+      "rel": "child",
+      "title": "Slovakia",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Spain/catalog.json",
+      "rel": "child",
+      "title": "Spain",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Switzerland/catalog.json",
+      "rel": "child",
+      "title": "Switzerland",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TALLO/catalog.json",
+      "rel": "child",
+      "title": "TALLO",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TERN/catalog.json",
+      "rel": "child",
+      "title": "TERN",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TIGER/catalog.json",
+      "rel": "child",
+      "title": "TIGER",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TNC/catalog.json",
+      "rel": "child",
+      "title": "TNC",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TOMS/catalog.json",
+      "rel": "child",
+      "title": "TOMS",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TRMM/catalog.json",
+      "rel": "child",
+      "title": "TRMM",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TUBerlin/catalog.json",
+      "rel": "child",
+      "title": "TUBerlin",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Tsinghua/catalog.json",
+      "rel": "child",
+      "title": "Tsinghua",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UCSB/catalog.json",
+      "rel": "child",
+      "title": "UCSB",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UCSB-CHC/catalog.json",
+      "rel": "child",
+      "title": "UCSB-CHC",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UCSB-CHG/catalog.json",
+      "rel": "child",
+      "title": "UCSB-CHG",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UK/catalog.json",
+      "rel": "child",
+      "title": "UK",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UMD/catalog.json",
+      "rel": "child",
+      "title": "UMD",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UMN/catalog.json",
+      "rel": "child",
+      "title": "UMN",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UMT/catalog.json",
+      "rel": "child",
+      "title": "UMT",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UN/catalog.json",
+      "rel": "child",
+      "title": "UN",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UQ/catalog.json",
+      "rel": "child",
+      "title": "UQ",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USDA/catalog.json",
+      "rel": "child",
+      "title": "USDA",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USDOS/catalog.json",
+      "rel": "child",
+      "title": "USDOS",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USFS/catalog.json",
+      "rel": "child",
+      "title": "USFS",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USGS/catalog.json",
+      "rel": "child",
+      "title": "USGS",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UTOKYO/catalog.json",
+      "rel": "child",
+      "title": "UTOKYO",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/VITO/catalog.json",
+      "rel": "child",
+      "title": "VITO",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WCMC/catalog.json",
+      "rel": "child",
+      "title": "WCMC",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WHBU/catalog.json",
+      "rel": "child",
+      "title": "WHBU",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WHRC/catalog.json",
+      "rel": "child",
+      "title": "WHRC",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WM/catalog.json",
+      "rel": "child",
+      "title": "WM",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WORLDCLIM/catalog.json",
+      "rel": "child",
+      "title": "WORLDCLIM",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WRI/catalog.json",
+      "rel": "child",
+      "title": "WRI",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WWF/catalog.json",
+      "rel": "child",
+      "title": "WWF",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WorldPop/catalog.json",
+      "rel": "child",
+      "title": "WorldPop",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/YALE/catalog.json",
+      "rel": "child",
+      "title": "YALE",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/climate-and-sustainability/catalog.json",
+      "rel": "child",
+      "title": "climate-and-sustainability",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/edf-methanesat-ee/catalog.json",
+      "rel": "child",
+      "title": "edf-methanesat-ee",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ee-earth-timelapse/catalog.json",
+      "rel": "child",
+      "title": "ee-earth-timelapse",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ee-kbas-in-gee/catalog.json",
+      "rel": "child",
+      "title": "ee-kbas-in-gee",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ee-pkurelab/catalog.json",
+      "rel": "child",
+      "title": "ee-pkurelab",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/forestdatapartnership/catalog.json",
+      "rel": "child",
+      "title": "forestdatapartnership",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/gcp-public-data-weathernext/catalog.json",
+      "rel": "child",
+      "title": "gcp-public-data-weathernext",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/gcpm041u-lemur/catalog.json",
+      "rel": "child",
+      "title": "gcpm041u-lemur",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/global-pasture-watch/catalog.json",
+      "rel": "child",
+      "title": "global-pasture-watch",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/global-precipitation-nowcast/catalog.json",
+      "rel": "child",
+      "title": "global-precipitation-nowcast",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/global-wetland-watch/catalog.json",
+      "rel": "child",
+      "title": "global-wetland-watch",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/gtac-data-publish/catalog.json",
+      "rel": "child",
+      "title": "gtac-data-publish",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/iNaturalist/catalog.json",
+      "rel": "child",
+      "title": "iNaturalist",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/landandcarbon/catalog.json",
+      "rel": "child",
+      "title": "landandcarbon",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/malariaatlasproject/catalog.json",
+      "rel": "child",
+      "title": "malariaatlasproject",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/mangrovedatahub2/catalog.json",
+      "rel": "child",
+      "title": "mangrovedatahub2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/mapbiomas-public/catalog.json",
+      "rel": "child",
+      "title": "mapbiomas-public",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/nature-trace/catalog.json",
+      "rel": "child",
+      "title": "nature-trace",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/neon-prod-earthengine/catalog.json",
+      "rel": "child",
+      "title": "neon-prod-earthengine",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/ngis-cat/catalog.json",
+      "rel": "child",
+      "title": "ngis-cat",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/overture-maps/catalog.json",
+      "rel": "child",
+      "title": "overture-maps",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/planet-nicfi/catalog.json",
+      "rel": "child",
+      "title": "planet-nicfi",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/pml_evapotranspiration/catalog.json",
+      "rel": "child",
+      "title": "pml_evapotranspiration",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/sat-io/catalog.json",
+      "rel": "child",
+      "title": "sat-io",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "Google Earth Engine Catalog",
+  "type": "Catalog"
+}

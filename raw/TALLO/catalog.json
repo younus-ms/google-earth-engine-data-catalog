@@ -1,0 +1,30 @@
+{
+  "description": "[Tallo](https://github.com/selva-lab-repo/TALLO) is a global tree allometry and crown architecture database compiled by Tommaso Jucker et al.\n",
+  "id": "TALLO",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TALLO/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/TALLO/TALLO_TALLO_V1.json",
+      "rel": "child",
+      "title": "TALLO_TALLO_V1",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "TALLO",
+  "type": "Catalog"
+}

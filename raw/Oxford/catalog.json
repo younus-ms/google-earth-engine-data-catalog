@@ -1,0 +1,84 @@
+{
+  "description": "Oxford\n[Malaria Atlas Project (MAP)](https://www.bdi.ox.ac.uk/research/malaria-atlas-project)\ndatasets.\n",
+  "id": "Oxford",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Oxford/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Oxford/Oxford_MAP_EVI_5km_Monthly.json",
+      "rel": "child",
+      "title": "Oxford_MAP_EVI_5km_Monthly",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Oxford/Oxford_MAP_IGBP_Fractional_Landcover_5km_Annual.json",
+      "rel": "child",
+      "title": "Oxford_MAP_IGBP_Fractional_Landcover_5km_Annual",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Oxford/Oxford_MAP_LST_Day_5km_Monthly.json",
+      "rel": "child",
+      "title": "Oxford_MAP_LST_Day_5km_Monthly",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Oxford/Oxford_MAP_LST_Night_5km_Monthly.json",
+      "rel": "child",
+      "title": "Oxford_MAP_LST_Night_5km_Monthly",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Oxford/Oxford_MAP_TCB_5km_Monthly.json",
+      "rel": "child",
+      "title": "Oxford_MAP_TCB_5km_Monthly",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Oxford/Oxford_MAP_TCW_5km_Monthly.json",
+      "rel": "child",
+      "title": "Oxford_MAP_TCW_5km_Monthly",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Oxford/Oxford_MAP_accessibility_to_cities_2015_v1_0.json",
+      "rel": "child",
+      "title": "Oxford_MAP_accessibility_to_cities_2015_v1_0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Oxford/Oxford_MAP_accessibility_to_healthcare_2019.json",
+      "rel": "child",
+      "title": "Oxford_MAP_accessibility_to_healthcare_2019",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Oxford/Oxford_MAP_friction_surface_2015_v1_0.json",
+      "rel": "child",
+      "title": "Oxford_MAP_friction_surface_2015_v1_0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Oxford/Oxford_MAP_friction_surface_2019.json",
+      "rel": "child",
+      "title": "Oxford_MAP_friction_surface_2019",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "Oxford",
+  "type": "Catalog"
+}

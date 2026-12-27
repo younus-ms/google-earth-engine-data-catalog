@@ -1,0 +1,30 @@
+{
+  "description": "Digital elevation model (DEM) of the Antarctic ice sheet and ice shelves based\non observations recorded by the CryoSat-2 satellite from the UK's NERC Center\nfor [Polar Observation and Modelling (CPOM)](https://cpom.org.uk/).\n",
+  "id": "CPOM",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CPOM/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/CPOM/CPOM_CryoSat2_ANTARCTICA_DEM.json",
+      "rel": "child",
+      "title": "CPOM_CryoSat2_ANTARCTICA_DEM",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "CPOM",
+  "type": "Catalog"
+}

@@ -1,0 +1,1179 @@
+{
+  "description": "[GOES](https://www.goes.noaa.gov) satellites are geostationary weather satellites run by NOAA.\n\nThe Cloud and Moisture Imagery products are all at 2km\nresolution. Bands 1-6 are reflective. The dimensionless \"reflectance factor\" quantity is\nnormalized by the solar zenith angle. These bands support the characterization of clouds,\nvegetation, snow/ice, and aerosols. Bands 7-16 are emissive. The brightness temperature at the\nTop-Of-Atmosphere (TOA) is measured in Kelvin. These bands support the characterization of the\nsurface, clouds, water vapor, ozone, volcanic ash, and dust based on emissive properties.\n\nFormerly known as \"GOES East\"; replaced by\n[GOES-19](https://developers.google.com/earth-engine/datasets/catalog/NOAA_GOES_19_MCMIPF)\nas of April 7, 2025.\n\n[README](https://www.ncei.noaa.gov/products/satellite/goes-r-series)\n\nNOAA's Office of Satellite and Product Operations has a\n[General Satellite Messages](https://www.ospo.noaa.gov/Operations/messages.html)\nchannel with status updates.\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -90,
+          180,
+          90
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2017-07-10T00:00:00Z",
+          "2025-04-07T18:30:20.600000Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "atmosphere",
+    "satellite-imagery"
+  ],
+  "gee:interval": {
+    "interval": 10,
+    "type": "cadence",
+    "unit": "minute"
+  },
+  "gee:terms_of_use": "NOAA data, information, and products, regardless of the method of delivery,\nare not subject to copyright and carry no restrictions on their subsequent\nuse by the public. Once obtained, they may be put to any lawful use.\n",
+  "gee:type": "image_collection",
+  "id": "NOAA/GOES/16/MCMIPF",
+  "keywords": [
+    "abi",
+    "atmosphere",
+    "goes",
+    "goes-16",
+    "goes-east",
+    "goes-r",
+    "mcmip",
+    "nesdis",
+    "noaa",
+    "ospo",
+    "satellite-imagery",
+    "weather"
+  ],
+  "license": "proprietary",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_GOES_16_MCMIPF.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/NOAA/NOAA_GOES_16_MCMIPF",
+      "rel": "related",
+      "title": "Run the example for NOAA/GOES/16/MCMIPF in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/NOAA/NOAA_GOES_16_MCMIPF_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_GOES_16_MCMIPF#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "href": "https://console.cloud.google.com/storage/browser/gcp-public-data-goes-16/ABI-L2-MCMIPF/",
+      "rel": "source"
+    }
+  ],
+  "providers": [
+    {
+      "name": "NOAA",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://data.noaa.gov/onestop/collections/details/385d4d38-267e-40c1-859d-b5d8a079c5df"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_GOES_16_MCMIPF"
+    }
+  ],
+  "sci:citation": "Bah, Gunshor, Schmit, Generation of GOES-16 True Color Imagery without a\nGreen Band, 2018. [doi:10.1029/2018EA000379](https://doi.org/10.1029/2018EA000379)\n",
+  "sci:publications": [
+    {
+      "citation": "Product User Guide (PUG) Volume 5, [L2+ Products](\nhttps://www.goes-r.gov/products/docs/PUG-L2+-vol5.pdf).\n"
+    },
+    {
+      "citation": "Schmit, T., Griffith, P., et al, (2016), A closer look at the ABI on the GOES-R series, Bull.\nAmer. Meteor. Soc., 98(4), 681-698.\n[doi:10.1175/BAMS-D-15-00230.1](https://doi.org/10.1175/BAMS-D-15-00230.1)\n",
+      "doi": "10.1175/BAMS-D-15-00230.1"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "CMI_C01": {
+      "gee:estimated_range": false,
+      "maximum": 1.3,
+      "minimum": 0
+    },
+    "CMI_C02": {
+      "gee:estimated_range": false,
+      "maximum": 1.3,
+      "minimum": 0
+    },
+    "CMI_C03": {
+      "gee:estimated_range": false,
+      "maximum": 1.3,
+      "minimum": 0
+    },
+    "CMI_C04": {
+      "gee:estimated_range": false,
+      "maximum": 1.3,
+      "minimum": 0
+    },
+    "CMI_C05": {
+      "gee:estimated_range": false,
+      "maximum": 1.3,
+      "minimum": 0
+    },
+    "CMI_C06": {
+      "gee:estimated_range": false,
+      "maximum": 1.3,
+      "minimum": 0
+    },
+    "CMI_C07": {
+      "gee:estimated_range": false,
+      "maximum": 411.86,
+      "minimum": 197.31
+    },
+    "CMI_C08": {
+      "gee:estimated_range": false,
+      "maximum": 311.06,
+      "minimum": 138.05
+    },
+    "CMI_C09": {
+      "gee:estimated_range": false,
+      "maximum": 311.08,
+      "minimum": 137.7
+    },
+    "CMI_C10": {
+      "gee:estimated_range": false,
+      "maximum": 331.2,
+      "minimum": 126.91
+    },
+    "CMI_C11": {
+      "gee:estimated_range": false,
+      "maximum": 341.3,
+      "minimum": 127.69
+    },
+    "CMI_C12": {
+      "gee:estimated_range": false,
+      "maximum": 311.06,
+      "minimum": 117.49
+    },
+    "CMI_C13": {
+      "gee:estimated_range": false,
+      "maximum": 341.27,
+      "minimum": 89.62
+    },
+    "CMI_C14": {
+      "gee:estimated_range": false,
+      "maximum": 341.28,
+      "minimum": 96.19
+    },
+    "CMI_C15": {
+      "gee:estimated_range": false,
+      "maximum": 341.28,
+      "minimum": 97.38
+    },
+    "CMI_C16": {
+      "gee:estimated_range": false,
+      "maximum": 318.26,
+      "minimum": 92.7
+    },
+    "DQF_C01": {
+      "gee:estimated_range": false,
+      "maximum": 4,
+      "minimum": 0
+    },
+    "DQF_C02": {
+      "gee:estimated_range": false,
+      "maximum": 4,
+      "minimum": 0
+    },
+    "DQF_C03": {
+      "gee:estimated_range": false,
+      "maximum": 4,
+      "minimum": 0
+    },
+    "DQF_C04": {
+      "gee:estimated_range": false,
+      "maximum": 4,
+      "minimum": 0
+    },
+    "DQF_C05": {
+      "gee:estimated_range": false,
+      "maximum": 4,
+      "minimum": 0
+    },
+    "DQF_C06": {
+      "gee:estimated_range": false,
+      "maximum": 4,
+      "minimum": 0
+    },
+    "DQF_C07": {
+      "gee:estimated_range": false,
+      "maximum": 4,
+      "minimum": 0
+    },
+    "DQF_C08": {
+      "gee:estimated_range": false,
+      "maximum": 4,
+      "minimum": 0
+    },
+    "DQF_C09": {
+      "gee:estimated_range": false,
+      "maximum": 4,
+      "minimum": 0
+    },
+    "DQF_C10": {
+      "gee:estimated_range": false,
+      "maximum": 4,
+      "minimum": 0
+    },
+    "DQF_C11": {
+      "gee:estimated_range": false,
+      "maximum": 4,
+      "minimum": 0
+    },
+    "DQF_C12": {
+      "gee:estimated_range": false,
+      "maximum": 4,
+      "minimum": 0
+    },
+    "DQF_C13": {
+      "gee:estimated_range": false,
+      "maximum": 4,
+      "minimum": 0
+    },
+    "DQF_C14": {
+      "gee:estimated_range": false,
+      "maximum": 4,
+      "minimum": 0
+    },
+    "DQF_C15": {
+      "gee:estimated_range": false,
+      "maximum": 4,
+      "minimum": 0
+    },
+    "DQF_C16": {
+      "gee:estimated_range": false,
+      "maximum": 4,
+      "minimum": 0
+    },
+    "eo:bands": [
+      {
+        "center_wavelength": 0.47,
+        "description": "Visible - Blue\n\nDaytime aerosol over land, coastal water mapping.",
+        "gee:units": "Reflectance factor",
+        "gee:wavelength": "0.45-0.49\u00b5m",
+        "name": "CMI_C01",
+        "gsd": [
+          2000
+        ]
+      },
+      {
+        "description": "Data quality flags",
+        "gee:classes": [
+          {
+            "color": "ffffff",
+            "description": "Good pixels",
+            "value": 0
+          },
+          {
+            "color": "ff00ff",
+            "description": "Conditionally usable pixels",
+            "value": 1
+          },
+          {
+            "color": "0000ff",
+            "description": "Out of range pixels",
+            "value": 2
+          },
+          {
+            "color": "00ffff",
+            "description": "No value pixels",
+            "value": 3
+          },
+          {
+            "color": "ffff00",
+            "description": "Focal plane temperature threshold exceeded",
+            "value": 4
+          }
+        ],
+        "name": "DQF_C01",
+        "gsd": [
+          2000
+        ]
+      },
+      {
+        "center_wavelength": 0.64,
+        "description": "Visible - Red\n\nDaytime clouds, fog, insolation, winds",
+        "gee:units": "Reflectance factor",
+        "gee:wavelength": "0.59-0.69\u00b5m",
+        "name": "CMI_C02",
+        "gsd": [
+          2000
+        ]
+      },
+      {
+        "description": "Data quality flags",
+        "gee:classes": [
+          {
+            "color": "ffffff",
+            "description": "Good pixels",
+            "value": 0
+          },
+          {
+            "color": "ff00ff",
+            "description": "Conditionally usable pixels",
+            "value": 1
+          },
+          {
+            "color": "0000ff",
+            "description": "Out of range pixels",
+            "value": 2
+          },
+          {
+            "color": "00ffff",
+            "description": "No value pixels",
+            "value": 3
+          },
+          {
+            "color": "ffff00",
+            "description": "Focal plane temperature threshold exceeded",
+            "value": 4
+          }
+        ],
+        "name": "DQF_C02",
+        "gsd": [
+          2000
+        ]
+      },
+      {
+        "center_wavelength": 0.865,
+        "description": "Near-IR - Veggie\n\nDaytime vegetation, burn scar, aerosol over water, winds",
+        "gee:units": "Reflectance factor",
+        "gee:wavelength": "0.846-0.885\u00b5m",
+        "name": "CMI_C03",
+        "gsd": [
+          2000
+        ]
+      },
+      {
+        "description": "Data quality flags",
+        "gee:classes": [
+          {
+            "color": "ffffff",
+            "description": "Good pixels",
+            "value": 0
+          },
+          {
+            "color": "ff00ff",
+            "description": "Conditionally usable pixels",
+            "value": 1
+          },
+          {
+            "color": "0000ff",
+            "description": "Out of range pixels",
+            "value": 2
+          },
+          {
+            "color": "00ffff",
+            "description": "No value pixels",
+            "value": 3
+          },
+          {
+            "color": "ffff00",
+            "description": "Focal plane temperature threshold exceeded",
+            "value": 4
+          }
+        ],
+        "name": "DQF_C03",
+        "gsd": [
+          2000
+        ]
+      },
+      {
+        "center_wavelength": 1.378,
+        "description": "Near-IR - Cirrus\n\nDaytime cirrus cloud",
+        "gee:units": "Reflectance factor",
+        "gee:wavelength": "1.371-1.386\u00b5m",
+        "name": "CMI_C04",
+        "gsd": [
+          2000
+        ]
+      },
+      {
+        "description": "Data quality flags",
+        "gee:classes": [
+          {
+            "color": "ffffff",
+            "description": "Good pixels",
+            "value": 0
+          },
+          {
+            "color": "ff00ff",
+            "description": "Conditionally usable pixels",
+            "value": 1
+          },
+          {
+            "color": "0000ff",
+            "description": "Out of range pixels",
+            "value": 2
+          },
+          {
+            "color": "00ffff",
+            "description": "No value pixels",
+            "value": 3
+          },
+          {
+            "color": "ffff00",
+            "description": "Focal plane temperature threshold exceeded",
+            "value": 4
+          }
+        ],
+        "name": "DQF_C04",
+        "gsd": [
+          2000
+        ]
+      },
+      {
+        "center_wavelength": 1.61,
+        "description": "Near-IR - Snow/Ice\n\nDaytime cloud-top phase and particle size, snow",
+        "gee:units": "Reflectance factor",
+        "gee:wavelength": "1.58-1.64\u00b5m",
+        "name": "CMI_C05",
+        "gsd": [
+          2000
+        ]
+      },
+      {
+        "description": "Data quality flags",
+        "gee:classes": [
+          {
+            "color": "ffffff",
+            "description": "Good pixels",
+            "value": 0
+          },
+          {
+            "color": "ff00ff",
+            "description": "Conditionally usable pixels",
+            "value": 1
+          },
+          {
+            "color": "0000ff",
+            "description": "Out of range pixels",
+            "value": 2
+          },
+          {
+            "color": "00ffff",
+            "description": "No value pixels",
+            "value": 3
+          },
+          {
+            "color": "ffff00",
+            "description": "Focal plane temperature threshold exceeded",
+            "value": 4
+          }
+        ],
+        "name": "DQF_C05",
+        "gsd": [
+          2000
+        ]
+      },
+      {
+        "center_wavelength": 2.25,
+        "description": "Near IR - Cloud Particle Size\n\nDaytime land, cloud properties, particle size, vegetation, snow",
+        "gee:units": "Reflectance factor",
+        "gee:wavelength": "2.225-2.275\u00b5m",
+        "name": "CMI_C06",
+        "gsd": [
+          2000
+        ]
+      },
+      {
+        "description": "Data quality flags",
+        "gee:classes": [
+          {
+            "color": "ffffff",
+            "description": "Good pixels",
+            "value": 0
+          },
+          {
+            "color": "ff00ff",
+            "description": "Conditionally usable pixels",
+            "value": 1
+          },
+          {
+            "color": "0000ff",
+            "description": "Out of range pixels",
+            "value": 2
+          },
+          {
+            "color": "00ffff",
+            "description": "No value pixels",
+            "value": 3
+          },
+          {
+            "color": "ffff00",
+            "description": "Focal plane temperature threshold exceeded",
+            "value": 4
+          }
+        ],
+        "name": "DQF_C06",
+        "gsd": [
+          2000
+        ]
+      },
+      {
+        "center_wavelength": 3.89,
+        "description": "Infrared - Shortwave Window\n\nBrightness",
+        "gee:units": "K",
+        "gee:wavelength": "3.80-4.00\u00b5m",
+        "name": "CMI_C07",
+        "gsd": [
+          2000
+        ]
+      },
+      {
+        "description": "Data quality flags",
+        "gee:classes": [
+          {
+            "color": "ffffff",
+            "description": "Good pixels",
+            "value": 0
+          },
+          {
+            "color": "ff00ff",
+            "description": "Conditionally usable pixels",
+            "value": 1
+          },
+          {
+            "color": "0000ff",
+            "description": "Out of range pixels",
+            "value": 2
+          },
+          {
+            "color": "00ffff",
+            "description": "No value pixels",
+            "value": 3
+          },
+          {
+            "color": "ffff00",
+            "description": "Focal plane temperature threshold exceeded",
+            "value": 4
+          }
+        ],
+        "name": "DQF_C07",
+        "gsd": [
+          2000
+        ]
+      },
+      {
+        "center_wavelength": 6.17,
+        "description": "Infrared - Upper-level water vapor\n\nHigh-level atmospheric water vapor, winds, rainfall\n\nBrightness",
+        "gee:units": "K",
+        "gee:wavelength": "5.77-6.6\u00b5m",
+        "name": "CMI_C08",
+        "gsd": [
+          2000
+        ]
+      },
+      {
+        "description": "Data quality flags",
+        "gee:classes": [
+          {
+            "color": "ffffff",
+            "description": "Good pixels",
+            "value": 0
+          },
+          {
+            "color": "ff00ff",
+            "description": "Conditionally usable pixels",
+            "value": 1
+          },
+          {
+            "color": "0000ff",
+            "description": "Out of range pixels",
+            "value": 2
+          },
+          {
+            "color": "00ffff",
+            "description": "No value pixels",
+            "value": 3
+          },
+          {
+            "color": "ffff00",
+            "description": "Focal plane temperature threshold exceeded",
+            "value": 4
+          }
+        ],
+        "name": "DQF_C08",
+        "gsd": [
+          2000
+        ]
+      },
+      {
+        "center_wavelength": 6.95,
+        "description": "Infrared - Mid-level water vapor\n\nMid-level atmospheric water vapor, winds, rainfall\n\nBrightness",
+        "gee:units": "K",
+        "gee:wavelength": "6.75-7.15\u00b5m",
+        "name": "CMI_C09",
+        "gsd": [
+          2000
+        ]
+      },
+      {
+        "description": "Data quality flags",
+        "gee:classes": [
+          {
+            "color": "ffffff",
+            "description": "Good pixels",
+            "value": 0
+          },
+          {
+            "color": "ff00ff",
+            "description": "Conditionally usable pixels",
+            "value": 1
+          },
+          {
+            "color": "0000ff",
+            "description": "Out of range pixels",
+            "value": 2
+          },
+          {
+            "color": "00ffff",
+            "description": "No value pixels",
+            "value": 3
+          },
+          {
+            "color": "ffff00",
+            "description": "Focal plane temperature threshold exceeded",
+            "value": 4
+          }
+        ],
+        "name": "DQF_C09",
+        "gsd": [
+          2000
+        ]
+      },
+      {
+        "center_wavelength": 7.34,
+        "description": "Infrared - Lower-level water vapor\n\nLower-level water vapor, winds, and sulfur dioxide\n\nBrightness",
+        "gee:units": "K",
+        "gee:wavelength": "7.24-7.44\u00b5m",
+        "name": "CMI_C10",
+        "gsd": [
+          2000
+        ]
+      },
+      {
+        "description": "Data quality flags",
+        "gee:classes": [
+          {
+            "color": "ffffff",
+            "description": "Good pixels",
+            "value": 0
+          },
+          {
+            "color": "ff00ff",
+            "description": "Conditionally usable pixels",
+            "value": 1
+          },
+          {
+            "color": "0000ff",
+            "description": "Out of range pixels",
+            "value": 2
+          },
+          {
+            "color": "00ffff",
+            "description": "No value pixels",
+            "value": 3
+          },
+          {
+            "color": "ffff00",
+            "description": "Focal plane temperature threshold exceeded",
+            "value": 4
+          }
+        ],
+        "name": "DQF_C10",
+        "gsd": [
+          2000
+        ]
+      },
+      {
+        "center_wavelength": 8.44,
+        "description": "Infrared - Cloud-top phase\n\nTotal water for stability, cloud phase, dust, sulfur dioxide, rainfall\n\nBrightness\n",
+        "gee:units": "K",
+        "gee:wavelength": "8.3-8.7\u00b5m",
+        "name": "CMI_C11",
+        "gsd": [
+          2000
+        ]
+      },
+      {
+        "description": "Data quality flags",
+        "gee:classes": [
+          {
+            "color": "ffffff",
+            "description": "Good pixels",
+            "value": 0
+          },
+          {
+            "color": "ff00ff",
+            "description": "Conditionally usable pixels",
+            "value": 1
+          },
+          {
+            "color": "0000ff",
+            "description": "Out of range pixels",
+            "value": 2
+          },
+          {
+            "color": "00ffff",
+            "description": "No value pixels",
+            "value": 3
+          },
+          {
+            "color": "ffff00",
+            "description": "Focal plane temperature threshold exceeded",
+            "value": 4
+          }
+        ],
+        "name": "DQF_C11",
+        "gsd": [
+          2000
+        ]
+      },
+      {
+        "center_wavelength": 9.61,
+        "description": "Infrared - Ozone\n\nTotal ozone, turbulence, winds",
+        "gee:units": "K",
+        "gee:wavelength": "9.42-9.8\u00b5m",
+        "name": "CMI_C12",
+        "gsd": [
+          2000
+        ]
+      },
+      {
+        "description": "Data quality flags",
+        "gee:classes": [
+          {
+            "color": "ffffff",
+            "description": "Good pixels",
+            "value": 0
+          },
+          {
+            "color": "ff00ff",
+            "description": "Conditionally usable pixels",
+            "value": 1
+          },
+          {
+            "color": "0000ff",
+            "description": "Out of range pixels",
+            "value": 2
+          },
+          {
+            "color": "00ffff",
+            "description": "No value pixels",
+            "value": 3
+          },
+          {
+            "color": "ffff00",
+            "description": "Focal plane temperature threshold exceeded",
+            "value": 4
+          }
+        ],
+        "name": "DQF_C12",
+        "gsd": [
+          2000
+        ]
+      },
+      {
+        "center_wavelength": 10.35,
+        "description": "Infrared - \"Clean\" longwave window\n\nSurface and clouds\n\nBrightness",
+        "gee:units": "K",
+        "gee:wavelength": "10.1-10.6\u00b5m",
+        "name": "CMI_C13",
+        "gsd": [
+          2000
+        ]
+      },
+      {
+        "description": "Data quality flags",
+        "gee:classes": [
+          {
+            "color": "ffffff",
+            "description": "Good pixels",
+            "value": 0
+          },
+          {
+            "color": "ff00ff",
+            "description": "Conditionally usable pixels",
+            "value": 1
+          },
+          {
+            "color": "0000ff",
+            "description": "Out of range pixels",
+            "value": 2
+          },
+          {
+            "color": "00ffff",
+            "description": "No value pixels",
+            "value": 3
+          },
+          {
+            "color": "ffff00",
+            "description": "Focal plane temperature threshold exceeded",
+            "value": 4
+          }
+        ],
+        "name": "DQF_C13",
+        "gsd": [
+          2000
+        ]
+      },
+      {
+        "center_wavelength": 11.19,
+        "description": "Infrared - Longwave window\n\nImagery, sea surface temperature, clouds, rainfall\n\nBrightness",
+        "gee:units": "K",
+        "gee:wavelength": "10.8-11.6\u00b5m",
+        "name": "CMI_C14",
+        "gsd": [
+          2000
+        ]
+      },
+      {
+        "description": "Data quality flags",
+        "gee:classes": [
+          {
+            "color": "ffffff",
+            "description": "Good pixels",
+            "value": 0
+          },
+          {
+            "color": "ff00ff",
+            "description": "Conditionally usable pixels",
+            "value": 1
+          },
+          {
+            "color": "0000ff",
+            "description": "Out of range pixels",
+            "value": 2
+          },
+          {
+            "color": "00ffff",
+            "description": "No value pixels",
+            "value": 3
+          },
+          {
+            "color": "ffff00",
+            "description": "Focal plane temperature threshold exceeded",
+            "value": 4
+          }
+        ],
+        "name": "DQF_C14",
+        "gsd": [
+          2000
+        ]
+      },
+      {
+        "center_wavelength": 12.3,
+        "description": "Infrared \"Dirty\" longwave\n\nTotal water, volcanic ash, sea surface temperature\n\nBrightness",
+        "gee:units": "K",
+        "gee:wavelength": "11.8-12.8\u00b5m",
+        "name": "CMI_C15",
+        "gsd": [
+          2000
+        ]
+      },
+      {
+        "description": "Data quality flags",
+        "gee:classes": [
+          {
+            "color": "ffffff",
+            "description": "Good pixels",
+            "value": 0
+          },
+          {
+            "color": "ff00ff",
+            "description": "Conditionally usable pixels",
+            "value": 1
+          },
+          {
+            "color": "0000ff",
+            "description": "Out of range pixels",
+            "value": 2
+          },
+          {
+            "color": "00ffff",
+            "description": "No value pixels",
+            "value": 3
+          },
+          {
+            "color": "ffff00",
+            "description": "Focal plane temperature threshold exceeded",
+            "value": 4
+          }
+        ],
+        "name": "DQF_C15",
+        "gsd": [
+          2000
+        ]
+      },
+      {
+        "center_wavelength": 13.3,
+        "description": "Infrared - CO_2 longwave\n\nAir temperature, cloud heights\n\nBrightness",
+        "gee:units": "K",
+        "gee:wavelength": "13.0-13.6\u00b5m",
+        "name": "CMI_C16",
+        "gsd": [
+          2000
+        ]
+      },
+      {
+        "description": "Data quality flags",
+        "gee:classes": [
+          {
+            "color": "ffffff",
+            "description": "Good pixels",
+            "value": 0
+          },
+          {
+            "color": "ff00ff",
+            "description": "Conditionally usable pixels",
+            "value": 1
+          },
+          {
+            "color": "0000ff",
+            "description": "Out of range pixels",
+            "value": 2
+          },
+          {
+            "color": "00ffff",
+            "description": "No value pixels",
+            "value": 3
+          },
+          {
+            "color": "ffff00",
+            "description": "Focal plane temperature threshold exceeded",
+            "value": 4
+          }
+        ],
+        "name": "DQF_C16",
+        "gsd": [
+          2000
+        ]
+      }
+    ],
+    "gee:schema": [
+      {
+        "description": "Offset to add to scaled CMI_C01 values",
+        "name": "CMI_C01_offset",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Scale to multiply with raw CMI_C01 values",
+        "name": "CMI_C01_scale",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Offset to add to scaled CMI_C02 values",
+        "name": "CMI_C02_offset",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Scale to multiply with raw CMI_C02 values",
+        "name": "CMI_C02_scale",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Offset to add to scaled CMI_C03 values",
+        "name": "CMI_C03_offset",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Scale to multiply with raw CMI_C03 values",
+        "name": "CMI_C03_scale",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Offset to add to scaled CMI_C04 values",
+        "name": "CMI_C04_offset",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Scale to multiply with raw CMI_C04 values",
+        "name": "CMI_C04_scale",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Offset to add to scaled CMI_C05 values",
+        "name": "CMI_C05_offset",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Scale to multiply with raw CMI_C05 values",
+        "name": "CMI_C05_scale",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Offset to add to scaled CMI_C06 values",
+        "name": "CMI_C06_offset",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Scale to multiply with raw CMI_C06 values",
+        "name": "CMI_C06_scale",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Offset to add to scaled CMI_C07 values",
+        "name": "CMI_C07_offset",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Scale to multiply with raw CMI_C07 values",
+        "name": "CMI_C07_scale",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Offset to add to scaled CMI_C08 values",
+        "name": "CMI_C08_offset",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Scale to multiply with raw CMI_C08 values",
+        "name": "CMI_C08_scale",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Offset to add to scaled CMI_C09 values",
+        "name": "CMI_C09_offset",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Scale to multiply with raw CMI_C09 values",
+        "name": "CMI_C09_scale",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Offset to add to scaled CMI_C10 values",
+        "name": "CMI_C10_offset",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Scale to multiply with raw CMI_C10 values",
+        "name": "CMI_C10_scale",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Offset to add to scaled CMI_C11 values",
+        "name": "CMI_C11_offset",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Scale to multiply with raw CMI_C11 values",
+        "name": "CMI_C11_scale",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Offset to add to scaled CMI_C12 values",
+        "name": "CMI_C12_offset",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Scale to multiply with raw CMI_C12 values",
+        "name": "CMI_C12_scale",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Offset to add to scaled CMI_C13 values",
+        "name": "CMI_C13_offset",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Scale to multiply with raw CMI_C13 values",
+        "name": "CMI_C13_scale",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Offset to add to scaled CMI_C14 values",
+        "name": "CMI_C14_offset",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Scale to multiply with raw CMI_C14 values",
+        "name": "CMI_C14_scale",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Offset to add to scaled CMI_C15 values",
+        "name": "CMI_C15_offset",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Scale to multiply with raw CMI_C15 values",
+        "name": "CMI_C15_scale",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Offset to add to scaled CMI_C16 values",
+        "name": "CMI_C16_offset",
+        "type": "DOUBLE"
+      },
+      {
+        "description": "Scale to multiply with raw CMI_C16 values",
+        "name": "CMI_C16_scale",
+        "type": "DOUBLE"
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "Blue band",
+        "image_visualization": {
+          "band_vis": {
+            "bands": [
+              "CMI_C01"
+            ],
+            "max": [
+              3000
+            ],
+            "min": [
+              0
+            ]
+          }
+        },
+        "lookat": {
+          "lat": 35.7,
+          "lon": -75,
+          "zoom": 3
+        }
+      }
+    ],
+    "gsd": [
+      2000
+    ]
+  },
+  "title": "GOES-16 MCMIPF Series ABI Level 2 Cloud and Moisture Imagery Full Disk",
+  "type": "Collection",
+  "gee:status": "ready"
+}

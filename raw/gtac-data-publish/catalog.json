@@ -1,0 +1,48 @@
+{
+  "description": "The USDA Forest Service provides a suite of national datasets to monitor\nthe health and diversity of forests, grasslands, and surrounding\nlandscapes across the United States.\n\nThese datasets offer a wide range of applications for federal, state, and\nprivate partners to support the sustainable use and management of natural\nresources and land uses to meet diverse public needs.\n",
+  "gee:publisher": {
+    "contactDisplay": "USDA Forest Service",
+    "contactLink": "",
+    "link": "https://www.fs.usda.gov/",
+    "type": "PUBLISHER"
+  },
+  "id": "gtac-data-publish",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/gtac-data-publish/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/gtac-data-publish/projects_gtac-data-publish_assets_LCMS_Product_Version_2025-11.json",
+      "rel": "child",
+      "title": "projects_gtac-data-publish_assets_LCMS_Product_Version_2025-11",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/gtac-data-publish/projects_gtac-data-publish_assets_TCC_Product_Version_2025-6.json",
+      "rel": "child",
+      "title": "projects_gtac-data-publish_assets_TCC_Product_Version_2025-6",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/gtac-data-publish/projects_gtac-data-publish_assets_TreeMap_Product_Version_2023-1.json",
+      "rel": "child",
+      "title": "projects_gtac-data-publish_assets_TreeMap_Product_Version_2023-1",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "USDA Forest Service",
+  "type": "Catalog"
+}

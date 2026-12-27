@@ -1,0 +1,153 @@
+{
+  "description": "This dataset represents global tree heights based on a fusion of\nspaceborne-lidar data (2005) from the Geoscience Laser Altimeter\nSystem (GLAS) and ancillary geospatial data. See\n[Simard et al. (2011)](https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2011JG001708)\nfor details.\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -90,
+          180,
+          90
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2005-05-20T00:00:00Z",
+          "2005-06-23T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "forest-biomass"
+  ],
+  "gee:terms_of_use": "Most materials published on the Earth Observatory, including images, are\nfreely available for re-publication or re-use, including commercial\npurposes, except for where copyright is indicated.\n\nNASA's Earth Observatory must be given credit for its original materials;\nthe only mandatory credit is NASA.\n\nFor more information about using NASA imagery visit the [Earth Observatory\nImage Use Policy](https://earthobservatory.nasa.gov/ImageUse/) site.\n",
+  "gee:type": "image",
+  "id": "NASA/JPL/global_forest_canopy_height_2005",
+  "keywords": [
+    "canopy",
+    "forest",
+    "forest-biomass",
+    "geophysical",
+    "glas",
+    "jpl",
+    "nasa"
+  ],
+  "license": "proprietary",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NASA/NASA_JPL_global_forest_canopy_height_2005.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NASA/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/NASA/NASA_JPL_global_forest_canopy_height_2005",
+      "rel": "related",
+      "title": "Run the example for NASA/JPL/global_forest_canopy_height_2005 in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/NASA/NASA_JPL_global_forest_canopy_height_2005_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/NASA_JPL_global_forest_canopy_height_2005#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    }
+  ],
+  "providers": [
+    {
+      "name": "NASA/JPL",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://earthobservatory.nasa.gov"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_JPL_global_forest_canopy_height_2005"
+    }
+  ],
+  "sci:citation": "Simard, M., Pinto, N., Fisher, J., Baccini, A. 2011. Mapping forest\ncanopy height globally with spaceborne lidar. Journal of Geophysical\nResearch. 116: G04021.\n[doi:10.1029/2011JG001708](https://doi.org/10.1029/2011JG001708)\n",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "1": {
+      "gee:estimated_range": true,
+      "maximum": 73,
+      "minimum": 0
+    },
+    "eo:bands": [
+      {
+        "description": "Tree heights",
+        "gee:units": "m",
+        "name": "1",
+        "gsd": [
+          927.67
+        ]
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "Forest Canopy Height",
+        "image_visualization": {
+          "band_vis": {
+            "bands": [
+              "1"
+            ],
+            "max": [
+              30
+            ],
+            "min": [
+              0
+            ],
+            "palette": [
+              "ffffff",
+              "fcd163",
+              "99b718",
+              "66a000",
+              "3e8601",
+              "207401",
+              "056201",
+              "004c00",
+              "011301"
+            ]
+          }
+        },
+        "lookat": {
+          "lat": 28.3,
+          "lon": -28.1,
+          "zoom": 1
+        }
+      }
+    ],
+    "gsd": [
+      927.67
+    ]
+  },
+  "title": "Global Forest Canopy Height, 2005",
+  "type": "Collection",
+  "gee:status": "ready"
+}

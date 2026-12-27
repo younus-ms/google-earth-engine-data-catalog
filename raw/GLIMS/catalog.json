@@ -1,0 +1,54 @@
+{
+  "description": "[Global Land Ice Measurements From Space (GLIMS)](https://www.glims.org/)\ndatasets.\n",
+  "id": "GLIMS",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/GLIMS/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/GLIMS/GLIMS_2016.json",
+      "rel": "child",
+      "title": "GLIMS_2016",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/GLIMS/GLIMS_20171027.json",
+      "rel": "child",
+      "title": "GLIMS_20171027",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/GLIMS/GLIMS_20210914.json",
+      "rel": "child",
+      "title": "GLIMS_20210914",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/GLIMS/GLIMS_20230607.json",
+      "rel": "child",
+      "title": "GLIMS_20230607",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/GLIMS/GLIMS_current.json",
+      "rel": "child",
+      "title": "GLIMS_current",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "GLIMS",
+  "type": "Catalog"
+}

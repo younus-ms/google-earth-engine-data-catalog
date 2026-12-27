@@ -1,0 +1,54 @@
+{
+  "description": "[World Database on Protected Areas (WDPA)](https://www.iucn.org/theme/protected-areas/our-work/world-database-protected-areas)\ndatasets from\n[World Commission on Protected Areas (WCPA)](https://www.iucn.org/commissions/world-commission-protected-areas).\n",
+  "id": "WCMC",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WCMC/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WCMC/WCMC_WDOECM_current_points.json",
+      "rel": "child",
+      "title": "WCMC_WDOECM_current_points",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WCMC/WCMC_WDOECM_current_polygons.json",
+      "rel": "child",
+      "title": "WCMC_WDOECM_current_polygons",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WCMC/WCMC_WDPA_current_points.json",
+      "rel": "child",
+      "title": "WCMC_WDPA_current_points",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WCMC/WCMC_WDPA_current_polygons.json",
+      "rel": "child",
+      "title": "WCMC_WDPA_current_polygons",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WCMC/WCMC_biomass_carbon_density_v1_0.json",
+      "rel": "child",
+      "title": "WCMC_biomass_carbon_density_v1_0",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "WCMC",
+  "type": "Catalog"
+}

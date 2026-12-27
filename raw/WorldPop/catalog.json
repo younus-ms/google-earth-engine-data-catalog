@@ -1,0 +1,60 @@
+{
+  "description": "[WorldPop Global Project Population Data](https://www.worldpop.org) datasets\nfrom the [University of Southampton](https://www.southampton.ac.uk/).\n",
+  "id": "WorldPop",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WorldPop/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WorldPop/WorldPop_GP_100m_pop.json",
+      "rel": "child",
+      "title": "WorldPop_GP_100m_pop",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WorldPop/WorldPop_GP_100m_pop_age_sex.json",
+      "rel": "child",
+      "title": "WorldPop_GP_100m_pop_age_sex",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WorldPop/WorldPop_GP_100m_pop_age_sex_cons_unadj.json",
+      "rel": "child",
+      "title": "WorldPop_GP_100m_pop_age_sex_cons_unadj",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WorldPop/WorldPop_GP_100m_R2025A_v1_age_sex.json",
+      "rel": "child",
+      "title": "WorldPop_GP_100m_R2025A_v1_age_sex",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WorldPop/WorldPop_GP_100m_R2025A_v1_pop.json",
+      "rel": "child",
+      "title": "WorldPop_GP_100m_R2025A_v1_pop",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/WorldPop/WorldPop_POP.json",
+      "rel": "child",
+      "title": "WorldPop_POP",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "WorldPop",
+  "type": "Catalog"
+}

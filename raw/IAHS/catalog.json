@@ -1,0 +1,30 @@
+{
+  "description": "Datasets from the\n[International Association of Hydrological Sciences (IAHS)](https://iahs.info/).\n",
+  "id": "IAHS",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/IAHS/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/IAHS/IAHS_GFPLAIN250_v0.json",
+      "rel": "child",
+      "title": "IAHS_GFPLAIN250_v0",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "IAHS",
+  "type": "Catalog"
+}

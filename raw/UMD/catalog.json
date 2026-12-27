@@ -1,0 +1,114 @@
+{
+  "description": "Datasets from the\n[Global Land Analysis & Discovery (GLAD)](https://glad.umd.edu/)\ngroup at the [University of Maryland](https://www.umd.edu/).\n",
+  "id": "UMD",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UMD/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UMD/UMD_GLAD_PRIMARY_HUMID_TROPICAL_FORESTS_v1.json",
+      "rel": "child",
+      "title": "UMD_GLAD_PRIMARY_HUMID_TROPICAL_FORESTS_v1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UMD/UMD_hansen_global_forest_change_2013.json",
+      "rel": "child",
+      "title": "UMD_hansen_global_forest_change_2013",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UMD/UMD_hansen_global_forest_change_2014.json",
+      "rel": "child",
+      "title": "UMD_hansen_global_forest_change_2014",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UMD/UMD_hansen_global_forest_change_2015.json",
+      "rel": "child",
+      "title": "UMD_hansen_global_forest_change_2015",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UMD/UMD_hansen_global_forest_change_2015_v1_3.json",
+      "rel": "child",
+      "title": "UMD_hansen_global_forest_change_2015_v1_3",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UMD/UMD_hansen_global_forest_change_2016_v1_4.json",
+      "rel": "child",
+      "title": "UMD_hansen_global_forest_change_2016_v1_4",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UMD/UMD_hansen_global_forest_change_2017_v1_5.json",
+      "rel": "child",
+      "title": "UMD_hansen_global_forest_change_2017_v1_5",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UMD/UMD_hansen_global_forest_change_2018_v1_6.json",
+      "rel": "child",
+      "title": "UMD_hansen_global_forest_change_2018_v1_6",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UMD/UMD_hansen_global_forest_change_2019_v1_7.json",
+      "rel": "child",
+      "title": "UMD_hansen_global_forest_change_2019_v1_7",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UMD/UMD_hansen_global_forest_change_2020_v1_8.json",
+      "rel": "child",
+      "title": "UMD_hansen_global_forest_change_2020_v1_8",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UMD/UMD_hansen_global_forest_change_2021_v1_9.json",
+      "rel": "child",
+      "title": "UMD_hansen_global_forest_change_2021_v1_9",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UMD/UMD_hansen_global_forest_change_2022_v1_10.json",
+      "rel": "child",
+      "title": "UMD_hansen_global_forest_change_2022_v1_10",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UMD/UMD_hansen_global_forest_change_2023_v1_11.json",
+      "rel": "child",
+      "title": "UMD_hansen_global_forest_change_2023_v1_11",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UMD/UMD_hansen_global_forest_change_2024_v1_12.json",
+      "rel": "child",
+      "title": "UMD_hansen_global_forest_change_2024_v1_12",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/UMD/UMD_hansen_global_forest_change_2025_v1_13.json",
+      "rel": "child",
+      "title": "UMD_hansen_global_forest_change_2025_v1_13",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "UMD",
+  "type": "Catalog"
+}

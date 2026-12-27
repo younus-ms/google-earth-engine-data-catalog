@@ -1,0 +1,341 @@
+{
+  "description": "Long-term MODIS LST day-time and night-time temperatures standard deviation\nat 1 km based on the 2000-2017 time series.\n\nDerived using the [data.table package and quantile function in R](https://gitlab.com/openlandmap/global-layers/tree/master/input_layers/MOD11A2).\nFor more info about the MODIS LST product see [this page](https://lpdaac.usgs.gov/products/mod11a2v006/).\nAntarctica is not included.\n\nTo access and visualize maps outside of Earth Engine, use [this page](https://opengeohub.org/about-openlandmap).\n\nIf you discover a bug, artifact or inconsistency in the LandGIS maps\nor if you have a question please use the following channels:\n\n *  [Technical issues and questions about the code](https://gitlab.com/openlandmap/global-layers/issues)\n *  [General questions and comments](https://disqus.com~/)\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -90,
+          180,
+          90
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2000-01-01T00:00:00Z",
+          "2018-01-01T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "weather-and-climate"
+  ],
+  "gee:terms_of_use": "[CC-BY-SA-4.0](https://spdx.org/licenses/CC-BY-SA-4.0.html)",
+  "gee:type": "image",
+  "gee:unusual_terms_of_use": true,
+  "gee:user_uploaded": true,
+  "id": "OpenLandMap/CLM/CLM_LST_MOD11A2-DAY_SD/v01",
+  "keywords": [
+    "climate",
+    "envirometrix",
+    "lst",
+    "mod11a2",
+    "modis",
+    "monthly",
+    "opengeohub",
+    "openlandmap",
+    "weather-and-climate"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenLandMap/OpenLandMap_CLM_CLM_LST_MOD11A2-DAY_SD_v01.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OpenLandMap/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/OpenLandMap/OpenLandMap_CLM_CLM_LST_MOD11A2-DAY_SD_v01",
+      "rel": "related",
+      "title": "Run the example for OpenLandMap/CLM/CLM_LST_MOD11A2-DAY_SD/v01 in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/OpenLandMap/OpenLandMap_CLM_CLM_LST_MOD11A2-DAY_SD_v01_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/OpenLandMap_CLM_CLM_LST_MOD11A2-DAY_SD_v01#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "href": "https://spdx.org/licenses/CC-BY-SA-4.0.html",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "href": "https://doi.org/10.5281/zenodo.1420114",
+      "rel": "cite-as"
+    }
+  ],
+  "providers": [
+    {
+      "name": "EnvirometriX Ltd",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://doi.org/10.5281/zenodo.1420114"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/OpenLandMap_CLM_CLM_LST_MOD11A2-DAY_SD_v01"
+    }
+  ],
+  "sci:citation": "Long-term MODIS LST day-time and night-time temperatures, sd and differences\nat 1 km based on the 2000-2017 time series\n[10.5281/zenodo.1420115](https://doi.org/10.5281/zenodo.1420114)\n",
+  "sci:doi": "10.5281/zenodo.1420114",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "apr": {
+      "gee:estimated_range": true,
+      "maximum": 390,
+      "minimum": 25
+    },
+    "aug": {
+      "gee:estimated_range": true,
+      "maximum": 390,
+      "minimum": 25
+    },
+    "dec": {
+      "gee:estimated_range": true,
+      "maximum": 390,
+      "minimum": 25
+    },
+    "eo:bands": [
+      {
+        "description": "Long-term Land Surface Temperature daytime monthly stddev, January",
+        "gee:scale": 0.02,
+        "gee:units": "K",
+        "name": "jan",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Long-term Land Surface Temperature daytime monthly stddev, February",
+        "gee:scale": 0.02,
+        "gee:units": "K",
+        "name": "feb",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Long-term Land Surface Temperature daytime monthly stddev, March",
+        "gee:scale": 0.02,
+        "gee:units": "K",
+        "name": "mar",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Long-term Land Surface Temperature daytime monthly stddev, April",
+        "gee:scale": 0.02,
+        "gee:units": "K",
+        "name": "apr",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Long-term Land Surface Temperature daytime monthly stddev, May",
+        "gee:scale": 0.02,
+        "gee:units": "K",
+        "name": "may",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Long-term Land Surface Temperature daytime monthly stddev, June",
+        "gee:scale": 0.02,
+        "gee:units": "K",
+        "name": "jun",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Long-term Land Surface Temperature daytime monthly stddev, July",
+        "gee:scale": 0.02,
+        "gee:units": "K",
+        "name": "jul",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Long-term Land Surface Temperature daytime monthly stddev, August",
+        "gee:scale": 0.02,
+        "gee:units": "K",
+        "name": "aug",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Long-term Land Surface Temperature daytime monthly stddev, September",
+        "gee:scale": 0.02,
+        "gee:units": "K",
+        "name": "sep",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Long-term Land Surface Temperature daytime monthly stddev, October",
+        "gee:scale": 0.02,
+        "gee:units": "K",
+        "name": "oct",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Long-term Land Surface Temperature daytime monthly stddev, November",
+        "gee:scale": 0.02,
+        "gee:units": "K",
+        "name": "nov",
+        "gsd": [
+          1000
+        ]
+      },
+      {
+        "description": "Long-term Land Surface Temperature daytime monthly stddev, December",
+        "gee:scale": 0.02,
+        "gee:units": "K",
+        "name": "dec",
+        "gsd": [
+          1000
+        ]
+      }
+    ],
+    "feb": {
+      "gee:estimated_range": true,
+      "maximum": 390,
+      "minimum": 25
+    },
+    "gee:visualizations": [
+      {
+        "display_name": "Long-term Land Surface Temperature daytime monthly sd",
+        "image_visualization": {
+          "band_vis": {
+            "bands": [
+              "jan"
+            ],
+            "max": [
+              390
+            ],
+            "min": [
+              25
+            ],
+            "palette": [
+              "2828ff",
+              "2828ff",
+              "6666ff",
+              "8989ff",
+              "a1a1ff",
+              "b2b2ff",
+              "c0c0ff",
+              "cbcbff",
+              "d5d5ff",
+              "dedeff",
+              "e6e6ff",
+              "ededff",
+              "f5f5ff",
+              "ffffff",
+              "fcfcff",
+              "fffbfb",
+              "fff4f4",
+              "ffeded",
+              "ffe5e5",
+              "ffdddd",
+              "ffd4d4",
+              "ffcbcb",
+              "ffbfbf",
+              "ffb2b2",
+              "ffa1a1",
+              "ff8a8a",
+              "ff6767",
+              "ff2929"
+            ]
+          }
+        },
+        "lookat": {
+          "lat": 30.7,
+          "lon": -5.6,
+          "zoom": 1
+        }
+      }
+    ],
+    "gsd": [
+      1000
+    ],
+    "jan": {
+      "gee:estimated_range": true,
+      "maximum": 390,
+      "minimum": 25
+    },
+    "jul": {
+      "gee:estimated_range": true,
+      "maximum": 390,
+      "minimum": 25
+    },
+    "jun": {
+      "gee:estimated_range": true,
+      "maximum": 390,
+      "minimum": 25
+    },
+    "mar": {
+      "gee:estimated_range": true,
+      "maximum": 390,
+      "minimum": 25
+    },
+    "may": {
+      "gee:estimated_range": true,
+      "maximum": 390,
+      "minimum": 25
+    },
+    "nov": {
+      "gee:estimated_range": true,
+      "maximum": 390,
+      "minimum": 25
+    },
+    "oct": {
+      "gee:estimated_range": true,
+      "maximum": 390,
+      "minimum": 25
+    },
+    "sep": {
+      "gee:estimated_range": true,
+      "maximum": 390,
+      "minimum": 25
+    }
+  },
+  "title": "OpenLandMap Long-term Land Surface Temperature Daytime Monthly Standard Deviation",
+  "type": "Collection",
+  "gee:status": "ready"
+}

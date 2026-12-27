@@ -1,0 +1,186 @@
+{
+  "description": "The [Food and Agriculture Organization (FAO)](https://www.fao.org/) datasets.\n",
+  "id": "FAO",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/FAO/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/FAO/FAO_GAUL_2015_level0.json",
+      "rel": "child",
+      "title": "FAO_GAUL_2015_level0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/FAO/FAO_GAUL_2015_level1.json",
+      "rel": "child",
+      "title": "FAO_GAUL_2015_level1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/FAO/FAO_GAUL_2015_level2.json",
+      "rel": "child",
+      "title": "FAO_GAUL_2015_level2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/FAO/FAO_GAUL_2025_level1.json",
+      "rel": "child",
+      "title": "FAO_GAUL_2025_level1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/FAO/FAO_GAUL_2025_level2.json",
+      "rel": "child",
+      "title": "FAO_GAUL_2025_level2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/FAO/FAO_GAUL_SIMPLIFIED_500m_2015_level0.json",
+      "rel": "child",
+      "title": "FAO_GAUL_SIMPLIFIED_500m_2015_level0",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/FAO/FAO_GAUL_SIMPLIFIED_500m_2015_level1.json",
+      "rel": "child",
+      "title": "FAO_GAUL_SIMPLIFIED_500m_2015_level1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/FAO/FAO_GAUL_SIMPLIFIED_500m_2015_level2.json",
+      "rel": "child",
+      "title": "FAO_GAUL_SIMPLIFIED_500m_2015_level2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/FAO/FAO_GAUL_SIMPLIFIED_500m_2025_level1.json",
+      "rel": "child",
+      "title": "FAO_GAUL_SIMPLIFIED_500m_2025_level1",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/FAO/FAO_GAUL_SIMPLIFIED_500m_2025_level2.json",
+      "rel": "child",
+      "title": "FAO_GAUL_SIMPLIFIED_500m_2025_level2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/FAO/FAO_GHG_1_DROSA_A.json",
+      "rel": "child",
+      "title": "FAO_GHG_1_DROSA_A",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/FAO/FAO_GHG_1_DROSE_A.json",
+      "rel": "child",
+      "title": "FAO_GHG_1_DROSE_A",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/FAO/FAO_SOFO_1_FPP.json",
+      "rel": "child",
+      "title": "FAO_SOFO_1_FPP",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/FAO/FAO_SOFO_1_TPP.json",
+      "rel": "child",
+      "title": "FAO_SOFO_1_TPP",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/FAO/FAO_WAPOR_2_L1_AETI_D.json",
+      "rel": "child",
+      "title": "FAO_WAPOR_2_L1_AETI_D",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/FAO/FAO_WAPOR_2_L1_E_D.json",
+      "rel": "child",
+      "title": "FAO_WAPOR_2_L1_E_D",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/FAO/FAO_WAPOR_2_L1_I_D.json",
+      "rel": "child",
+      "title": "FAO_WAPOR_2_L1_I_D",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/FAO/FAO_WAPOR_2_L1_NPP_D.json",
+      "rel": "child",
+      "title": "FAO_WAPOR_2_L1_NPP_D",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/FAO/FAO_WAPOR_2_L1_RET_D.json",
+      "rel": "child",
+      "title": "FAO_WAPOR_2_L1_RET_D",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/FAO/FAO_WAPOR_2_L1_RET_E.json",
+      "rel": "child",
+      "title": "FAO_WAPOR_2_L1_RET_E",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/FAO/FAO_WAPOR_2_L1_T_D.json",
+      "rel": "child",
+      "title": "FAO_WAPOR_2_L1_T_D",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/FAO/FAO_WAPOR_3_L1_AETI_D.json",
+      "rel": "child",
+      "title": "FAO_WAPOR_3_L1_AETI_D",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/FAO/FAO_WAPOR_3_L1_E_D.json",
+      "rel": "child",
+      "title": "FAO_WAPOR_3_L1_E_D",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/FAO/FAO_WAPOR_3_L1_I_D.json",
+      "rel": "child",
+      "title": "FAO_WAPOR_3_L1_I_D",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/FAO/FAO_WAPOR_3_L1_RET_D.json",
+      "rel": "child",
+      "title": "FAO_WAPOR_3_L1_RET_D",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/FAO/FAO_WAPOR_3_L1_RET_E.json",
+      "rel": "child",
+      "title": "FAO_WAPOR_3_L1_RET_E",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/FAO/FAO_WAPOR_3_L1_T_D.json",
+      "rel": "child",
+      "title": "FAO_WAPOR_3_L1_T_D",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "FAO",
+  "type": "Catalog"
+}

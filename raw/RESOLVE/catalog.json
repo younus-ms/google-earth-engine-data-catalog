@@ -1,0 +1,30 @@
+{
+  "description": "[RESOLVE Biodiversity and Wildlife Solutions](https://www.resolve.ngo/biodiversity_and_wildlife.htm)\ndataset.\n",
+  "id": "RESOLVE",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/RESOLVE/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/RESOLVE/RESOLVE_ECOREGIONS_2017.json",
+      "rel": "child",
+      "title": "RESOLVE_ECOREGIONS_2017",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "RESOLVE",
+  "type": "Catalog"
+}

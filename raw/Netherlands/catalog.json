@@ -1,0 +1,30 @@
+{
+  "description": "Orthophotos of Netherlands.\nAn orthophoto is an aerial photograph or satellite imagery geometrically\ncorrected such that the scale is uniform.\n\nThis catalog is dedicated to Netherlands Orthophotos from a variety of sources.\n",
+  "id": "Netherlands",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Netherlands/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/Netherlands/Netherlands_Beeldmateriaal_LUCHTFOTO_RGB.json",
+      "rel": "child",
+      "title": "Netherlands_Beeldmateriaal_LUCHTFOTO_RGB",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "Netherlands",
+  "type": "Catalog"
+}

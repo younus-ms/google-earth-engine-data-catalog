@@ -1,0 +1,60 @@
+{
+  "description": "[Parameter-elevation Regressions on Independent Slopes Model (PRISM)] datasets\nfrom [PRISM Group](https://www.prism.oregonstate.edu/)\nat [Oregon State University](https://oregonstate.edu/).\n\n",
+  "id": "OREGONSTATE",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OREGONSTATE/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OREGONSTATE/OREGONSTATE_PRISM_ANd.json",
+      "rel": "child",
+      "title": "OREGONSTATE_PRISM_ANd",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OREGONSTATE/OREGONSTATE_PRISM_AN81d.json",
+      "rel": "child",
+      "title": "OREGONSTATE_PRISM_AN81d",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OREGONSTATE/OREGONSTATE_PRISM_ANm.json",
+      "rel": "child",
+      "title": "OREGONSTATE_PRISM_ANm",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OREGONSTATE/OREGONSTATE_PRISM_AN81m.json",
+      "rel": "child",
+      "title": "OREGONSTATE_PRISM_AN81m",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OREGONSTATE/OREGONSTATE_PRISM_Norm81m.json",
+      "rel": "child",
+      "title": "OREGONSTATE_PRISM_Norm81m",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/OREGONSTATE/OREGONSTATE_PRISM_Norm91m.json",
+      "rel": "child",
+      "title": "OREGONSTATE_PRISM_Norm91m",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "OREGONSTATE",
+  "type": "Catalog"
+}

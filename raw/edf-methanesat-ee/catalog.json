@@ -1,0 +1,84 @@
+{
+  "description": "MethaneSAT LLC is a wholly owned subsidiary of Environmental Defense Fund. Launched into orbit on March 4th, 2024, [MethaneSAT](https://www.methanesat.org) was the first satellite developed and funded by an environmental nonprofit organization. It was the only methane-detecting satellite that saw the whole picture, measuring methane emissions from millions of small sources around the world that are a huge part of the problem. It was built with the purpose to speed up reductions in methane emissions as quickly as possible, so we can slow down global warming.\n\nThese datasets were derived from data collected by [MethaneSAT](https://www.methanesat.org) and [MethaneAIR](https://www.methanesat.org/project-updates/meet-methaneair) after May 2024. MethaneSAT data are freely available via request so that companies, governments, and advocates can speed up emissions cuts, track progress, and hold polluters truly accountable. \n\nUsers who are interested in downloading the data directly rather than exploring through Earth Engine may do so through Google Cloud Platform, where we have the same underlying datasets available.\n\nYou will need to apply for use of this data to access on both Google Earth Engine and Google Cloud Platform via [this form](https://forms.gle/jqw4Mvr63dsV1fUF8). See the dataset [Terms of Use](https://www.methanesat.org/sites/default/files/2025-02/MethaneSAT%20-%20Content%20License%20Terms%20of%20Use%20%28Revised%202-12-2025%29%5B25%5D.pdf) for more information.\n",
+  "gee:publisher": {
+    "contactDisplay": "EDF-MethaneSAT",
+    "contactLink": "https://www.methanesat.org/contact",
+    "link": "https://www.methanesat.org/data",
+    "type": "PUBLISHER"
+  },
+  "id": "edf-methanesat-ee",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/edf-methanesat-ee/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/edf-methanesat-ee/projects_edf-methanesat-ee_assets_msat_L3concentration.json",
+      "rel": "child",
+      "title": "projects_edf-methanesat-ee_assets_msat_L3concentration",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/edf-methanesat-ee/projects_edf-methanesat-ee_assets_msat_L4area.json",
+      "rel": "child",
+      "title": "projects_edf-methanesat-ee_assets_msat_L4area",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/edf-methanesat-ee/projects_edf-methanesat-ee_assets_msat_L4point.json",
+      "rel": "child",
+      "title": "projects_edf-methanesat-ee_assets_msat_L4point",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/edf-methanesat-ee/projects_edf-methanesat-ee_assets_mair_L3concentration.json",
+      "rel": "child",
+      "title": "projects_edf-methanesat-ee_assets_mair_L3concentration",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/edf-methanesat-ee/projects_edf-methanesat-ee_assets_mair_L4point.json",
+      "rel": "child",
+      "title": "projects_edf-methanesat-ee_assets_mair_L4point",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/edf-methanesat-ee/projects_edf-methanesat-ee_assets_public-preview_L3concentration.json",
+      "rel": "child",
+      "title": "projects_edf-methanesat-ee_assets_public-preview_L3concentration",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/edf-methanesat-ee/projects_edf-methanesat-ee_assets_public-preview_L4area.json",
+      "rel": "child",
+      "title": "projects_edf-methanesat-ee_assets_public-preview_L4area",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/edf-methanesat-ee/projects_edf-methanesat-ee_assets_public-preview_L4area_v2.json",
+      "rel": "child",
+      "title": "projects_edf-methanesat-ee_assets_public-preview_L4area_v2",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/edf-methanesat-ee/projects_edf-methanesat-ee_assets_public-preview_L4point.json",
+      "rel": "child",
+      "title": "projects_edf-methanesat-ee_assets_public-preview_L4point",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "Environmental Defense Fund - MethaneSAT",
+  "type": "Catalog"
+}

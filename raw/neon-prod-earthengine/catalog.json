@@ -1,0 +1,66 @@
+{
+  "description": "[The U.S. National Science Foundation's National Ecological Observatory\nNetwork (NEON)](https://www.neonscience.org/data-collection/airborne-remote-sensing)\nis a continental-scale observation facility operated by Battelle and\ndesigned to collect long-term open access ecological data to better\nunderstand how U.S. ecosystems are changing.\n\nIn addition to in situ data products, NEON provides repeat high-resolution\nairborne remote sensing data at 81 terrestrial and aquatic field sites\nthroughout the United States and Puerto Rico for ecological research and\nmonitoring.\n",
+  "gee:publisher": {
+    "contactDisplay": "listaopgee@battelleecology.org",
+    "contactLink": "",
+    "link": "https://www.neonscience.org/data-collection/airborne-remote-sensing",
+    "type": "PUBLISHER"
+  },
+  "id": "neon-prod-earthengine",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/neon-prod-earthengine/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/neon-prod-earthengine/projects_neon-prod-earthengine_assets_CHM_001.json",
+      "rel": "child",
+      "title": "projects_neon-prod-earthengine_assets_CHM_001",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/neon-prod-earthengine/projects_neon-prod-earthengine_assets_CNC_002.json",
+      "rel": "child",
+      "title": "projects_neon-prod-earthengine_assets_CNC_002",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/neon-prod-earthengine/projects_neon-prod-earthengine_assets_DEM_001.json",
+      "rel": "child",
+      "title": "projects_neon-prod-earthengine_assets_DEM_001",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/neon-prod-earthengine/projects_neon-prod-earthengine_assets_HSI_REFL_001.json",
+      "rel": "child",
+      "title": "projects_neon-prod-earthengine_assets_HSI_REFL_001",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/neon-prod-earthengine/projects_neon-prod-earthengine_assets_HSI_REFL_002.json",
+      "rel": "child",
+      "title": "projects_neon-prod-earthengine_assets_HSI_REFL_002",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/neon-prod-earthengine/projects_neon-prod-earthengine_assets_RGB_001.json",
+      "rel": "child",
+      "title": "projects_neon-prod-earthengine_assets_RGB_001",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "National Ecological Observatory Network",
+  "type": "Catalog"
+}

@@ -1,0 +1,30 @@
+{
+  "description": "Gridded Surface Meteorological (gridMET) dataset from the\n[Climatology Lab](http://www.climatologylab.org/gridmet.html).\n",
+  "id": "GRIDMET",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/GRIDMET/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/GRIDMET/GRIDMET_DROUGHT.json",
+      "rel": "child",
+      "title": "GRIDMET_DROUGHT",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "GRIDMET",
+  "type": "Catalog"
+}

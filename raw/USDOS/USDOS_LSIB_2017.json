@@ -1,0 +1,168 @@
+{
+  "description": "The United States Office of the Geographer provides\nthe Large Scale International Boundary (LSIB) dataset. It is derived\nfrom two other datasets: a LSIB line vector file and the World\nVector Shorelines (WVS) from the National Geospatial-Intelligence\nAgency (NGA). The interior boundaries reflect U.S. government policies\non boundaries, boundary disputes, and sovereignty. The exterior\nboundaries are derived from the WVS; however, the WVS coastline\ndata is outdated and generally shifted from between several hundred\nmeters to over a kilometer. Each feature is the polygonal area\nenclosed by interior boundaries and exterior coastlines where applicable,\nand many countries consist of multiple features, one per disjoint\nregion. Each of the 180,741 features is a part of the geometry\nof one of the 284 countries described in this dataset.\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -90,
+          180,
+          90
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2017-12-29T00:00:00Z",
+          "2017-12-29T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "infrastructure-boundaries"
+  ],
+  "gee:terms_of_use": "There are no restrictions on use of this US public domain data.",
+  "gee:type": "table",
+  "id": "USDOS/LSIB/2017",
+  "keywords": [
+    "borders",
+    "countries",
+    "dos",
+    "infrastructure-boundaries",
+    "political",
+    "table",
+    "usdos"
+  ],
+  "license": "proprietary",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USDOS/USDOS_LSIB_2017.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USDOS/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/USDOS/USDOS_LSIB_2017",
+      "rel": "related",
+      "title": "Run the example for USDOS/LSIB/2017 in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/USDOS/USDOS_LSIB_2017_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/USDOS_LSIB_2017#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/USDOS/USDOS_LSIB_2017_FeatureView",
+      "rel": "related",
+      "title": "Run the example for USDOS/LSIB/2017 in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USDOS/USDOS_LSIB_2017.json",
+      "rel": "latest-version",
+      "title": "USDOS/LSIB/2017",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/USDOS/USDOS_LSIB_2013.json",
+      "rel": "predecessor-version",
+      "title": "USDOS/LSIB/2013",
+      "type": "application/json"
+    }
+  ],
+  "providers": [
+    {
+      "name": "United States Department of State, Office of the Geographer",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://geonode.org/"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/USDOS_LSIB_2017"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "gee:feature_view_ingestion_params": {
+      "max_features_per_tile": 250,
+      "thinning_strategy": "HIGHER_DENSITY"
+    },
+    "gee:schema": [
+      {
+        "description": "Object ID",
+        "name": "OBJECTID",
+        "type": "STRING"
+      },
+      {
+        "description": "US-recognized country name",
+        "name": "COUNTRY_NA",
+        "type": "STRING"
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "Countries",
+        "lookat": {
+          "lat": 52.48,
+          "lon": 71.72,
+          "zoom": 1
+        },
+        "polygon_visualization": {
+          "property_name": "iso_num",
+          "property_vis": {
+            "max": [
+              894
+            ],
+            "min": [
+              0
+            ],
+            "palette": [
+              "f5ff64",
+              "b5ffb4",
+              "beeaff",
+              "ffc0e8",
+              "8e8dff",
+              "adadad"
+            ]
+          }
+        }
+      },
+      {
+        "display_name": "Countries",
+        "visualize_as": "FeatureView"
+      }
+    ]
+  },
+  "title": "LSIB 2017: Large Scale International Boundary Polygons, Detailed",
+  "type": "Collection",
+  "version": "2017",
+  "gee:status": "ready"
+}

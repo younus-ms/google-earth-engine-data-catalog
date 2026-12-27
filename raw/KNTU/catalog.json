@@ -1,0 +1,30 @@
+{
+  "description": "Iran-wide land cover dataset from\n[K. N. Toosi University of Technology LiDAR Lab (KNTU)](https://doi.org/10.1016/j.isprsjprs.2020.07.013).\n",
+  "id": "KNTU",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/KNTU/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/KNTU/KNTU_LiDARLab_IranLandCover_V1.json",
+      "rel": "child",
+      "title": "KNTU_LiDARLab_IranLandCover_V1",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "KNTU",
+  "type": "Catalog"
+}

@@ -1,0 +1,844 @@
+{
+  "description": "M2T1NXLND (or tavg1_2d_lnd_Nx) is an hourly time-averaged data\ncollection in Modern-Era Retrospective analysis for Research and\nApplications version 2 (MERRA-2). This collection consists of land\nsurface diagnostics, such a baseflow flux, runoff, surface soil wetness,\nroot zone soil wetness, water at surface layer, water at root zone\nlayer, and soil temperature at six layers. The data field is\ntime-stamped with the central time of an hour starting from 00:30 UTC,\ne.g.: 00:30, 01:30, ... , 23:30 UTC.\n\nMERRA-2 is the latest version of global atmospheric reanalysis for the\nsatellite era produced by NASA Global Modeling and Assimilation Office\n(GMAO) using the Goddard Earth Observing System Model (GEOS) version\n5.12.4. The dataset covers the period of 1980-present with the latency\nof ~3 weeks after the end of a month.\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180,
+          -90,
+          180,
+          90
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "1980-01-01T00:00:00Z",
+          "2026-12-01T23:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "cryosphere",
+    "precipitation",
+    "soil",
+    "water-vapor",
+    "weather-and-climate"
+  ],
+  "gee:interval": {
+    "interval": 1,
+    "type": "cadence",
+    "unit": "hour"
+  },
+  "gee:terms_of_use": "NASA promotes the full and open sharing of all data with research and\napplications communities, private industry, academia, and the general\npublic.\n",
+  "gee:type": "image_collection",
+  "id": "NASA/GSFC/MERRA/lnd/2",
+  "keywords": [
+    "climate",
+    "cryosphere",
+    "evaporation",
+    "ice",
+    "merra",
+    "precipitation",
+    "soil",
+    "temperature",
+    "water-vapor",
+    "weather-and-climate"
+  ],
+  "license": "proprietary",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NASA/NASA_GSFC_MERRA_lnd_2.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NASA/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/NASA/NASA_GSFC_MERRA_lnd_2",
+      "rel": "related",
+      "title": "Run the example for NASA/GSFC/MERRA/lnd/2 in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/NASA/NASA_GSFC_MERRA_lnd_2_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/NASA_GSFC_MERRA_lnd_2#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    },
+    {
+      "href": "https://earthdata.nasa.gov/collaborate/open-data-services-and-software/data-information-policy",
+      "rel": "license",
+      "type": "text/html"
+    }
+  ],
+  "providers": [
+    {
+      "name": "NASA/MERRA",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://gmao.gsfc.nasa.gov/reanalysis/MERRA-2/"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/NASA_GSFC_MERRA_lnd_2"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/version/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "BASEFLOW": {
+      "gee:estimated_range": true,
+      "maximum": 0.000129,
+      "minimum": 0
+    },
+    "ECHANGE": {
+      "gee:estimated_range": true,
+      "maximum": 689.084106,
+      "minimum": -2930.422119
+    },
+    "EVLAND": {
+      "gee:estimated_range": true,
+      "maximum": 0.000682,
+      "minimum": -0.00011
+    },
+    "EVPINTR": {
+      "gee:estimated_range": true,
+      "maximum": 582.820129,
+      "minimum": -55.257088
+    },
+    "EVPSBLN": {
+      "gee:estimated_range": true,
+      "maximum": 729.170471,
+      "minimum": -310.133972
+    },
+    "EVPSOIL": {
+      "gee:estimated_range": true,
+      "maximum": 1217.361816,
+      "minimum": -0.588216
+    },
+    "EVPTRNS": {
+      "gee:estimated_range": true,
+      "maximum": 1635.844116,
+      "minimum": -0.882528
+    },
+    "FRSAT": {
+      "gee:estimated_range": true,
+      "maximum": 0.983076,
+      "minimum": 0
+    },
+    "FRSNO": {
+      "gee:estimated_range": true,
+      "maximum": 1,
+      "minimum": 0
+    },
+    "FRUNST": {
+      "gee:estimated_range": true,
+      "maximum": 0.999996,
+      "minimum": 0
+    },
+    "FRWLT": {
+      "gee:estimated_range": true,
+      "maximum": 1,
+      "minimum": 0
+    },
+    "GHLAND": {
+      "gee:estimated_range": true,
+      "maximum": 304.674652,
+      "minimum": -245.165024
+    },
+    "GRN": {
+      "gee:estimated_range": true,
+      "maximum": 0.990087,
+      "minimum": 0
+    },
+    "GWETPROF": {
+      "gee:estimated_range": true,
+      "maximum": 0.99997,
+      "minimum": 0.086402
+    },
+    "GWETROOT": {
+      "gee:estimated_range": true,
+      "maximum": 1,
+      "minimum": 0.085486
+    },
+    "GWETTOP": {
+      "gee:estimated_range": true,
+      "maximum": 1,
+      "minimum": 0.010069
+    },
+    "LAI": {
+      "gee:estimated_range": true,
+      "maximum": 8.074079,
+      "minimum": 0
+    },
+    "LHLAND": {
+      "gee:estimated_range": true,
+      "maximum": 1682.572876,
+      "minimum": -308.962158
+    },
+    "LWLAND": {
+      "gee:estimated_range": true,
+      "maximum": 47.539799,
+      "minimum": -318.505249
+    },
+    "PARDFLAND": {
+      "gee:estimated_range": true,
+      "maximum": 277.006226,
+      "minimum": 0
+    },
+    "PARDRLAND": {
+      "gee:estimated_range": true,
+      "maximum": 441.66214,
+      "minimum": 0
+    },
+    "PRECSNOLAND": {
+      "gee:estimated_range": true,
+      "maximum": 0.008119,
+      "minimum": 0
+    },
+    "PRECTOTLAND": {
+      "gee:estimated_range": true,
+      "maximum": 0.110576,
+      "minimum": 0
+    },
+    "PRMC": {
+      "gee:estimated_range": true,
+      "maximum": 0.476084,
+      "minimum": 0.032228
+    },
+    "QINFIL": {
+      "gee:estimated_range": true,
+      "maximum": 0.012518,
+      "minimum": 0
+    },
+    "RUNOFF": {
+      "gee:estimated_range": true,
+      "maximum": 0.104504,
+      "minimum": 0
+    },
+    "RZMC": {
+      "gee:estimated_range": true,
+      "maximum": 0.478268,
+      "minimum": 0.031886
+    },
+    "SFMC": {
+      "gee:estimated_range": true,
+      "maximum": 0.478,
+      "minimum": 0.003945
+    },
+    "SHLAND": {
+      "gee:estimated_range": true,
+      "maximum": 768.705994,
+      "minimum": -1189.337036
+    },
+    "SMLAND": {
+      "gee:estimated_range": true,
+      "maximum": 0.007922,
+      "minimum": 0
+    },
+    "SNODP": {
+      "gee:estimated_range": true,
+      "maximum": 9.30012,
+      "minimum": 0
+    },
+    "SNOMAS": {
+      "gee:estimated_range": true,
+      "maximum": 3964.60083,
+      "minimum": 0
+    },
+    "SPLAND": {
+      "gee:estimated_range": true,
+      "maximum": 754.466675,
+      "minimum": -71.821953
+    },
+    "SPSNOW": {
+      "gee:estimated_range": true,
+      "maximum": 127.014771,
+      "minimum": -1287.324341
+    },
+    "SPWATR": {
+      "gee:estimated_range": true,
+      "maximum": 2e-06,
+      "minimum": -0.000305
+    },
+    "SWLAND": {
+      "gee:estimated_range": true,
+      "maximum": 1076.587158,
+      "minimum": 0
+    },
+    "TELAND": {
+      "gee:estimated_range": true,
+      "maximum": 1094454400,
+      "minimum": -2067449600
+    },
+    "TPSNOW": {
+      "gee:estimated_range": true,
+      "maximum": 273.160065,
+      "minimum": 207.983902
+    },
+    "TSAT": {
+      "gee:estimated_range": true,
+      "maximum": 319.159882,
+      "minimum": 231.97084
+    },
+    "TSOIL1": {
+      "gee:estimated_range": true,
+      "maximum": 326.169342,
+      "minimum": 235.693649
+    },
+    "TSOIL2": {
+      "gee:estimated_range": true,
+      "maximum": 317.313446,
+      "minimum": 236.820663
+    },
+    "TSOIL3": {
+      "gee:estimated_range": true,
+      "maximum": 314.921021,
+      "minimum": 238.600372
+    },
+    "TSOIL4": {
+      "gee:estimated_range": true,
+      "maximum": 313.186005,
+      "minimum": 241.158325
+    },
+    "TSOIL5": {
+      "gee:estimated_range": true,
+      "maximum": 311.295197,
+      "minimum": 244.400024
+    },
+    "TSOIL6": {
+      "gee:estimated_range": true,
+      "maximum": 309.734283,
+      "minimum": 249.435699
+    },
+    "TSURF": {
+      "gee:estimated_range": true,
+      "maximum": 341.939148,
+      "minimum": 207.983902
+    },
+    "TUNST": {
+      "gee:estimated_range": true,
+      "maximum": 341.938049,
+      "minimum": 231.302734
+    },
+    "TWLAND": {
+      "gee:estimated_range": true,
+      "maximum": 4430.249023,
+      "minimum": 42.965725
+    },
+    "TWLT": {
+      "gee:estimated_range": true,
+      "maximum": 341.939209,
+      "minimum": 231.302734
+    },
+    "WCHANGE": {
+      "gee:estimated_range": true,
+      "maximum": 0.012293,
+      "minimum": -0.001769
+    },
+    "eo:bands": [
+      {
+        "description": "Baseflow flux",
+        "gee:units": "kg/m^2/s",
+        "name": "BASEFLOW",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Rate of change of total land energy",
+        "gee:units": "W/m^2",
+        "name": "ECHANGE",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Evaporation land",
+        "gee:units": "kg/m^2/s",
+        "name": "EVLAND",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Interception loss energy flux",
+        "gee:units": "W/m^2",
+        "name": "EVPINTR",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Snow ice evaporation energy flux",
+        "gee:units": "W/m^2",
+        "name": "EVPSBLN",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Baresoil evaporation energy flux",
+        "gee:units": "W/m^2",
+        "name": "EVPSOIL",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Transpiration energy flux",
+        "gee:units": "W/m^2",
+        "name": "EVPTRNS",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Fractional area of saturated zone",
+        "name": "FRSAT",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Fractional area of land snowcover",
+        "name": "FRSNO",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Fractional area of unsaturated zone",
+        "name": "FRUNST",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Fractional area of wilting zone",
+        "name": "FRWLT",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Ground heating land",
+        "gee:units": "W/m^2",
+        "name": "GHLAND",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Greeness fraction",
+        "name": "GRN",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Average prof soil moisture",
+        "name": "GWETPROF",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Root zone soil wetness",
+        "name": "GWETROOT",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Surface soil wetness",
+        "name": "GWETTOP",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Leaf area index",
+        "name": "LAI",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Latent heat flux land",
+        "gee:units": "W/m^2",
+        "name": "LHLAND",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Net longwave land",
+        "gee:units": "W/m^2",
+        "name": "LWLAND",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Surface downwelling photosynthetic active radiation diffuse flux\n",
+        "gee:units": "W/m^2",
+        "name": "PARDFLAND",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Surface downwelling par beam flux",
+        "gee:units": "W/m^2",
+        "name": "PARDRLAND",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Snowfall land",
+        "gee:units": "kg/m^2/s",
+        "name": "PRECSNOLAND",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Total precipitation land",
+        "gee:units": "kg/m^2/s",
+        "name": "PRECTOTLAND",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Water profile",
+        "gee:units": "Volume fraction",
+        "name": "PRMC",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Soil water infiltration rate",
+        "gee:units": "kg/m^2/s",
+        "name": "QINFIL",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Overland runoff including throughflow",
+        "gee:units": "kg/m^2/s",
+        "name": "RUNOFF",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Water root zone",
+        "gee:units": "Volume fraction",
+        "name": "RZMC",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Water surface layer",
+        "gee:units": "Volume fraction",
+        "name": "SFMC",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Sensible heat flux land",
+        "gee:units": "W/m^2",
+        "name": "SHLAND",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Snowmelt flux land",
+        "gee:units": "kg/m^2/s",
+        "name": "SMLAND",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Snow depth",
+        "gee:units": "m",
+        "name": "SNODP",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Total snow storage land",
+        "gee:units": "kg/m^2",
+        "name": "SNOMAS",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Rate of spurious land energy source",
+        "gee:units": "W/m^2",
+        "name": "SPLAND",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Rate of spurious snow energy",
+        "gee:units": "W/m^2",
+        "name": "SPSNOW",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Rate of spurious land water source",
+        "gee:units": "kg/m^2/s",
+        "name": "SPWATR",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Net shortwave land",
+        "gee:units": "W/m^2",
+        "name": "SWLAND",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Total energy storage land",
+        "gee:units": "J/m^2",
+        "name": "TELAND",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Surface temperature of snow",
+        "gee:units": "K",
+        "name": "TPSNOW",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Surface temperature of saturated zone",
+        "gee:units": "K",
+        "name": "TSAT",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Soil temperatures layer 1",
+        "gee:units": "K",
+        "name": "TSOIL1",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Soil temperatures layer 2",
+        "gee:units": "K",
+        "name": "TSOIL2",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Soil temperatures layer 3",
+        "gee:units": "K",
+        "name": "TSOIL3",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Soil temperatures layer 4",
+        "gee:units": "K",
+        "name": "TSOIL4",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Soil temperatures layer 5",
+        "gee:units": "K",
+        "name": "TSOIL5",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Soil temperatures layer 6",
+        "gee:units": "K",
+        "name": "TSOIL6",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Surface temperature of land incl snow",
+        "gee:units": "K",
+        "name": "TSURF",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Surface temperature of unsaturated zone",
+        "gee:units": "K",
+        "name": "TUNST",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Available water storage land",
+        "gee:units": "kg/m^2",
+        "name": "TWLAND",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Surface temperature of wilted zone",
+        "gee:units": "K",
+        "name": "TWLT",
+        "gsd": [
+          69375,
+          55000
+        ]
+      },
+      {
+        "description": "Rate of change of total land water",
+        "gee:units": "kg/m^2/s",
+        "name": "WCHANGE",
+        "gsd": [
+          69375,
+          55000
+        ]
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "Baseflow flux",
+        "image_visualization": {
+          "band_vis": {
+            "bands": [
+              "BASEFLOW"
+            ],
+            "max": [
+              1.076e-05
+            ],
+            "min": [
+              -9.13e-06
+            ],
+            "palette": [
+              "001137",
+              "01abab",
+              "e7eb05",
+              "620500"
+            ]
+          }
+        },
+        "lookat": {
+          "lat": 39.91,
+          "lon": -95.62,
+          "zoom": 2
+        }
+      }
+    ],
+    "gsd": [
+      69375,
+      55000
+    ]
+  },
+  "title": "MERRA-2 M2T1NXLND: Land Surface Diagnostics V5.12.4",
+  "type": "Collection",
+  "version": "5.12.4",
+  "gee:status": "ready"
+}

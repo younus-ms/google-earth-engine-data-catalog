@@ -1,0 +1,36 @@
+{
+  "description": "[Global map of Local Climate Zones](https://doi.org/10.5194/essd-14-3835-2022) from the [Bochum Urban Climate Lab (Germany)](http://www.climate.ruhr-uni-bochum.de/news/).\n",
+  "id": "RUB",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/RUB/catalog.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/RUB/RUB_RUBCLIM_LCZ_global_lcz_map_latest.json",
+      "rel": "child",
+      "title": "RUB_RUBCLIM_LCZ_global_lcz_map_latest",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/RUB/RUB_RUBCLIM_LCZ_global_lcz_map_v1.json",
+      "rel": "child",
+      "title": "RUB_RUBCLIM_LCZ_global_lcz_map_v1",
+      "type": "application/json"
+    }
+  ],
+  "stac_version": "1.0.0",
+  "title": "RUB",
+  "type": "Catalog"
+}

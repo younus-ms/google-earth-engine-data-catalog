@@ -1,0 +1,315 @@
+{
+  "description": "The Real-Time Mesoscale Analysis (RTMA) is a high-spatial and temporal\nresolution analysis for near-surface weather conditions.  This dataset\nincludes hourly analyses at 2.5 km for CONUS.\n",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -130.17,
+          20.15,
+          -60.81,
+          52.91
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2011-01-01T00:00:00Z",
+          "2026-12-25T18:00:00Z"
+        ]
+      ]
+    }
+  },
+  "gee:categories": [
+    "atmosphere"
+  ],
+  "gee:interval": {
+    "interval": 1,
+    "type": "cadence",
+    "unit": "hour"
+  },
+  "gee:terms_of_use": "NOAA data, information, and products, regardless of the method of delivery,\nare not subject to copyright and carry no restrictions on their subsequent\nuse by the public. Once obtained, they may be put to any lawful use. The\nforgoing data is in the public domain and is being provided without\nrestriction on use and distribution. For more information visit the\n[NWS disclaimer site](https://www.weather.gov/disclaimer/).\n",
+  "gee:type": "image_collection",
+  "id": "NOAA/NWS/RTMA",
+  "keywords": [
+    "atmosphere",
+    "climate",
+    "cloud",
+    "geophysical",
+    "humidity",
+    "noaa",
+    "nws",
+    "precipitation",
+    "pressure",
+    "rtma",
+    "surface",
+    "temperature",
+    "visibility",
+    "weather",
+    "wind"
+  ],
+  "license": "proprietary",
+  "links": [
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/NOAA_NWS_RTMA.json",
+      "rel": "self",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/NOAA/catalog.json",
+      "rel": "parent",
+      "type": "application/json"
+    },
+    {
+      "href": "https://storage.googleapis.com/earthengine-stac/catalog/catalog.json",
+      "rel": "root",
+      "type": "application/json"
+    },
+    {
+      "code": "JavaScript",
+      "href": "https://code.earthengine.google.com/?scriptPath=Examples:Datasets/NOAA/NOAA_NWS_RTMA",
+      "rel": "related",
+      "title": "Run the example for NOAA/NWS/RTMA in the Earth Engine Code Editor",
+      "type": "text/html"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/images/NOAA/NOAA_NWS_RTMA_sample.png",
+      "rel": "preview",
+      "type": "image/png"
+    },
+    {
+      "href": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_NWS_RTMA#terms-of-use",
+      "rel": "license",
+      "type": "text/html"
+    }
+  ],
+  "providers": [
+    {
+      "name": "NOAA/NWS",
+      "roles": [
+        "licensor",
+        "producer"
+      ],
+      "url": "https://www.nco.ncep.noaa.gov/pmb/products/rtma/"
+    },
+    {
+      "name": "Google Earth Engine",
+      "roles": [
+        "host"
+      ],
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/NOAA_NWS_RTMA"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json"
+  ],
+  "stac_version": "1.0.0",
+  "summaries": {
+    "ACPC01": {
+      "gee:estimated_range": true,
+      "maximum": 1,
+      "minimum": 0
+    },
+    "DPT": {
+      "gee:estimated_range": true,
+      "maximum": 30.92,
+      "minimum": -81.41
+    },
+    "GUST": {
+      "gee:estimated_range": true,
+      "maximum": 58.02,
+      "minimum": 0
+    },
+    "HGT": {
+      "gee:estimated_range": true,
+      "maximum": 4226,
+      "minimum": -81
+    },
+    "PRES": {
+      "gee:estimated_range": true,
+      "maximum": 105183,
+      "minimum": 60848
+    },
+    "SPFH": {
+      "gee:estimated_range": true,
+      "maximum": 0.02,
+      "minimum": 0
+    },
+    "TCDC": {
+      "gee:estimated_range": true,
+      "maximum": 100,
+      "minimum": 0
+    },
+    "TMP": {
+      "gee:estimated_range": true,
+      "maximum": 43.73,
+      "minimum": -43.2
+    },
+    "UGRD": {
+      "gee:estimated_range": true,
+      "maximum": 34.04,
+      "minimum": -32.93
+    },
+    "VGRD": {
+      "gee:estimated_range": true,
+      "maximum": 39.21,
+      "minimum": -28.44
+    },
+    "VIS": {
+      "gee:estimated_range": true,
+      "maximum": 20000,
+      "minimum": 0
+    },
+    "WDIR": {
+      "gee:estimated_range": true,
+      "maximum": 360,
+      "minimum": 0
+    },
+    "WIND": {
+      "gee:estimated_range": true,
+      "maximum": 42.46,
+      "minimum": 0
+    },
+    "eo:bands": [
+      {
+        "description": "Model terrain elevation",
+        "gee:units": "m",
+        "name": "HGT",
+        "gsd": [
+          2500
+        ]
+      },
+      {
+        "description": "Pressure",
+        "gee:units": "Pa",
+        "name": "PRES",
+        "gsd": [
+          2500
+        ]
+      },
+      {
+        "description": "Temperature",
+        "gee:units": "\u00b0C",
+        "name": "TMP",
+        "gsd": [
+          2500
+        ]
+      },
+      {
+        "description": "Dew point temperature",
+        "gee:units": "\u00b0C",
+        "name": "DPT",
+        "gsd": [
+          2500
+        ]
+      },
+      {
+        "description": "U-component of wind",
+        "gee:units": "m/s",
+        "name": "UGRD",
+        "gsd": [
+          2500
+        ]
+      },
+      {
+        "description": "V-component of wind",
+        "gee:units": "m/s",
+        "name": "VGRD",
+        "gsd": [
+          2500
+        ]
+      },
+      {
+        "description": "Specific humidity",
+        "gee:units": "Mass fraction",
+        "name": "SPFH",
+        "gsd": [
+          2500
+        ]
+      },
+      {
+        "description": "Wind direction (from which blowing)",
+        "gee:units": "deg",
+        "name": "WDIR",
+        "gsd": [
+          2500
+        ]
+      },
+      {
+        "description": "Wind speed",
+        "gee:units": "m/s",
+        "name": "WIND",
+        "gsd": [
+          2500
+        ]
+      },
+      {
+        "description": "Wind speed (gust)",
+        "gee:units": "m/s",
+        "name": "GUST",
+        "gsd": [
+          2500
+        ]
+      },
+      {
+        "description": "Visibility",
+        "gee:units": "m",
+        "name": "VIS",
+        "gsd": [
+          2500
+        ]
+      },
+      {
+        "description": "Total cloud cover",
+        "gee:units": "%",
+        "name": "TCDC",
+        "gsd": [
+          2500
+        ]
+      },
+      {
+        "description": "Total precipitation",
+        "gee:units": "kg/m^2",
+        "name": "ACPC01",
+        "gsd": [
+          2500
+        ]
+      }
+    ],
+    "gee:visualizations": [
+      {
+        "display_name": "Wind Speed",
+        "image_visualization": {
+          "band_vis": {
+            "bands": [
+              "WIND"
+            ],
+            "max": [
+              12
+            ],
+            "min": [
+              0
+            ],
+            "palette": [
+              "001137",
+              "01abab",
+              "e7eb05",
+              "620500"
+            ]
+          }
+        },
+        "lookat": {
+          "lat": 39.91,
+          "lon": -95.62,
+          "zoom": 2
+        }
+      }
+    ],
+    "gsd": [
+      2500
+    ]
+  },
+  "title": "RTMA: Real-Time Mesoscale Analysis",
+  "type": "Collection",
+  "gee:status": "ready"
+}
